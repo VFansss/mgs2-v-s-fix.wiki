@@ -22,4 +22,4 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 1. [Installing the Fix](Installing)
 2. [Settings menu - How all damned options work](Setting)
 3. [Troubleshooting & Debug mode](Debugging)
-4. [Licence & Contact](Final)
+4. [Licensing, Contact and final words](Final)
