@@ -7,3 +7,10 @@
 * [Downloading and installing the V's Fix](Downloading-&-Installing#Downloading-and-installing-the-V's-Fix)
 * [Unzipping the fix](Downloading-&-Installing#Unzipping-the-fix)
 * [First Startup](Downloading-&-Installing#First-Startup)
+
+## [Understanding Settings Menu](Settings-Menu)
+
+* [Resolution Tab](Settings-Menu)
+* [Controls Tab](Settings-Menu)
+* [Graphics Tab](Settings-Menu)
+* [Other Tab](Settings-Menu)
