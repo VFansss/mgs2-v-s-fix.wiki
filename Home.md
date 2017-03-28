@@ -15,7 +15,7 @@ The original PC version is a conversion from the Xbox (the black bulky and old o
 
 Isn't very hard to install and use, but a mini tutorial is surely appreciated when someone is in doubt on how to do things or when destiny pop out weirds problems.
 
-**Is also an attempt to thanks back all the people that has helped me: either making incredibly useful tools or libs, or doing graphical arts helping me to make a more polished and beauty work.**
+**Is also an attempt to thanks back all the people that has helped me: either making incredibly useful tools or libs, or doing graphical arts helping me to make a more polished and beautiful work.**
 
 ## Features overview
 
