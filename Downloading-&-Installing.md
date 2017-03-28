@@ -2,7 +2,7 @@
 
 * PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Japanese support is unconfirmed)**
 
-* **.net 4.5** Library. Windows 8 and Win10 already include them. [If you have Windows 7 download them here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
+* **.net 4.5** Library. Windows 8 and Win10 already include them. [If you have Windows 7 and/or you want to re-download them, go here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
 
 * Opposable thumbs and a good IQ not required, but raccomanded.
 
