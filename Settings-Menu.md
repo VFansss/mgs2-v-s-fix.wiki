@@ -131,10 +131,10 @@ If you have read all of that I think you will understand my work even better tha
 
 You have done your training mission, do some play!
 
-Press **SAVE** and let do the fix it's magic!
+Press **SAVE** and let V's do it's magic!
 
 The **PLAY** and have fun!
 
 [There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug-mode)
 
-[Wanna send me some info? Or simply say hello? Go here](Contacts)
+[Wanna send me something? Or simply say hello? Go here](Contacts)
