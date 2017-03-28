@@ -19,7 +19,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 
 ## Chapters of the guide
 
-1. [Installing the Fix](Installing)
+1. [Downloading & installing the Fix](Downloading-&-Installing)
 2. [Settings menu - How all damned options work](Setting)
 3. [Troubleshooting & Debug mode](Debugging)
 4. [Licensing, contacts and final words](Final)
