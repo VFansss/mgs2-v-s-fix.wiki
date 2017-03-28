@@ -15,12 +15,17 @@
 * [Graphics Tab](Settings-Menu)
 * [Other Tab](Settings-Menu)
 
+## [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
+
+* [Common problems & Common solutions](Troubleshooting-&-Debug-mode)
+* [Debug Mode](Troubleshooting-&-Debug-mode)
+
 ## [Licensing & Thanks to friends](Licensing)
 
-* [Software contribution](Licensing#Software-contribution)
-* [Art contribution](Licensing#Art-contribution)
+* [Software contribution](Licensing)
+* [Art contribution](Licensing)
 
 ## [Contacts Info](Contacts)
 
-* [Contact Info](Contacts#Contact-Info)
-* [DONATE](Contacts#DONATE)
+* [Contact Info](Contacts)
+* [DONATE](Contacts)
