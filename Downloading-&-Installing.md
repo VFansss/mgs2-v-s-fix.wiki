@@ -1,4 +1,4 @@
-# Requirements
+## Requirements
 
 * PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Japanese support is unconfirmed)**
 
