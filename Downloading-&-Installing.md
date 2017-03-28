@@ -1,8 +1,8 @@
-# Requirements
+## Requirements
 
 * PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Japanese support is unconfirmed)**
 
-* **.net 4.5** Library. Windows 8 and Win10 already include them. [If you have Windows 7 download them here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
+* **.net 4.5** Library. Windows 8 and Win10 already include them. [If you have Windows 7 and/or you want to re-download them, go here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
 
 * Opposable thumbs and a good IQ not required, but raccomanded.
 
@@ -30,5 +30,23 @@ Mind the 'bin' subfolder.
 By default game in installed inside:
 C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 
-Overwrite the file and start it! But before go to the next page!
+Overwrite the file and start it!
+
+## Just after the double click... (First Startup)
+
+The first time you start the fix, before you can see the main page of the fix itself, the V's will try to apply some preliminary patch needed to start the game. They are (just for information):
+
+* Applying the original Konami 2.0 patch for MGS2 (really raccomanded)
+* Audio Fix (without that on all OS after Windows XP the game would start in a black screen and freeze there. Kinda sad)
+* It will delete some un-needed files used by the original game configurator, and the old game configurator itself
+
+Because that, V's Fix must have the rights to write/read files from the game folder. If [Windows UAC](https://www.google.it/search?q=windows+uac&safe=off&client=firefox-b-ab&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjA7Luh__nSAhWmJMAKHW6ECBcQ_AUICCgB&biw=1366&bih=635) show a popup (probably for VOX.exe), answer 'YES' and let do it work. It doesn't do any harmful things (off course even the original Konami 2.0 patcher need the same permissions).
+
+:warning: If you deny some UAC authorization and/or you don't have full rights and/or some file can't be overwritten inside game folder the fix will show some warning popup and it will close. 
+
+:warning: If this happen try to start the MGS2SSetup.exe in with full privilege (Check Troubleshooting page for more info) or try to restart again the V's Fix.
+
+If you can see the main page of the fix, all preliminary action have been completed succesfully.
+
+[But before pressing the PLAY button you need to go to the next page of the Guide!](Settings-Menu)
 
