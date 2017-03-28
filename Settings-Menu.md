@@ -78,7 +78,7 @@ This is the more confortable layour for any that hasn't played yet the game, or 
 This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
 
 ***
-# GraphicsTab
+# Graphics Tab
 
 [[images/Tab_Graphics.PNG]]
 
@@ -112,3 +112,25 @@ I swear: If someone email me saying what's the difference between ON or OFF he/s
 # Other Tab
 
 [[images/Tab_Other.PNG]]
+
+The only 2 interesting option here are:
+
+* Open V's Fix after playing
+
+After you finished playing with mgs2, the game (when closing) it will automatically try to re-open V's Fix. You can override this behavior putting it to OFF.
+
+:information_source:  Very useful for putting it into a media-center PC in living room an playing it from a Front-end without having to touch a keyboard.
+
+***
+
+If you have read all of that I think you will understand my work even better than me (maybe).
+
+You have done your training mission, do some play!
+
+Press **SAVE** and let do the fix it's magic!
+
+The **PLAY** and have fun!
+
+[There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug mode)
+
+[Wanna send me some info? Or simply say hello? Go here](Contacts)
