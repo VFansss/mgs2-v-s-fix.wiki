@@ -14,3 +14,13 @@
 * [Controls Tab](Settings-Menu)
 * [Graphics Tab](Settings-Menu)
 * [Other Tab](Settings-Menu)
+
+## [Licensing & Thanks to friends](Licensing)
+
+* [Software contribution](Licensing#Software-contribution)
+* [Art contribution](Licensing#Art-contribution)
+
+## [Contacts Info](Contacts)
+
+* [Contact Info](Contacts#Contact-Info)
+* [DONATE](Contacts#DONATE)
