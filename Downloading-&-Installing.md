@@ -1,3 +1,9 @@
+1. [Requirements](Downloading-&-Installing#Requirements)
+2. [Installing the game](Downloading-&-Installing#Installing-the-game)
+3. [Downloading and installing the V's Fix](Downloading-&-Installing#Downloading-and-installing-the-V's-Fix)
+4. [Unzipping the fix](Downloading-&-Installing#Unzipping-the-fix)
+5. [First Startup](Downloading-&-Installing#First-Startup)
+
 ## Requirements
 
 * PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Japanese support is unconfirmed)**
