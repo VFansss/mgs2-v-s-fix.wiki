@@ -37,7 +37,7 @@ Overwrite the file and start it!
 The first time you start the fix, before you can see the main page of the fix itself, the V's will try to apply some preliminary patch needed to start the game. They are (just for information):
 
 * Applying the original Konami 2.0 patch for MGS2 (really raccomanded)
-* Audio Fix (without that the game would start in a black screen and freeze there
+* Audio Fix (without that on all OS after Windows XP the game would start in a black screen and freeze there. Kinda sad)
 * It will delete some un-needed files used by the original game configurator, and the old game configurator itself
 
 Because that, V's Fix must have the rights to write/read files from the game folder. If [Windows UAC](https://www.google.it/search?q=windows+uac&safe=off&client=firefox-b-ab&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjA7Luh__nSAhWmJMAKHW6ECBcQ_AUICCgB&biw=1366&bih=635) show a popup (probably for VOX.exe), answer 'YES' and let do it work. It doesn't do any harmful things (off course even the original Konami 2.0 patcher need the same permissions.
