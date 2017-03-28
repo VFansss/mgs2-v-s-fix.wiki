@@ -2,4 +2,24 @@
 [[images/banner.png]]
 ***
 
-Welcome to the mgs2-v-s-fix wiki!!!
+## Download link :arrow_down: 
+
+| Latest Version | [Download link for **1.2**](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.02/MGS.V.s.Fix.v1.02.zip)  | [Latest changelog](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+|:---:|:---:|:---:|
+
+## What is MGS2 V's Fix?
+
+V's Fix is my shy attempt to fixing one of my favourite game of all time.
+
+The original PC version is a conversion from the Xbox (the black bulky and old one) and it suffer a lot of problems: I've attempted to find the best way to fix all of the and put everything inside a fast homemade fix for everyone that wanna enjoy that fantastic game like I had in my youth times without having to waste more than a minute to configure all importating things (unlike unfixed version, that require quite some time and different fixes to only to make it working to the main menu).
+
+Isn't very hard to install and use, but a mini tutorial is surely appreciated when someone is in doubt on how to do things or when destiny pop out weirds problems.
+
+**Is also an attempt to thanks back all the people that has helped me: either making incredibly useful tools or libs, or doing graphical arts helping me to make a more polished and beauty work.**
+
+## Chapters of the guide
+
+1. [Installing the Fix](Installing)
+2. [Settings menu - How all damned options work](Setting)
+3. [Troubleshooting & Debug mode](Debugging)
+4. [Licence & Contact](Final)
