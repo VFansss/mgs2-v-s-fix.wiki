@@ -25,5 +25,6 @@ TODO
 
 1. [Downloading & installing the Fix](Downloading-&-Installing)
 2. [Settings menu - How all damned options work](Settings-Menu)
-3. [Troubleshooting & Debug mode](Debugging)
-4. [Licensing, contacts and final words](Final)
+3. [Troubleshooting & Debug mode](Troubleshooting-&-Debug mode)
+4. [Licensing, contacts and final words](Licensing)
+4. [My contact info and final words](Contacts)
