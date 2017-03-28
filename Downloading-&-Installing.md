@@ -30,5 +30,6 @@ Mind the 'bin' subfolder.
 By default game in installed inside:
 C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 
-Overwrite the file and start it! But before go to the next page!
+Overwrite the file and start it!
+[But before go to the next page!](Settings-Menu)
 
