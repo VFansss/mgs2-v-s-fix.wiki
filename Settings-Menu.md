@@ -99,7 +99,7 @@ These option are pretty straight to understand. If you have a Desktop PC set all
 
 :exclamation: Pay attention
 
-:information_source: This used the ENB dx8 to dx9 done by Boris Vorontsov
+:information_source: This use ENB dx8 to dx9 done by Boris Vorontsov
 
 :information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
 
