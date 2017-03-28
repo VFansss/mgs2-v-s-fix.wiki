@@ -2,6 +2,11 @@ I swear: this page of the tutorial doesn't take you more than 2 minute.
 
 Settings is divided into different category.
 
+1. [Resolution Tab](Settings-Menu#Resolution-Tab)
+2. [Controls Tab](Settings-Menu#Controls-Tab)
+3. [Graphics Tab](Settings-Menu#Graphics-Tab)
+4. [Other Tab](Settings-Menu#Other-Tab)
+
 ***
 # Resolution Tab
 
