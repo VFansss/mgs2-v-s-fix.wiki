@@ -5,6 +5,6 @@ God, I hope someone will read that.
 
 # Resolution Tab
 
-[[images/Tab_Resolution.jpg]]
+[[images/Tab_Resolution.JPG]]
 
 wellà!
