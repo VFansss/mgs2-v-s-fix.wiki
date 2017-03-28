@@ -119,7 +119,11 @@ The only 2 interesting option here are:
 
 After you finished playing with mgs2, the game (when closing) it will automatically try to re-open V's Fix. You can override this behavior putting it to OFF.
 
-:information_source:  Very useful for putting it into a media-center PC in living room an playing it from a Front-end without having to touch a keyboard.
+:information_source:  Very useful for putting it into a media-center PC in living room an playing it from a Front-end without having to touch a keyboard or a mouse.
+
+* Various sound options
+
+I bet anyone will ever change them.
 
 ***
 
@@ -131,6 +135,6 @@ Press **SAVE** and let do the fix it's magic!
 
 The **PLAY** and have fun!
 
-[There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug mode)
+[There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug-mode)
 
 [Wanna send me some info? Or simply say hello? Go here](Contacts)
