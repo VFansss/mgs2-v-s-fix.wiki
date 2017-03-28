@@ -74,12 +74,40 @@ Here you can disable gamepad support or choosing one of the 2 available button l
 
 This is the more confortable layour for any that hasn't played yet the game, or that has played the xbox version (it share with it some similarity). 
 
-* PS2 Style Layout
+* **PS2 Style Layout**
 
-This is more similar to the PS2 layout button. Good for those that has played that version before.
+This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
 
 ***
 # GraphicsTab
 
 [[images/Tab_Graphics.PNG]]
 
+**1) Various Graphics Option**
+
+These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it more parsimony. :fire: :fire_engine: 
+
+:warning: On some config 'Model Quality' on HIGH can result to graphical glitches. Use it at your risk.
+:warning: 'Model Quality' on HIGH isn't much compatible with Anti-Aliasing setting, so can't be both enabled at the same time
+
+**2) Anti-Aliasing**
+
+:information_source: This used the ENB dx8 to dx9 done by Boris Vorontsov
+:information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
+
+Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine: 
+
+[For more info: WIKIPEDIA](https://en.wikipedia.org/wiki/Spatial_anti-aliasing)
+
+:warning: Anti-Aliasing setting isn't much compatible with 'Model Quality' on HIGH, so can't be both enabled at the same time
+
+**3) Extra-Cool Effect**
+
+They are present inside the original config, so I had to include them.
+
+I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog: 
+
+***
+# Other Tab
+
+[[images/Tab_Other.PNG]]
