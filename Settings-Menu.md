@@ -60,7 +60,7 @@ Choose the one you prefere (if more than one appear) and be sure that is coheren
 ***
 # Control Tab
 
-[[images/Tab_Control.PNG]]
+[[images/Tab_Controls.PNG]]
 
 :information_source: Gamepad restored thanks to XInput Plus software done by 0dd14
 
