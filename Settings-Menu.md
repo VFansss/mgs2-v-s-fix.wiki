@@ -97,11 +97,15 @@ These option are pretty straight to understand. If you have a Desktop PC set all
 
 **2) Anti-Aliasing**
 
+:exclamation: Pay attention
+
 :information_source: This used the ENB dx8 to dx9 done by Boris Vorontsov
 
 :information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
 
 Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine: 
+
+:exclamation: Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen of startup freeze**
 
 [For more info: WIKIPEDIA](https://en.wikipedia.org/wiki/Spatial_anti-aliasing)
 
