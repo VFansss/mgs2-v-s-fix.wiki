@@ -60,7 +60,7 @@ Choose the one you prefere (if more than one appear) and be sure that is coheren
 ***
 # Control Tab
 
-[[images/Tab_Control.JPG]]
+[[images/Tab_Control.PNG]]
 
 :information_source: Gamepad restored thanks to XInput Plus software done by 0dd14
 
@@ -81,5 +81,5 @@ This is more similar to the PS2 layout button. Good for those that has played th
 ***
 # GraphicsTab
 
-[[images/Tab_Graphics.JPG]]
+[[images/Tab_Graphics.PNG]]
 
