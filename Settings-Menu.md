@@ -88,11 +88,13 @@ This is more similar to the PS2 layout button. Good for those that has played th
 These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it more parsimony. :fire: :fire_engine: 
 
 :warning: On some config 'Model Quality' on HIGH can result to graphical glitches. Use it at your risk.
+
 :warning: 'Model Quality' on HIGH isn't much compatible with Anti-Aliasing setting, so can't be both enabled at the same time
 
 **2) Anti-Aliasing**
 
 :information_source: This used the ENB dx8 to dx9 done by Boris Vorontsov
+
 :information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
 
 Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine: 
