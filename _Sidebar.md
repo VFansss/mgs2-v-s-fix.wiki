@@ -10,10 +10,10 @@
 
 ## [Understanding Settings Menu](Settings-Menu)
 
-* [Resolution Tab](Settings-Menu)
-* [Controls Tab](Settings-Menu)
-* [Graphics Tab](Settings-Menu)
-* [Other Tab](Settings-Menu)
+* [Resolution Tab](Settings-Menu#resolution-tab)
+* [Controls Tab](Settings-Menu#control-tab)
+* [Graphics Tab](Settings-Menu#graphics-tab)
+* [Other Tab](Settings-Menu#other-tab)
 
 ## [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
