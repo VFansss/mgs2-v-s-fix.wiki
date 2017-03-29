@@ -1,7 +1,7 @@
 Copyrights of my launcher belong to...me.
 Copyright © 2017 VFansss
 
-Copyrights for these external library/resource belong to the respective owner:
+Copyrights for these external library/resource belong to the respective owners:
 
 # Software contribution
 
@@ -28,7 +28,7 @@ SweetFX
 https://github.com/CeeJayDK/SweetFX
 
 SweetFX is under MIT Licence.
-MIT Licence inside PAPERS project folder
+MIT Licence inside PAPERS folder inside projects
 Copyright (c) 2014 CeeJayDK
 
 # Art contribution
@@ -39,6 +39,8 @@ Characters icons provided by original Konami Pack, rediscovered by Jusscurio
 https://www.reddit.com/r/metalgearsolid/comments/5m442f/if_you_get_all_the_dog_tags_in_mgs2_it_gives_you/
 
 Everyone has made a big effort.
-Without your help I would never been able to finish my work like I've intended it from the beginning.
+Without your work and your help I would never been able to finish my work like I've intended it from the beginning.
 
-Kudos++.
+Really thanks expecially to nemesis2000 and 0dd14lab. Even now your work continues to impress me. Thanks again.
+
+Kudos++
