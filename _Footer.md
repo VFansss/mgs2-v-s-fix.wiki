@@ -1,3 +1,3 @@
 ***
 
-## [Pay me a :beer:](Contacts#donate)
+## [Pay me a :beer:](Contacts#donate) :beer: 
