@@ -26,12 +26,12 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Audio fix automatically applied (Thanks Creative labs!)
 * Automatic fix for every model of vga adapter (Nvidia, AMD or Intel)
 * Semi-automatic laptop fix needed (there are some conflicts with internal gpu adapter)
-* **Xbox 360 Controller supported** with my personal best custom configuration + original **PS2 layout**!
-* Controller vibration and trigger functionality restored (thanks to XInput Plus project by 0dd14!)
+* **Xbox 360 Controller supported** with my personal costum config + original **PS2 layout**!
+* Controller **vibration and trigge**r functionality restored (thanks to XInput Plus project by 0dd14!)
 * Graphic setup, if you have a crappy pc and can't affort to max out a 15 years old game.
-* SMAA Anti-Aliasing added! (Thanks to SweetFX!)
-* Less than 13 MB.
-* You don't like it? Change it yourself!
+* **SMAA Anti-Aliasing** added! (Thanks to SweetFX!)
+* Less than 14 MB.
+* You don't like it? Change it yourself! It's open source!
 
 ## Chapters of the guide
 
