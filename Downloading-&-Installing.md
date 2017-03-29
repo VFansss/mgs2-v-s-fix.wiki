@@ -1,8 +1,8 @@
-1. [Requirements](Downloading-&-Installing#Requirements)
-2. [Installing the game](Downloading-&-Installing#Installing-the-game)
-3. [Downloading and installing the V's Fix](Downloading-&-Installing#Downloading-and-installing-the-V's-Fix)
-4. [Unzipping the fix](Downloading-&-Installing#Unzipping-the-fix)
-5. [First Startup](Downloading-&-Installing#First-Startup)
+1. [Requirements](Downloading-&-Installing#requirements)
+2. [Installing the game](Downloading-&-Installing#installing-the-game)
+3. [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-and-installing-the-vs-fix)
+4. [Unzipping the fix](Downloading-&-Installing#unzipping-the-fix)
+5. [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
 
 ## Requirements
 
