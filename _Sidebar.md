@@ -22,10 +22,10 @@
 
 ## [Licensing & Thanks to friends](Licensing)
 
-* [Software contribution](Licensing)
-* [Art contribution](Licensing)
+* [Software contribution](Licensing#software-contribution)
+* [Art contribution](Licensing#art-contribution)
 
 ## [Contacts Info](Contacts)
 
-* [Contact Info](Contacts)
-* [DONATE](Contacts)
+* [Contact Info](Contacts#contact-info)
+* [DONATE](Contacts#donate)
