@@ -27,9 +27,10 @@ I would like to do extra thanks to those who helped me to adjust gradually my wo
 
 In alphabetic order (so no one is offended :p ):
 
+- 0dd14 (What an amazing project you have done. Keep up the good work!)
 - Edoardo (riuscirò a finire tutte le sfide prima o poi)
 - Frosal6 aka 'eagle eye'
-- Keith94
+- Keith94 (You are the perfect assistant!)
 - MaresDoOrgasm
 - Marko9173
 - nemesis2000 (Thanks you 2 times :p )
@@ -37,4 +38,4 @@ In alphabetic order (so no one is offended :p ):
 - Tomasak
 - ToppestOfDogs
 
-Extra kudos to 0dd14. It's project is one of the best I've ever seen. Thanks you, mate!
+And thanks to everybody has reported me a bugs, mistakes or oversights, or simply have thanked me for my work. It's hard to think, but I've really appreciated that.
