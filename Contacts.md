@@ -27,8 +27,8 @@ I would like to do extra thanks to those who helped me to adjust gradually my wo
 
 In alphabetic order (so no one is offended :p ):
 
-- 0dd14 (What an amazing project. Please make more!)
-- Edoardo (riuscirò a finire tutte le sfide prima o poi)
+- 0dd14 (What an amazing project! A real pro!)
+- Edoardo (riuscirò a fare record su tutte le sfide VR, prima o poi)
 - Frosal6 aka 'eagle eye'
 - Keith94 (You are the perfect assistant!)
 - MaresDoOrgasm
