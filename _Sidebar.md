@@ -2,11 +2,11 @@
 
 ## [Downloading & Installing](Downloading-&-Installing)
 
-* [Requirements](Downloading-&-Installing#Requirements)
-* [Installing the game](Downloading-&-Installing#Installing-the-game)
-* [Downloading and installing the V's Fix](Downloading-&-Installing#Downloading-and-installing-the-V's-Fix)
-* [Unzipping the fix](Downloading-&-Installing#Unzipping-the-fix)
-* [First Startup](Downloading-&-Installing#First-Startup)
+* [Requirements](Downloading-&-Installing#requirements)
+* [Installing the game](Downloading-&-Installing#installing-the-game)
+* [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-and-installing-the-v's-fix)
+* [Unzipping the fix](Downloading-&-Installing#unzipping-the-fix)
+* [First Startup](Downloading-&-Installing#first-Startup)
 
 ## [Understanding Settings Menu](Settings-Menu)
 
