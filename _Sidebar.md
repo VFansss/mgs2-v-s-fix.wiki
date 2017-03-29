@@ -17,8 +17,9 @@
 
 ## [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
-* [Common problems & Common solutions](Troubleshooting-&-Debug-mode)
-* [Debug Mode](Troubleshooting-&-Debug-mode)
+* [Common problems & Common solutions](Troubleshooting-&-Debug-mode#common-problems--common-solutions)
+* [Debug Mode](Troubleshooting-&-Debug-mode#debug-mode)
+* [Known Bugs](Troubleshooting-&-Debug-mode#known-bugs)
 
 ## [Licensing & Thanks to friends](Licensing)
 
