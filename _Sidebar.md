@@ -21,12 +21,12 @@
 * [Debug Mode](Troubleshooting-&-Debug-mode#debug-mode)
 * [Known Bugs](Troubleshooting-&-Debug-mode#known-bugs)
 
-## [Licensing & Thanks to friends](Licensing)
+## [Licensing & Contributions](Licensing)
 
 * [Software contribution](Licensing#software-contribution)
 * [Art contribution](Licensing#art-contribution)
 
-## [Contacts Info](Contacts)
+## [Contacts info & Thanks to friends](Contacts)
 
 * [Contact Info](Contacts#contact-info)
 * [DONATE](Contacts#donate)
