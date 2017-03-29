@@ -2,10 +2,10 @@
 
 ## [Downloading & Installing](Downloading-&-Installing)
 
-* [Requirements](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#requirements)
-* [Installing the game](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#installing-the-game)
-* [Downloading and installing the V's Fix](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#downloading-and-installing-the-vs-fix)
-* [Unzipping the fix](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#unzipping-the-fix)
+* [Requirements](Downloading-&-Installing#requirements)
+* [Installing the game](Downloading-&-Installing#installing-the-game)
+* [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-and-installing-the-vs-fix)
+* [Unzipping the fix](Downloading-&-Installing#unzipping-the-fix)
 * [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
 
 ## [Understanding Settings Menu](Settings-Menu)
