@@ -8,7 +8,7 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 
 ## Common problems & Common solutions
 
-| The common problem | The common solutions|
+| The common problem | The common solution|
 | :---: | :---: |
 | Question? | Answer|
 | blablavldsv| Answer|
