@@ -1,3 +1,3 @@
 ***
 
-### [Pay me a :beer:](Contacts#donate)
+### [Buy me a :beer:, or an :ice_cream: ](Contacts#donate)
