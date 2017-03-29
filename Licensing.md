@@ -39,7 +39,7 @@ Characters icons provided by original Konami Pack, rediscovered by Jusscurio
 https://www.reddit.com/r/metalgearsolid/comments/5m442f/if_you_get_all_the_dog_tags_in_mgs2_it_gives_you/
 
 Everyone has made a big effort.
-Without your work and your help I would never been able to finish my work like I've intended it from the beginning.
+Without your work and your help I wouldn't never been able to finish my work like I've intended it from the beginning.
 
 Really thanks expecially to nemesis2000 and 0dd14lab. Even now your work continues to impress me. Thanks again.
 
