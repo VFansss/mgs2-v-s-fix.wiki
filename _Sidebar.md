@@ -29,3 +29,4 @@
 
 * [Contact Info](Contacts#contact-info)
 * [DONATE](Contacts#donate)
+* [Regards](Contacts#regards)
