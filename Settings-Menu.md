@@ -105,7 +105,7 @@ These option are pretty straight to understand. If you have a Desktop PC set all
 
 Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine: 
 
-:exclamation: Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen of startup**
+:exclamation: Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen on game startup**
 
 [For more info: WIKIPEDIA](https://en.wikipedia.org/wiki/Spatial_anti-aliasing)
 
