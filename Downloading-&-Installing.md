@@ -16,6 +16,12 @@
 
 Quite self explanatory: Install the game choosing **FULL INSTALL** (This is VERY important, so don't mess it up.)
 
+:exclamation: 
+
+For better result: DON'T APPLY **ANYTHING** AFTER INSTALLING!
+
+No patch, no other fix!
+
 ## Downloading and installing the V's Fix
 
 [Download the latest V's fix from the GitHub Release page here](https://github.com/VFansss/mgs2-v-s-fix/releases).
@@ -31,7 +37,8 @@ Beware to not download the source code (If you want to game isn't required :+1: 
 Inside the downloaded archive you will find the fix excutable.
 
 Your job is to put it into the **[GAME INSTALLATION FOLDER]\bin** and overwrite the already existing MGS2SSetup.exe.
-Mind the 'bin' subfolder.
+
+:exclamation: Mind the 'bin' subfolder.
 
 By default game in installed inside:
 C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
