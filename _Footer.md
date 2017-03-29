@@ -1,3 +1,3 @@
 ***
 
-### [Buy me a :beer:, or an :ice_cream: ](Contacts#donate)
+### [Buy me a :beer:, or an :icecream:  ](Contacts#donate)
