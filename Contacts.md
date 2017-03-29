@@ -38,4 +38,4 @@ In alphabetic order (so no one is offended :p ):
 - Tomasak
 - ToppestOfDogs
 
-And thanks to everybody has reported me a bugs, mistakes or oversights, or simply have thanked me for my work. It's hard to think, but I've really appreciated that.
+And thanks to everybody has reported me bugs, mistakes or oversights, or simply have thanked me for my work. Maybe can be hard to belive but I've really appreciated that. Keep up the good work to everybody.
