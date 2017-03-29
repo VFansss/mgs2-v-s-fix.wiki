@@ -21,3 +21,20 @@ https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GEJPVWHBKJH
 
 - Buy me something cool on Steam:
 http://steamcommunity.com/id/VFansss/
+
+## Regards
+I would like to do extra thanks to those who helped me to adjust gradually my work, especially those who trusted me right from the beginning.
+
+In alphabetic order (so no one is offended :p ):
+
+- Edoardo (riuscirò a finire tutte le sfide prima o poi)
+- Frosal6 aka 'eagle eye'
+- Keith94
+- MaresDoOrgasm
+- Marko9173
+- nemesis2000 (Thanks you 2 times :p )
+- oniZM (Che pazienza che ci vuole!)
+- Tomasak
+- ToppestOfDogs
+
+Extra kudos to 0dd14. It's project is one of the best I've ever seen. Thanks you, mate!
