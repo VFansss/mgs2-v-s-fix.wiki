@@ -17,7 +17,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 
 **Is also an attempt to thanks back all the people that has helped me: either making incredibly useful tools or libs, or doing graphical arts helping me to make a more polished and beautiful work.**
 
-(2002-2017) Happy 15th Anniversary! :birthday: 
+:exclamation: MGS2 15th Anniversary! (2002-2017) :birthday: 
 
 ## Features overview
 
