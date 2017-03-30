@@ -14,8 +14,23 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 | [[images/writing_error.PNG]][See bigger!](images/writing_error.PNG) | Save as above, more or less. Also, be sure that game or any other files inside game directory is already opened/used by you or hackers when you press SAVE button|
 | [[images/widescreen_glitch.jpg]][See bigger!](images/widescreen_glitch.jpg) (Image provided by Frosal6)| Game isn't designed to be viewed in widescreen so this kind of things can happen. Unfortunatelly can't be fixed :( |
 | I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) |
+| Water look strange: like it's missing it's texture | I bet you are playing on a laptop. Be sure that "Laptop mode" is enabled. Also, if you have more than one vga adapter on your laptop (Like a dedicated VGA and an integrated one) be sure to bind game to the correct one you have selected from settings menu. Unfortunatelly this can't be done automatically in any way so you must do it manually! [More info here](Settings-Menu#resolution-tab)  |
 
 ## Debug Mode
+
+Debug mode is introduced in v1.03 and help me to identify what goes wrong with the fix. It can be enabled in 2 ways:
+
+* Launching MGS2SSetup.exe using "-debug" (without quote) parameter
+* Creating a file inside GAME DIRECTORY/bin folder with this name (without quote): "debug.sss"
+
+What's happen after that?
+
+When fix is launched it will log all it's action inside a .txt file.
+You can find **MGS2_VFix_debug.txt** on your desktop.
+
+It's very useful if you want to understand better what's happening.
+
+Also if you want to report me a bug/problem can be useful to send that file to me so I can look into it and understand better the situation!
 
 ## Known Bugs
 
