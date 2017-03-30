@@ -12,7 +12,7 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 | :---: | :---: |
 | [[images/start_error.PNG]][Look with an human resolution](images/start_error.PNG) | To start V's Fix need to apply some preliminary action. All of them need writing rights to game folder. If this error appear mean that V's, for some reason, does not have that permissions. Try to start the game disabling (temporarily) **UAC**, or _start the V's Fix using 'Admin rights'_. |
 | [[images/writing_error.PNG]][Look with an human resolution](images/writing_error.PNG) | Save as above, more or less. Also, be sure that game or any other files inside game directory is already opened/used by you or hackers when you press SAVE button|
-| I open the fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) |
+| I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) |
 
 ## Debug Mode
 
