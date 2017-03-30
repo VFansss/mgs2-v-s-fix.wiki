@@ -20,7 +20,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 ## Features overview
 
 * Setupper builded from scratch!
-* Official 2.0 patch included and automatically installed!
+* **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
 * **16:9**, **16:10** and **21:9** widescreen support (thanks to nemesis2000)
 * Audio fix automatically applied (Thanks Creative labs!)
