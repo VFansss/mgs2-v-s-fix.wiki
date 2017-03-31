@@ -23,7 +23,7 @@ https://github.com/CeeJayDK/SweetFX
 
 SweetFX is under MIT Licence.
 MIT Licence inside PAPERS folder inside projects
-Copyright (c) 2014 CeeJayDK
+Copyright © 2014 CeeJayDK
 
 # Art contribution
 
