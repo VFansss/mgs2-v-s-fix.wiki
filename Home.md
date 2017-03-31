@@ -27,7 +27,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * **16:9**, **16:10** and **21:9** widescreen support (thanks to nemesis2000)
 * Audio fix automatically applied (Thanks Creative labs!)
 * Automatic fix for every model of vga adapter (Nvidia, AMD or Intel)
-* Semi-automatic laptop fix needed (there are some conflicts with internal gpu adapter)
+* Semi-automatic laptop fix included (it solve some conflicts with internal gpu adapter)
 * **Xbox 360 Controller supported** with my personal costum config + original **PS2 layout**!
 * Controller **vibration and trigge**r functionality restored (thanks to XInput Plus project by 0dd14!)
 * Graphic setup, if you have a crappy pc and can't affort to max out a 15 years old game.
