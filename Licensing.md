@@ -1,7 +1,7 @@
 Copyrights of my launcher belong to...me.
 Copyright © 2017 VFansss
 
-Copyrights for these external library/resource belong to the respective owners:
+Copyrights for these external libraries/resources belong to the respective owners:
 
 # Software contribution
 
