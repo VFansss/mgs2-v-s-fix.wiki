@@ -28,7 +28,7 @@ If you play on a widescreen monitor/resolution the game (that didn't know what e
 
 :warning: This is only work on 16:9, 16:10 and 21:9 game resolution. 
 
-:warning: It will automatically activate if one of the above resolution is detected.
+:warning: It will automatically activate if one of the above aspect ratio is detected.
 
 **3) Fullscreen Cutscene**
 
