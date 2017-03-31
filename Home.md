@@ -4,7 +4,7 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for **1.2**](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.02/MGS.V.s.Fix.v1.02.zip)  | [Latest changelog](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.3** (Release date: 31 March '17)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.03/MGS.V.s.Fix.v1.03.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 ## What is MGS2 V's Fix?
