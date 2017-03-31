@@ -23,7 +23,7 @@ https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GEJPVWHBKJH
 http://steamcommunity.com/id/VFansss/
 
 ## Regards
-I would like to do extra thanks to those who helped me to adjust gradually my work, especially those who trusted me right from the beginning.
+I would like to do extra thanks (not counting those inside the "Licensing" section) to those who helped me to adjust gradually my work, especially those who trusted me right from the beginning.
 
 In alphabetic order (so no one is offended :p ):
 
