@@ -28,14 +28,23 @@ I would like to do extra thanks (not counting those inside the "Licensing" secti
 In alphabetic order (so no one is offended :p ):
 
 - 0dd14 (What an amazing project! A real pro!)
-- Edoardo (riuscirò a fare record su tutte le sfide VR, prima o poi)
+- CyKin_24
+- Edoardo (un giorno riuscirò a fare record in tutte le sfide VR!)
+- epicoolguy
 - Frosal6 aka 'eagle eye'
+- hankyuller
 - Keith94 (You are the perfect assistant!)
+- LethalPlacebo
+- lilFatkid
 - MaresDoOrgasm
 - Marko9173
 - nemesis2000 (Thanks you 2 times :p )
 - oniZM (Che pazienza che ci vuole!)
+- podblob
+- SexyZombieRoo
+- Sgtpepper714
 - Tomasak
 - ToppestOfDogs
+- Unleashed2k 
 
 And thanks to everybody has reported me bugs, mistakes or oversights, or simply have thanked me for my work. Maybe can be hard to belive but I've really appreciated that. Keep up the good work to everybody.
