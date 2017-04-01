@@ -24,7 +24,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Setupper builded from scratch!
 * **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
-* **16:9**, **16:10** and 21:9 widescreen support (thanks to nemesis2000)
+* **16:9**, **16:10** and widescreen support (thanks to nemesis2000)
 * Audio fix automatically applied (Thanks Creative labs!)
 * Automatic fix for every model of vga adapter (Nvidia, AMD or Intel)
 * Semi-automatic laptop fix included (it solve some conflicts with internal gpu adapter)
