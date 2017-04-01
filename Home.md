@@ -4,7 +4,7 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for **1.3** (Release date: 31 March '17)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.03/MGS.V.s.Fix.v1.03.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.03.1** (Release date: 1 April '17)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.03.1/MGS.V.s.Fix.v1.03.1.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 ## What is MGS2 V's Fix?
@@ -24,7 +24,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Setupper builded from scratch!
 * **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
-* **16:9**, **16:10** and **21:9** widescreen support (thanks to nemesis2000)
+* **16:9**, **16:10** and 21:9 widescreen support (thanks to nemesis2000)
 * Audio fix automatically applied (Thanks Creative labs!)
 * Automatic fix for every model of vga adapter (Nvidia, AMD or Intel)
 * Semi-automatic laptop fix included (it solve some conflicts with internal gpu adapter)
