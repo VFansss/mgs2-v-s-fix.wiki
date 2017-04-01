@@ -10,7 +10,7 @@ Settings is divided into different category.
 ***
 # Resolution Tab
 
-[[images/Tab_Resolution.JPG]]
+[[images/Tab_Resolution.PNG]]
 
 **1) Resolution**
 
@@ -26,9 +26,7 @@ If you play on a widescreen monitor/resolution the game (that didn't know what e
 
 :+1: Greatly improve image good looking
 
-:warning: This is only work on 16:9, 16:10 and 21:9 game resolution. 
-
-:warning: It will automatically activate if one of the above aspect ratio is detected.
+:warning: It will automatically activate if V's fix recognize a known working resolution. Off course it will work even with untested ones, so activate it manually if you dare.
 
 **3) Fullscreen Cutscene**
 
