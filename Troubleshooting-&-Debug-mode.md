@@ -34,7 +34,7 @@ Also if you want to report me a bug/problem can be useful to send that file to m
 
 ## Known Bugs
 
-These bug unfortunatelly exist even on the original version, and they aren't caused by my fix. Unfortunatelly I'm not good enough to fix them. :expressionless: 
+These bug unfortunatelly exist even on the original version, and they aren't caused by my fix. Unfortunatelly I'm not good enough to adjust them. :expressionless: 
 
 | The known bug | My solution |
 | :---: | :---: |
