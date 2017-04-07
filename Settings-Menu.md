@@ -111,7 +111,7 @@ Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on
 
 **3) Extra-Cool Effect**
 
-They were present inside the original configurator, so I included them inside one single option:
+They were present inside the original configurator in 4 different checkbox. I've included them under one single option:
 
 * FOCUS
 * STEALTH Effects
