@@ -87,7 +87,7 @@ This is more similar to the PS2 layout button. Good for those that has played th
 
 **1) Various Graphics Option**
 
-These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it more parsimony. :fire: :fire_engine: 
+These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it with parsimony. :fire: :fire_engine: 
 
 :warning: On some config 'Model Quality' on HIGH can result to graphical glitches. Use it at your risk.
 
@@ -111,7 +111,12 @@ Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on
 
 **3) Extra-Cool Effect**
 
-They are present inside the original config, so I had to include them.
+They were present inside the original configurator, so I included them inside one single option:
+
+* FOCUS
+* STEALTH Effects
+* Codec Focus
+* VR Mission Effects
 
 I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog: 
 
