@@ -40,6 +40,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 
 1. [Downloading & installing the Fix](Downloading-&-Installing)
 2. [Settings menu - How all damned options work](Settings-Menu)
-3. [Troubleshooting, Debug mode & Known Bugs](Troubleshooting-&-Debug-mode)
-4. [Licensing & Credits](Licensing)
+3. [🎮 Controllers, buttons & basic actions](Controllers-Actions)
+4. [Troubleshooting, Debug mode & Known Bugs](Troubleshooting-&-Debug-mode)
+5. [Licensing & Credits](Licensing)
 4. [My contact info and thanks to friends](Contacts)
