@@ -15,7 +15,7 @@
 * [Graphics Tab](Settings-Menu#graphics-tab)
 * [Other Tab](Settings-Menu#other-tab)
 
-## [Controller tutorial](Settings-Menu)
+## [Controllers, buttons & basic actions](Controllers-Actions)
 
 ## [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
