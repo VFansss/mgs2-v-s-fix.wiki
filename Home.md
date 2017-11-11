@@ -34,6 +34,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * **SMAA Anti-Aliasing** added! (Thanks to SweetFX!)
 * Less than 14 MB.
 * You don't like it? Change it yourself! It's open source!
+* :it: 
 
 ## Chapters of the guide
 
