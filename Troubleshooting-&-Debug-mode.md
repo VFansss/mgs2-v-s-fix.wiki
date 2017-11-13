@@ -20,7 +20,7 @@ Let's do a pause ⏸
 
 | Other common problems | Other common solutions|
 | :---: | :---: |
-| Movies and cutscene seems to freeze, but I can ear the audio playing in the background as if nothing were wrong | 🆕 Issue solved! 3 different solution, from the easier: 🔵 [Install K-Lite Codec Pack Full. Watch out for unwanted things during install phase!](https://www.codecguide.com/download_kl.htm) 🔵 [Uninstall LAV Filter. Check the last post here](https://github.com/VFansss/mgs2-v-s-fix/issues/1) 🔵 [Blacklist game in LAV filters.](https://pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Substance#Game_freezes_on_intro_video) |
+| Movies and cutscene seems to freeze, but I can ear the audio playing in the background as if nothing were wrong | 🆕 Issue solved! 3 different solution, from the easier: 🔵 [Install K-Lite Codec Pack Full. Watch out for unwanted things during install phase!](https://www.codecguide.com/download_kl.htm) 🔵 [Uninstall LAV Filter. Check the last post here](https://github.com/VFansss/mgs2-v-s-fix/issues/1) 🔵 [Blacklist game in LAV filters.](https://pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Substance#Game_freezes_on_intro_video) | OHI OHI | OHI OHI |
 
 
 ## Known Bugs
