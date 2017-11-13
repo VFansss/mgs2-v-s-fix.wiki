@@ -16,8 +16,8 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 | Water look strange: like it's missing it's texture | I bet you are playing on a laptop. Be sure that "Laptop mode" is enabled. Also, if you have more than one VGA adapter on your laptop (Like a dedicated VGA and an integrated one) be sure to bind game to the correct one you have selected from settings menu. Unfortunately this can't be done automatically in any way so you must do it manually! [More info here](Settings-Menu#resolution-tab)  |
 | I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) |
 | Movies and cutscene seems to freeze, but I can ear the audio playing in the background as if nothing were wrong | 🆕 Issue solved! 3 different solution, from the easier: 🔵 [Install K-Lite Codec Pack Full. Watch out for unwanted things during install phase!](https://www.codecguide.com/download_kl.htm) 🔵 [Uninstall LAV Filter. Check the last post here](https://github.com/VFansss/mgs2-v-s-fix/issues/1) 🔵 [Blacklist game in LAV filters.](https://pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Substance#Game_freezes_on_intro_video)
-| I cannot ear any audio. No music, no effect, nothing. But everything else work as it should | Thanks to **unfussybonsai**! Check [THIS](https://github.com/VFansss/mgs2-v-s-fix/issues/15) issues. You can also check [THIS](https://forums.adobe.com/thread/973133) for reference.
-| My gamepad doesn't work as well as I would like | This is a complicate topic. Please, read [THIS](Controllers-&-Actions).
+| 🔈 I cannot ear any audio. No music, no effect, nothing. But everything else work as it should | Thanks to **unfussybonsai**! Check [THIS](https://github.com/VFansss/mgs2-v-s-fix/issues/15) issues. You can also check [THIS](https://forums.adobe.com/thread/973133) for reference.
+| 🎮 My gamepad doesn't work as well as I would like | This is a complicate topic. Please, read [THIS](Controllers-&-Actions).
 
 
 ## Known Bugs
