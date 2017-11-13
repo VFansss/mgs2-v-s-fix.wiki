@@ -15,7 +15,7 @@ The MGS2 PC version is a conversion from the Xbox (the black bulky and old one) 
 
 Isn't very hard to install and use, but a mini tutorial is surely appreciated when someone is in doubt on how to do things or when strange problems occur, some of them don't even depend on my work. [In that case remember to follow the golden rule](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#known-bugs).
 
-**Is also an attempt to thanks back all the people that has helped me: either making incredibly useful tools or libs, or doing graphical arts helping me to make a more polished and beautiful work.**
+**This guide is also an attempt to thanks back all the people that has helped me: either making incredibly useful tools or libs or doing graphical arts, helping me to do a more polished and beautiful work.**
 
 :exclamation: MGS2 15th Anniversary! (2002-2017) :birthday: 
 
@@ -26,15 +26,17 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Set up your custom resolution in a matter of seconds
 * **Widescreen support for all resolution!** (thanks to nemesis2000)
 * Audio fix automatically applied (Thanks Creative labs!)
-* Automatic fix for every model of vga adapter (Nvidia, AMD or Intel)
-* Semi-automatic laptop fix included (it solve some conflicts with internal gpu adapter)
-* **Xbox 360 Controller supported** with my personal costum config + original **PS2 layout**!
-* Controller **vibration and trigge**r functionality restored (thanks to XInput Plus project by 0dd14!)
-* Graphic setup, if you have a crappy pc and can't affort to max out a 15 years old game.
+* Automatic fix for every model of VGA adapter (Nvidia, AMD or Intel)
+* Semi-automatic laptop fix included (it solve some conflicts with internal GPU adapter)
+* 🎮 **Xbox 360 Controller supported** with my personal custom config + original **PS2 layout**!
+* Controller **vibration and trigger** functionality restored (thanks to XInput Plus project by 0dd14!)
+* Graphic setup, if you have a crappy PC and can't afford to max out a 15 years old game :)
 * **SMAA Anti-Aliasing** added! (Thanks to SweetFX!)
 * Less than 14 MB.
-* You don't like it? Change it yourself! It's open source!
+* You don't like it? Change it yourself! The source code is here for that!
 * :it: 
+
+Wiki last review: 13th of November, '17
 
 ## Chapters of the guide
 
