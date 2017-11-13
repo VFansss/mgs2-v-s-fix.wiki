@@ -168,8 +168,8 @@ Press **SAVE** and let V's do it's magic!
 
 The **PLAY** and have fun!
 
-[Question about gamepads or ingame actions? Look here!](Troubleshooting-&-Debug-mode)
+🎮 [Question about gamepads or ingame actions? Look here!](Troubleshooting-&-Debug-mode)
 
-[There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug-mode)
+☠️ [There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug-mode)
 
-[Wanna send me something? Or simply say hello? Go here](Contacts)
+🍨 [Wanna pay me an ice cream? Or simply say hello? Go here](Contacts)
