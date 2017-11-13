@@ -1,4 +1,4 @@
-Copyrights of my launcher belong to...me.
+Copyrights of the V's Fix launcher/setupper belong to...myself.
 Copyright © 2017 VFansss
 
 Copyrights for these external libraries/resources belong to the respective owners:
@@ -38,12 +38,12 @@ https://commons.wikimedia.org/wiki/File:360_controller.svg
 Characters icons provided by original Konami Pack, rediscovered by Jusscurio
 https://www.reddit.com/r/metalgearsolid/comments/5m442f/if_you_get_all_the_dog_tags_in_mgs2_it_gives_you/
 
-***
+Ice cream icon made by Freepik from www.flaticon.com 
 
-Everyone has made a big, amazing work.
+Everyone has done a big, amazing work.
 
 Without your work and/or your help I wouldn't never been able to finish my work like I've intended it from the beginning.
 
-Really thanks expecially to nemesis2000 and 0dd14lab. Your work never ceases to amaze me. Thanks again.
+Thanks expecially to nemesis2000 and 0dd14lab. Your work never fails to amaze me. Thanks again.
 
 Kudos++
