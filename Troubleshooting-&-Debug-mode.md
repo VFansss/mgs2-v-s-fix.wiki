@@ -14,7 +14,7 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 | [[images/writing_error.PNG]][See bigger!](images/writing_error.PNG) | Save as above, more or less. Also, be sure that game or any other files inside game directory is already opened/used by you or hackers when you press SAVE button|
 | [[images/widescreen_glitch.jpg]][See bigger!](images/widescreen_glitch.jpg) (Image provided by Frosal6)| ~~Game isn't designed to be viewed in widescreen so this kind of things can happen. Unfortunatelly can't be fixed :(~~ 🆕 FALSE! Thanks to [nemesis2000](Licensing#software-contribution) contribution, from the 1.04 version you can enable the **'optimized FOV'** options from the Resolution tab. this will brilliantly solve the issue :) |
 | Water look strange: like it's missing it's texture | I bet you are playing on a laptop. Be sure that "Laptop mode" is enabled. Also, if you have more than one vga adapter on your laptop (Like a dedicated VGA and an integrated one) be sure to bind game to the correct one you have selected from settings menu. Unfortunatelly this can't be done automatically in any way so you must do it manually! [More info here](Settings-Menu#resolution-tab)  |
-| I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) | WE  | WE | The intro movie or some cutscene seems to freeze, but audio continue to play normally | we |
+| I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) | WE  | WE | The intro movie or some cutscene seems to freeze, but audio continue to play normally | we | we |
 
 ## Known Bugs
 
