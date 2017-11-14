@@ -95,12 +95,14 @@ The PC port (that is a direct port of the Xbox version) makes no exception.
 
 Because a lot of actions are binded to the same buttons, configuring your gamepad can be a real **NIGHTMARE**.
 
-Since there is no reason to get mad in this ungrateful task, I have done this for everybody.
+Since there is no reason to get mad in this ungrateful task, I have done this for everybody else.
+
+[**If you don't know how to perform certain actions or you are curious on how you can do advanced ingame moves,check the Basic Actions tutorial**](Controllers-&-Actions#basic-actions)
 
 There are **2** different layout available, and they can be choosed from the Controls tab:
 
-1. [V's Layout]()
-2. [PS2 Layout]()
+* V's Layout
+* PS2 Layout
 
 * **V's Personal Uber Layout**
 
