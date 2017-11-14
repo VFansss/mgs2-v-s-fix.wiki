@@ -1,6 +1,6 @@
 # Before starting...
 
-To achieve 100% game fidelity, put this song in background!
+To achieve 100% fidelity, put this song in background!
 
 (Open this link in another tab!)
 
@@ -12,11 +12,11 @@ To achieve 100% game fidelity, put this song in background!
 
 # Supported controllers
 
-Originally, MGS2 PC port supported very poorly every type of gamepads. Now, [thanks to Xinput Plus project](https://sites.google.com/site/0dd14lab/xinput-plus), MGS2 V's Fix support **perfectly any Xinput controller type**.
+Originally, MGS2 PC port had a very poor support for every type of gamepad. Now, [thanks to Xinput Plus project](https://sites.google.com/site/0dd14lab/xinput-plus), MGS2 V's Fix support **perfectly any Xinput controller type**.
 
-**What do you mean?** Without going into detail, this mean that **any official Xbox controller and those who perfectly emulate that one are perfectly supported out of the box**
+**What do you mean?** Without going into details, this mean that **any official Xbox controller and those who perfectly emulate that ones are perfectly supported out of the box**
 
-List of working controller:
+🎮 List of working controller:
 
 * [Xbox (360 or One) controllers](Controllers-&-Actions#official-xbox-360-or-one-controllers)
 * [PS2 Controller + Sensitive buttons](Controllers-&-Actions#ps2-controller--sensitive-buttons)
@@ -35,7 +35,7 @@ Easy peasy.
 
 This would require hard work, but can be done.
 
-Unfortunatelly, for now, I don't have the time to support it inside the fix :/
+Unfortunately, for now, I don't have the time to support it inside the fix :/
 
 ## Original PS3 Controller
 
@@ -46,11 +46,11 @@ Connect to your computer, and chose one of the following software/drivers:
 - [SCP Driver](https://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller)
 - [Better DS3](http://betterds3.ciebiera.net/)
 
-**Don't use motioninjoy**: It act like a spyware, and it can be dangerous for your PC.
+**Don't use motioninjoy**: It act like a spyware, and it can be dangerous for your PC. If you want to read why, [check THIS](http://betterds3.ciebiera.net/why/)
 
 ## Original PS4 Controller
 
-Unfortunatelly, I don't have a PS4 controller, and NOBODY I know has it. Sound strange, but...
+Unfortunately, I don't have a PS4 controller, and NOBODY I know has it. Sound strange, but...
 
 Because that, I can't officially support it.
 
@@ -65,19 +65,19 @@ You can download it and try yourself! It's the best I can do!
 3.  Press 'SAVE' button to apply your settings.
 4. Download this archive and extract 'padbtn.ini' inside main game directory (inside 'bin' folder). Overwrite.
 
-If you press 'SAVE' again, the .ini file is overwritten by V's one, so you must do step 4 again.
+❗️ If you press 'SAVE' again, the .ini file is overwritten by V's one, so you must do step 4 again.
 
-[Off course you can buy me a DS4, so we could support it officially. In addition, you've definitely earned a friend!](Contacts#donate)
+[Off course you can buy me a DS4, so we could support it officially. In addition, you've definitely earned a friend!](Contacts#donate) 🍦 
 
 ## Steam Controller
 
 I'm in trouble to support correctly a Steam controller. For two reasons:
 
-* Original game, when started, prompt an UAC Warning that I can't easily remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create issues with Steam + Steam controller, resulting in a unresponsive gamepad.
+* Original game, when started, prompt an UAC Warning that I can't easily remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller, resulting in a unresponsive gamepad.
 
 * I can't create an awesome personalized layout because I don't have a Steam Controller.
 
-[If someone could solve one of the two problems, I would be very happy about it.](Contacts#donate)
+[If someone could solve one of the two problems, I would be very happy about it.](Contacts#donate) 🍦 
 
 ## None of the above
 
@@ -89,17 +89,17 @@ Your last hope is to use a 'Xinput' emulator like [x360 CE](https://www.x360ce.c
 
 # Button layouts
 
-Originally, MGS2 was totally designed to be played on a PS2. The button layout is a directly consequence of that choice, and every consequenced port's playability has suffered for that.
+Originally, MGS2 was totally designed to be played on a PS2. The button layout is a directly consequence of that choice, and every port's playability has suffered for that.
 
 The PC port (that is a direct port of the Xbox version) makes no exception.
 
-Because a lot of actions are binded to the same buttons, configuring your gamepad can be a real **NIGHTMARE**.
+Because a lot of actions are associated to the same buttons by game design, configuring your gamepad can be a real **NIGHTMARE**.
 
 Since there is no reason to get mad in this ungrateful task, I have done this for everybody else.
 
 [**If you don't know how to perform certain actions or you are curious on how you can do advanced ingame moves,check the Basic Actions tutorial**](Controllers-&-Actions#basic-actions)
 
-There are **2** different layout available, and they can be choosed from the Controls tab:
+There are **2** different layout available, and they can be chosen from the Controls tab:
 
 1. V's Layout
 2. PS2 Layout
