@@ -18,9 +18,10 @@ Originally, MGS2 port supported very poorly every type of gamepads. Now, [thanks
 List of working controller:
 
 * [Xbox (360 or One) controllers](Controllers-&-Actions#xbox-360-or-one-controllers)
-* [Original PS3 Controller](Controllers-&-Actions#Original-PS3-Controller)
-* [Original PS4 Controller](Controllers-&-Actions#Original-PS4-Controller)
-* [Steam controller](Controllers-&-Actions#Steam controller)
+* [Original PS3 Controller](Controllers-&-Actions#original-PS3-Controller)
+* [Original PS4 Controller](Controllers-&-Actions#original-PS4-Controller)
+* [Steam controller](Controllers-&-Actions#steam controller)
+* [None of the above](Controllers-&-Actions#none-of-the-above)
 
 ## Official Xbox (360 or One) controllers
 
