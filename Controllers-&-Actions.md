@@ -101,8 +101,8 @@ Since there is no reason to get mad in this ungrateful task, I have done this fo
 
 There are **2** different layout available, and they can be choosed from the Controls tab:
 
-* V's Layout
-* PS2 Layout
+1. V's Layout
+2. PS2 Layout
 
 * **V's Personal Uber Layout**
 
@@ -117,6 +117,12 @@ This is more similar to the PS2 layout button. Good for those that has played th
 # Basic actions
 
 I don't want to spoil you how to play, but I take this opportunity to explain how to do some actions based on different layouts
+
+* [First person](Controllers-&-Actions#first-person)
+* [Hold up and release without shooting](Controllers-&-Actions#hold-up-and-release-without-shooting)
+* [Aim and move at the same time](Controllers-&-Actions#aim-and-move-at-the-same-time)
+* [Use the katana](Controllers-&-Actions#use-the-katana)
+* [Auto Aim](Controllers-&-Actions#auto-aim)
 
 ## First person
 
