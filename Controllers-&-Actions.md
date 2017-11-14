@@ -2,13 +2,13 @@
 
 To achieve 100% game fidelity, put this song in background!
 
-(Click the image!)
+(Open this link in another tab!)
 
 [![Click for background music](https://img.youtube.com/vi/X1H5HPQpXV0/0.jpg)](https://www.youtube.com/watch?v=X1H5HPQpXV0)
 
-1. [Supported controllers](Controllers-&-Actions#Supported-controllers)
-2. [Button layouts](Controllers-&-Actions#Button-layouts)
-3. [Basic actions](Controllers-&-Actions#Basic-actions)
+1. [Supported controllers](Controllers-&-Actions#supported-controllers)
+2. [Button layouts](Controllers-&-Actions#button-layouts)
+3. [Basic actions](Controllers-&-Actions#basic-actions)
 
 # Supported controllers
 
@@ -89,7 +89,7 @@ Your last hope is to use a 'Xinput' emulator like [x360 CE](https://www.x360ce.c
 
 # Button layouts
 
-Originally, MGS2 was totally designed to be played on a PS2. The button layout is a directly consequence of that choice, and every consequenced port's playability has suffered this choice.
+Originally, MGS2 was totally designed to be played on a PS2. The button layout is a directly consequence of that choice, and every consequenced port's playability has suffered for that.
 
 The PC port (that is a direct port of the Xbox version) makes no exception.
 
@@ -113,3 +113,23 @@ This is the more comfortable layout for anyone that hasn't played the game yet, 
 This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
 
 # Basic actions
+
+I don't want to spoil you how to play, but I take this opportunity to explain how to do some actions based on different layouts
+
+##First person
+
+**V's**
+
+To 'TOGGLE' first person view, press R3 (-> press the right stick).
+
+**PS2**
+
+'KEEP PRESSED' R1 to trigger first person view.
+
+**Hold up, without shooting**
+
+**Aim and move at the same time**
+
+**Use the katana**
+
+**Auto Aim**

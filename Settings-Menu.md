@@ -88,7 +88,7 @@ Here you can disable gamepad support or enable it, choosing at the same time one
 
 ❗️ ❗️ ❗️  [You can understand what gamepads are currently supported, how to correctly perform all ingame actions and buttons inside THIS dedicated manual page.](Controllers-&-Actions)
 
-[Understand how layout works they work in the Controllers & Actions manual page](Controllers-&-Actions#button-layouts).
+[Understand how layout works in the Controllers & Actions manual page](Controllers-&-Actions#button-layouts).
 
 ***
 # Graphics Tab
