@@ -2,7 +2,7 @@
 
 To achieve 100% game fidelity, put this song in background!
 
-[[images/BGMusic.PNG]](https://www.youtube.com/watch?v=X1H5HPQpXV0)
+[![Click for background music](https://img.youtube.com/vi/X1H5HPQpXV0/0.jpg)](https://www.youtube.com/watch?v=X1H5HPQpXV0)
 
 1. [Supported controllers](Controllers-&-Actions#Supported-controllers)
 2. [Button layouts](Controllers-&-Actions#Button-layouts)
