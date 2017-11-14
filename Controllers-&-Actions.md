@@ -120,11 +120,11 @@ I don't want to spoil you how to play, but I take this opportunity to explain ho
 
 **V's**
 
-To 'TOGGLE' first person view, press R3 (-> press the right stick).
+To TOGGLE first person view, press R3 (-> press the right stick).
 
 **PS2**
 
-'KEEP PRESSED' R1 to trigger first person view.
+KEEP PRESSED 'RB' (Or R1, depending on view point) to trigger first person view.
 
 **Hold up, without shooting**
 
