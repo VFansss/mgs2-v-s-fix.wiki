@@ -2,6 +2,7 @@
 
 To achieve 100% game fidelity, put this song in background!
 
+(Click the image!)
 [![Click for background music](https://img.youtube.com/vi/X1H5HPQpXV0/0.jpg)](https://www.youtube.com/watch?v=X1H5HPQpXV0)
 
 1. [Supported controllers](Controllers-&-Actions#Supported-controllers)
@@ -14,17 +15,72 @@ Originally, MGS2 port supported very poorly every type of gamepads. Now, [thanks
 
 **What do you mean?** Without going into detail, this mean that **any official Xbox controller and those who perfectly emulate that one are perfectly supported out of the box**
 
-## Xbox (360 or One) controllers
+List of working controller:
+
+* [Xbox (360 or One) controllers](Controllers-&-Actions#xbox-360-or-one-controllers)
+* [Original PS3 Controller](Controllers-&-Actions#Original-PS3-Controller)
+* [Original PS4 Controller](Controllers-&-Actions#Original-PS4-Controller)
+* [Steam controller](Controllers-&-Actions#Steam controller)
+
+## Official Xbox (360 or One) controllers
 
 As mentioned above, if you have an Xbox 360 or a Xbox one controller (either wired or wireless) and is correctly installed and configured on your system, all you have to do is to [enable 360 controller support from Controller tab](Settings-Menu#control-tab) inside the Fix.
 
 Easy peasy.
 
-## Unofficial Xbox (360 or One) controller
+## PS2 Controller + Sensitive buttons
 
-This is a recurrent question, so I'm trying to be clear: as long as it is installed correctly following the manufacturer's instructions, and as long as the system recognizes it as an original controller, it should work out of the box [enabling the 360 controller](Settings-Menu#control-tab)
+This would require hard work, but can be done.
 
-**If it isn't an official Xinput controller -> it can't behave like an original controller**: Fix can't do anything to support it perfectly, so you are out of luck.
+Unfortunatelly, for now, I don't have the time to support it inside the fix :/
+
+## Original PS3 Controller
+
+PS3 controller isn't Xinput natively, so you must emulate it.
+
+Connect to your computer, and chose one of the following software/drivers:
+
+- [SCP Driver](https://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller)
+- [Better DS3](http://betterds3.ciebiera.net/)
+
+*Don't use motioninjoy**: It act like a spyware, and it can be dangerous for your PC.
+
+## Original PS4 Controller
+
+Unfortunatelly, I don't have a PS4 controller, and NOBODY I know has it. Sound strange, but...
+
+Because that, I can't officially support it.
+
+I've developed [a V's LAYOUT FOR DS4](https://goo.gl/ftUJSG) controllers, but I don't have the physical possibility to test it.
+
+You can download it and try yourself! It's the best I can do!
+
+**How to apply it?**
+
+1. Configure your game like you want (Configure your resolution, graphics ecc)
+2. [Enable 360 controller support from Controller tab](Settings-Menu#control-tab)
+3.  Press 'SAVE' button to apply your settings.
+4. Download this archive and extract 'padbtn.ini' inside main game directory (inside 'bin' folder). Overwrite.
+
+If you press 'SAVE' again, the .ini file is overwritten by V's one, so you must do step 4 again.
+
+[Off course you can buy me a DS4, so we could support it officially. In addition, you've definitely earned a friend!](Contacts#donate)
+
+## Steam controller
+
+I'm in trouble to support correctly a Steam controller. For two reasons:
+
+* Original game, when started, prompt an UAC Warning that I can't easily remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This is issues with Steam + Steam controller, resulting in a unresponsive gamepad.
+
+* I can't create an awesome personalized layout because I don't have a Steam Controller.
+
+[If someone could solve one of the two problems, I would be very happy about it.](Contacts#donate)
+
+## None of the above
+
+This is a recurrent question, so I'm trying to be clear: as long as it is installed correctly following the manufacturer's instruction, and as long as the system recognizes it as an original controller, it should work out of the box [enabling the 360 controller](Settings-Menu#control-tab)
+
+**If it isn't an official Xinput controller -> it can't behave like an original controller**: V's Fix can't do anything to support it perfectly, so you are out of luck.
 
 Your last hope is to use a 'Xinput' emulator like [x360 CE](https://www.x360ce.com/). It's easy to support it, but I can't to for you, so how to configure it is out of the scope of this wiki!
 
