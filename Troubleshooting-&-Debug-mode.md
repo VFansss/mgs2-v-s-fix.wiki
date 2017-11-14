@@ -12,9 +12,25 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 | :---: | :---: |
 | [[images/start_error.PNG]][See bigger!](images/start_error.PNG) | To start V's Fix need to apply some preliminary action. All of them need writing rights to game folder. If this error appear mean that V's, for some reason, does not have that permissions. Try to start the game disabling (temporarily) **UAC**, or _start the V's Fix using 'Admin rights'_. If you can't solve in any way [see below](Troubleshooting-&-Debug-mode#debug-mode)|
 | [[images/writing_error.PNG]][See bigger!](images/writing_error.PNG) | Save as above, more or less. Also, be sure that game or any other files inside game directory is already opened/used by you or hackers when you press SAVE button|
-| [[images/widescreen_glitch.jpg]][See bigger!](images/widescreen_glitch.jpg) (Image provided by Frosal6)| Game isn't designed to be viewed in widescreen so this kind of things can happen. Unfortunatelly can't be fixed :( |
-| Water look strange: like it's missing it's texture | I bet you are playing on a laptop. Be sure that "Laptop mode" is enabled. Also, if you have more than one vga adapter on your laptop (Like a dedicated VGA and an integrated one) be sure to bind game to the correct one you have selected from settings menu. Unfortunatelly this can't be done automatically in any way so you must do it manually! [More info here](Settings-Menu#resolution-tab)  |
+| [[images/widescreen_glitch.jpg]][See bigger!](images/widescreen_glitch.jpg) (Image provided by Frosal6)| ~~Game isn't designed to be viewed in widescreen so this kind of things can happen. Unfortunately can't be fixed :(~~ 🆕 FALSE! Thanks to [nemesis2000](Licensing#software-contribution) contribution, from the 1.04 version you can enable the **'optimized FOV'** options from the Resolution tab. This will brilliantly solve the issue :) |
+| Water look strange: like it's missing it's texture | I bet you are playing on a laptop. Be sure that "Laptop mode" is enabled. Also, if you have more than one VGA adapter on your laptop (Like a dedicated VGA and an integrated one) be sure to bind game to the correct one you have selected from settings menu. Unfortunately this can't be done automatically in any way so you must do it manually! [More info here](Settings-Menu#resolution-tab)  |
 | I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) |
+| Movies and cutscene seems to freeze, but I can ear the audio playing in the background as if nothing were wrong | 🆕 Issue solved! 3 different solution, from the easier: 🔵 [Install K-Lite Codec Pack Full. Watch out for unwanted things during install phase!](https://www.codecguide.com/download_kl.htm) 🔵 [Uninstall LAV Filter. Check the last post here](https://github.com/VFansss/mgs2-v-s-fix/issues/1) 🔵 [Blacklist game in LAV filters.](https://pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Substance#Game_freezes_on_intro_video)
+| 🔈 I cannot ear any audio. No music, no effect, nothing. But everything else work as it should | Thanks to **unfussybonsai**! Check [THIS](https://github.com/VFansss/mgs2-v-s-fix/issues/15) issues. You can also check [THIS](https://forums.adobe.com/thread/973133) for reference.
+| 🎮 My gamepad doesn't work as well as I would like | This is a complicate topic. Please, read [THIS](Controllers-&-Actions).
+
+
+## Known Bugs
+
+These bug exist even on the original version, and they aren't caused by my fix. Unfortunately I'm not good enough to adjust them. :expressionless:
+
+| The known bug | My solution |
+| :---: | :---: |
+|With Widescreen Fix, bitmap element will remeain stretched. (Obliviously, but better say it)| Complain Konami|
+| Intro movie (the one that play just after game launching) can freeze on some configuration. Can be skipped pressing any button. **SOLVED!**|Complain Konami, or check the solution above. Or both.|
+|Some game model can sudden become black on cutscene| Complain Konami|
+|On some boss battle audio...disappear completely! **I must return to the main menu, go to SETTINGS and put back SE and Music to the max**. What a silly stupid bug! I can't believe no one saw that during quality check! | Complain Konami|
+|On Tanker chapter the marine commandant speaking video isn't visible or has a green screen on it. It's caused by some Dx8 api that don't work good on recent OS. Even original game has it. The only way to fix it is to play on Windows XP without SP2 (cause SP2 I think will upgrade some Dx library and break something). I didn't have found a way to fix it. If someone know how to deal with that please let me know.| Complain Konami|
 
 ## Debug Mode
 
@@ -31,15 +47,3 @@ You can find **MGS2_VFix_debug.txt** on your desktop.
 It's very useful if you want to understand better what's happening.
 
 Also if you want to report me a bug/problem can be useful to send that file to me so I can look into it and understand better the situation!
-
-## Known Bugs
-
-These bug unfortunatelly exist even on the original version, and they aren't caused by my fix. Unfortunatelly I'm not good enough to adjust them. :expressionless: 
-
-| The known bug | My solution |
-| :---: | :---: |
-|With Widescreen Fix, bitmap element will remeain stretched. (Obliviously, but better say it)| Complain Konami|
-|Intro movie (the one that play just after game launching) can freeze on some configuration. Can be skipped pressing any button.|Complain Konami|
-|Some game model can sudden become black on cutscene| Complain Konami|
-|On some boss battle audio...disappear completely! **I must return to the main menu, go to SETTINGS and put back SE and Music to the max**. What a silly stupid bug! I can't belive no one saw that during quality check! | Complain Konami|
-|On Tanker chapter the marine commandant speaking video isn't visible or has a green screen on it. It's caused by some Dx8 api that don't work good on recent OS. Even original game has it. The only way to fix it is to play on Windows XP without SP2 (cause SP2 I think will upgrade some Dx library and break something). I didn't have found a way to fix it. If someone know how to deal with that please let me know.| Complain Konami|

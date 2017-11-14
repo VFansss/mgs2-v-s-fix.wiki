@@ -1,9 +1,9 @@
 ## Contact Info
 
-Not every time things work like they should.
+Things don't always work as they should.
 I'm not responsible for damage to your PC, your dog or your home.
 
-Bug report? Something to ask? Do you want to say hello?
+Want to report a bug? Something to ask? Do you want to say hello?
 
 Steam - http://steamcommunity.com/id/VFansss/
 
@@ -13,23 +13,23 @@ Reddit Thread - https://www.reddit.com/r/metalgearsolid/comments/59h2jd/metal_ge
 
 ## DONATE
 
-Some spare money to make someone happy?
-Don't waste it into Konami's pachinko, here's some idea:
+Hai qualche soldo in più?
+Don't waste it into Konami's pachinko, here's some ideas:
 
 - Buy me an ice cream or a beer:
-https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=GEJPVWHBKJHZW
+https://paypal.me/VFansss
 
 - Buy me something cool on Steam:
 http://steamcommunity.com/id/VFansss/
 
 ## Regards
-I would like to do extra thanks (not counting those inside the "Licensing" section) to those who helped me to adjust gradually my work, especially those who trusted me right from the beginning.
+I would like to extend further thanks (without forgetting those inside the "Licensing" section) to those who helped me to adjust gradually my work, especially who trusted me right from the beginning.
 
-In alphabetic order (so no one is offended :p ):
+In alphabetical order (so no one is offended :p ):
 
 - 0dd14 (What an amazing project! A real pro!)
 - CyKin_24
-- Edoardo (un giorno riuscirò a fare record in tutte le sfide VR!)
+- Edoardo 'IlCornuto'
 - epicoolguy
 - Frosal6 aka 'eagle eye'
 - hankyuller
@@ -43,9 +43,9 @@ In alphabetic order (so no one is offended :p ):
 - podblob
 - SexyZombieRoo
 - Sgtpepper714
-- SUBJUGATOR001
 - Tomasak
 - ToppestOfDogs
 - Unleashed2k 
+- warmach1ne
 
-And thanks to everybody has reported me bugs, mistakes or oversights, or simply have thanked me for my work. Maybe can be hard to belive but I've really appreciated that. Keep up the good work to everybody.
+And thanks to everybody who has reported me bugs, mistakes or oversights, or simply have thanked me for my work. Maybe can be hard to belive but I've really appreciated that. Keep up the good work to everybody.
