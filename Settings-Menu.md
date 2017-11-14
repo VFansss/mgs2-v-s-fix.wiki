@@ -82,22 +82,13 @@ Choose the one you prefer (if more than one appear) and be sure that is coherent
 
 :information_source: Gamepad inputs restored thanks to XInput Plus software done by 0dd14
 
-The only available option here is to restore automatically xbox 360 gamepad support.
+The only available option here is to trigger the xbox 360 gamepad support.
 
-:information_source: If you have some driver for other kinds of gamepad (Like a PS3 gamepad) that emulate xbox360 gamepad this will work anyway.
+Here you can disable gamepad support or enable it, choosing at the same time one of the available layouts.
 
 ❗️ ❗️ ❗️  [You can understand what gamepads are currently supported, how to correctly perform all ingame actions and buttons inside THIS dedicated manual page.](Controllers-&-Actions)
 
-Here you can disable gamepad support or choosing one of the 2 available button layout:
-
-* **V's Personal Uber Layout**
-
-This is the more comfortable layout for anyone that hasn't played the game yet, or has played the Xbox version (it share with it some similarity). 
-
-* **PS2 Style Layout**
-
-This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
-
+[Understand how layout works they work in the Controllers & Actions manual page](Controllers-&-Actions#button-layouts).
 
 ***
 # Graphics Tab
@@ -106,7 +97,7 @@ This is more similar to the PS2 layout button. Good for those that has played th
 
 **1) Various Graphics Option**
 
-These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it with parsimony. :fire: :fire_engine: 
+These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it with parsimony. :fire: :fire_engine:
 
 :warning: On some config 'Model Quality' on HIGH can result to graphical glitches. Use it at your risk.
 
@@ -120,7 +111,7 @@ These option are pretty straight to understand. If you have a Desktop PC set all
 
 :information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
 
-Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine: 
+Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine:
 
 :exclamation: Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen on game startup**
 
@@ -139,7 +130,7 @@ They were present inside the original configurator in 4 different checkbox:
 
 I've included them under one single option.
 
-I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog: 
+I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog:
 
 ***
 # Other Tab

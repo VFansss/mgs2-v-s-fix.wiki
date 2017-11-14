@@ -3,6 +3,7 @@
 To achieve 100% game fidelity, put this song in background!
 
 (Click the image!)
+
 [![Click for background music](https://img.youtube.com/vi/X1H5HPQpXV0/0.jpg)](https://www.youtube.com/watch?v=X1H5HPQpXV0)
 
 1. [Supported controllers](Controllers-&-Actions#Supported-controllers)
@@ -11,7 +12,7 @@ To achieve 100% game fidelity, put this song in background!
 
 # Supported controllers
 
-Originally, MGS2 port supported very poorly every type of gamepads. Now, [thanks to Xinput Plus project](https://sites.google.com/site/0dd14lab/xinput-plus), MGS2 V's Fix support **perfectly any Xinput controller type**.
+Originally, MGS2 PC port supported very poorly every type of gamepads. Now, [thanks to Xinput Plus project](https://sites.google.com/site/0dd14lab/xinput-plus), MGS2 V's Fix support **perfectly any Xinput controller type**.
 
 **What do you mean?** Without going into detail, this mean that **any official Xbox controller and those who perfectly emulate that one are perfectly supported out of the box**
 
@@ -45,7 +46,7 @@ Connect to your computer, and chose one of the following software/drivers:
 - [SCP Driver](https://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller)
 - [Better DS3](http://betterds3.ciebiera.net/)
 
-*Don't use motioninjoy**: It act like a spyware, and it can be dangerous for your PC.
+**Don't use motioninjoy**: It act like a spyware, and it can be dangerous for your PC.
 
 ## Original PS4 Controller
 
@@ -72,7 +73,7 @@ If you press 'SAVE' again, the .ini file is overwritten by V's one, so you must 
 
 I'm in trouble to support correctly a Steam controller. For two reasons:
 
-* Original game, when started, prompt an UAC Warning that I can't easily remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This is issues with Steam + Steam controller, resulting in a unresponsive gamepad.
+* Original game, when started, prompt an UAC Warning that I can't easily remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create issues with Steam + Steam controller, resulting in a unresponsive gamepad.
 
 * I can't create an awesome personalized layout because I don't have a Steam Controller.
 
@@ -87,5 +88,26 @@ This is a recurrent question, so I'm trying to be clear: as long as it is instal
 Your last hope is to use a 'Xinput' emulator like [x360 CE](https://www.x360ce.com/). It's easy to support it, but I can't to for you, so how to configure it is out of the scope of this wiki!
 
 # Button layouts
+
+Originally, MGS2 was totally designed to be played on a PS2. The button layout is a directly consequence of that choice, and every consequenced port's playability has suffered this choice.
+
+The PC port (that is a direct port of the Xbox version) makes no exception.
+
+Because a lot of actions are binded to the same buttons, configuring your gamepad can be a real **NIGHTMARE**.
+
+Since there is no reason to get mad in this ungrateful task, I have done this for everybody.
+
+There are **2** different layout available, and they can be choosed from the Controls tab:
+
+1. [V's Layout]()
+2. [PS2 Layout]()
+
+* **V's Personal Uber Layout**
+
+This is the more comfortable layout for anyone that hasn't played the game yet, or has played the Xbox version (it share with it some similarity).
+
+* **PS2 Style Layout**
+
+This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
 
 # Basic actions
