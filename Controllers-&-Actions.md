@@ -108,6 +108,8 @@ There are **2** different layout available, and they can be choosed from the Con
 
 This is the more comfortable layout for anyone that hasn't played the game yet, or has played the Xbox version (it share with it some similarity).
 
+Also, in my opinion, this layout is better for doing high scores in VR Mode!
+
 * **PS2 Style Layout**
 
 This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
@@ -126,10 +128,59 @@ To TOGGLE first person view, press R3 (-> press the right stick).
 
 KEEP PRESSED 'RB' (Or R1, depending on view point) to trigger first person view.
 
-**Hold up, without shooting**
+## Hold up and release without shooting
 
-**Aim and move at the same time**
+**V's**
 
-**Use the katana**
+This [is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs): there are different buttons for doing it with a 'pistol' or an 'assault rifle'
 
-**Auto Aim**
+Pistol: Aim with your pistol. Then, to release without shooting, KEEP PRESSED L3 (-> the left stick), than release your AIM button (X on the xbox gamepad, [] on the playstation gamepad), than you can 'RELEASE L3'.
+
+Summarizing: KEEP PRESSED AIM BUTTON -> KEEP PRESSED L3 -> RELEASE AIM -> (when the character lowers the weapon) RELEASE L3.
+
+Assault rifle: KEEP PRESSED RB (Or R1, depending on view point), than AIM. Release RB to shoot. Release AIM (With RB pressed) to lower the weapon.
+
+Summarizing: KEEP PRESSED DB -> KEEP PRESSED AIM BUTTON -> RELEASE RB TO SHOOT -> RELEASE AIM BUTTON (when you are tired.)
+
+**PS2**
+
+This is slightly different for Pistol and Assault Rifle
+
+Pistol: Aim with your pistol. Then, to release without shooting, KEEP PRESSED L3 (-> the left stick), than release your AIM button (X on the xbox gamepad, [] on the playstation gamepad), than you can 'RELEASE L3'.
+
+Summarizing: KEEP PRESSED AIM BUTTON -> KEEP PRESSED L3 -> RELEASE AIM -> (when the character lowers the weapon) RELEASE L3.
+
+Assault rifle: KEEP PRESSED L3 (-> the left stick), than AIM. Release L3 to shoot. Release AIM (With L3 pressed) to lower the weapon.
+
+Summarizing: KEEP PRESSED L3 -> KEEP PRESSED AIM BUTTON -> RELEASE L3 TO SHOOT -> RELEASE AIM BUTTON (when you are tired.)
+
+
+## Aim and move at the same time
+
+**Both V's & PS2**
+
+Aim with your weapon. Then, when you are NOT in first person, keep pressed 'LB' (Or L1, depending on view point) and move with the 'left stick'.
+
+## Use the katana
+
+**V's**
+
+Just like the original Xbox release.
+
+Use the 'right stick' to swing the katana.
+
+Use the 'RB' (Or R1, depending on view point) button to do a jab.
+
+**PS2**
+
+Just like the original PS2 release.
+
+Use the 'right stick' to swing the katana.
+
+Press press R3 (-> press the right stick) to do a jab.
+
+## Auto Aim
+
+**Both V's & PS2**
+
+Aim your weapon. Then, either in First Person or in normal view, press 'LB' (Or L1, depending on view point) and, if there is anything targettable on view, your aim will automatically center the target.
