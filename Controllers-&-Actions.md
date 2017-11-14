@@ -116,7 +116,7 @@ This is more similar to the PS2 layout button. Good for those that has played th
 
 I don't want to spoil you how to play, but I take this opportunity to explain how to do some actions based on different layouts
 
-##First person
+## First person
 
 **V's**
 
