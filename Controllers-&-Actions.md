@@ -17,10 +17,11 @@ Originally, MGS2 port supported very poorly every type of gamepads. Now, [thanks
 
 List of working controller:
 
-* [Xbox (360 or One) controllers](Controllers-&-Actions#xbox-360-or-one-controllers)
-* [Original PS3 Controller](Controllers-&-Actions#original-PS3-Controller)
-* [Original PS4 Controller](Controllers-&-Actions#original-PS4-Controller)
-* [Steam controller](Controllers-&-Actions#steam controller)
+* [Xbox (360 or One) controllers](Controllers-&-Actions#official-xbox-360-or-one-controllers)
+* [PS2 Controller + Sensitive buttons](Controllers-&-Actions#ps2-controller--sensitive-buttons)
+* [Original PS3 Controller](Controllers-&-Actions#original-ps3-controller)
+* [Original PS4 Controller](Controllers-&-Actions#original-ps4-controller)
+* [Steam controller](Controllers-&-Actions#steam-controller)
 * [None of the above](Controllers-&-Actions#none-of-the-above)
 
 ## Official Xbox (360 or One) controllers
@@ -67,7 +68,7 @@ If you press 'SAVE' again, the .ini file is overwritten by V's one, so you must 
 
 [Off course you can buy me a DS4, so we could support it officially. In addition, you've definitely earned a friend!](Contacts#donate)
 
-## Steam controller
+## Steam Controller
 
 I'm in trouble to support correctly a Steam controller. For two reasons:
 
