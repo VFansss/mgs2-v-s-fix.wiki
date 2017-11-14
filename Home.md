@@ -36,7 +36,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Change it yourself! The source code is here for that!
 * :it: 
 
-Wiki last review: 13th of November, '17
+Wiki last review: 14th of November, '17
 
 ## Chapters of the guide
 
