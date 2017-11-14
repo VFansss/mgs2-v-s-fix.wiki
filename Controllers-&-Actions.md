@@ -116,7 +116,7 @@ This is more similar to the PS2 layout button. Good for those that has played th
 
 # Basic actions
 
-I don't want to spoil you how to play, but I take this opportunity to explain how to do some actions based on different layouts
+I don't want to spoil you how to play but I take this opportunity to explain how to do some special actions based on different layouts
 
 * [First person](Controllers-&-Actions#first-person)
 * [Hold up and release without shooting](Controllers-&-Actions#hold-up-and-release-without-shooting)
