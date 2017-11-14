@@ -15,7 +15,7 @@
 * [Graphics Tab](Settings-Menu#graphics-tab)
 * [Other Tab](Settings-Menu#other-tab)
 
-## [Controllers, buttons & basic actions](Controllers-&-Actions)
+## 🎮 [Controllers, buttons & basic actions](Controllers-&-Actions)
 
 * [Supported controllers](Controllers-&-Actions#supported-controllers)
 * [Button layouts](Controllers-&-Actions#button-layouts)
