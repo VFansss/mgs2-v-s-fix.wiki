@@ -2,7 +2,7 @@
 
 To achieve 100% fidelity, put this song in background!
 
-(Open this link in another tab!)
+(This image is a link! Open it in another tab!)
 
 [![Click for background music](https://img.youtube.com/vi/X1H5HPQpXV0/0.jpg)](https://www.youtube.com/watch?v=X1H5HPQpXV0)
 
