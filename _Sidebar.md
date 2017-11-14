@@ -17,6 +17,10 @@
 
 ## [Controllers, buttons & basic actions](Controllers-&-Actions)
 
+* [Supported controllers](Controllers-&-Actions#Supported-controllers)
+* [Button layouts](Controllers-&-Actions#Button-layouts)
+* [Basic actions](Controllers-&-Actions#Basic-actions)
+
 ## [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
 * [Common problems & Common solutions](Troubleshooting-&-Debug-mode#common-problems--common-solutions)
