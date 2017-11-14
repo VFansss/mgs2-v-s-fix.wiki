@@ -1,6 +1,6 @@
 # [Index + Download Link](home)
 
-## [Downloading & Installing](Downloading-&-Installing)
+## ⬇️ [Downloading & Installing](Downloading-&-Installing)
 
 * [Requirements](Downloading-&-Installing#requirements)
 * [Installing the game](Downloading-&-Installing#installing-the-game)
@@ -8,7 +8,7 @@
 * [Unzipping the fix](Downloading-&-Installing#unzipping-the-fix)
 * [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
 
-## [Understanding Settings Menu](Settings-Menu)
+## ⚙️ [Understanding Settings Menu](Settings-Menu)
 
 * [Resolution Tab](Settings-Menu#resolution-tab)
 * [Controls Tab](Settings-Menu#control-tab)
@@ -21,18 +21,18 @@
 * [Button layouts](Controllers-&-Actions#button-layouts)
 * [Basic actions](Controllers-&-Actions#basic-actions)
 
-## [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
+## 😑 [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
 * [Common problems & Common solutions](Troubleshooting-&-Debug-mode#common-problems--common-solutions)
 * [Debug Mode](Troubleshooting-&-Debug-mode#debug-mode)
 * [Known Bugs](Troubleshooting-&-Debug-mode#known-bugs)
 
-## [Licensing & Contributions](Licensing)
+## ❓ [Licensing & Contributions](Licensing)
 
 * [Software contribution](Licensing#software-contribution)
 * [Art contribution](Licensing#art-contribution)
 
-## [Contacts info & Thanks to friends](Contacts)
+## 👏 [Contacts info & Thanks to friends](Contacts)
 
 * [Contact Info](Contacts#contact-info)
 * [DONATE](Contacts#donate)
