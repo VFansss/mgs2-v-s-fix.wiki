@@ -32,7 +32,7 @@
 * [Software contribution](Licensing#software-contribution)
 * [Art contribution](Licensing#art-contribution)
 
-## 👏 [Contacts info & Thanks to friends](Contacts)
+## 💪 [Contacts info & Thanks to friends](Contacts)
 
 * [Contact Info](Contacts#contact-info)
 * [DONATE](Contacts#donate)
