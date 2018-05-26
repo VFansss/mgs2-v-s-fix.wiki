@@ -54,7 +54,7 @@ You will play the game inside a window, on Windows. Fantastic.
 
 **5) Laptop Mode**
 
-🆕 From the 1.05 this option is no longer necessary neither present. I keep it here only as a memorial 😄 
+🆕 From the 1.05 this option is no longer necessary. I keep it here only as a memorial 😄 
 
 :exclamation: Pay attention
 
