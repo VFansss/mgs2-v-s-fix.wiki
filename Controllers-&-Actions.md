@@ -50,24 +50,11 @@ Connect to your computer, and chose one of the following software/drivers:
 
 ## Original PS4 Controller
 
-Unfortunately, I don't have a PS4 controller, and NOBODY I know has it. Sound strange, but...
+🆕 From the 1.05 Version you can simply enable the DualShock4 support from the 'Controls' tab!
 
-Because that, I can't officially support it.
+A lot of people has helped me to test things (because I never had a PS4 controller in my hands! Technically I didn't even know how is physically built) so this is a truly success by the community!
 
-I've developed [a V's LAYOUT FOR DS4](https://goo.gl/ftUJSG) controllers, but I don't have the physical possibility to test it.
-
-You can download it and try yourself! It's the best I can do!
-
-**How to apply it?**
-
-1. Configure your game like you want (Configure your resolution, graphics ecc)
-2. [Enable 360 controller support from Controller tab](Settings-Menu#control-tab)
-3.  Press 'SAVE' button to apply your settings.
-4. Download this archive and extract 'padbtn.ini' inside main game directory (inside 'bin' folder). Overwrite.
-
-❗️ If you press 'SAVE' again, the .ini file is overwritten by V's one, so you must do step 4 again.
-
-[Off course you can buy me a DS4, so we could support it officially. In addition, you've definitely earned a friend!](Contacts#donate) 🍦 
+Thanks guys!
 
 ## Steam Controller
 
