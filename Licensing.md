@@ -65,6 +65,8 @@ https://www.reddit.com/r/metalgearsolid/comments/5m442f/if_you_get_all_the_dog_t
 
 Ice cream icon made by Freepik from www.flaticon.com 
 
+GitHub logo and trademark is property of GitHub, Inc.
+
 Everyone has done a big, amazing work.
 
 Without your work and/or your help I wouldn't never been able to finish my work like I've intended it from the beginning.
