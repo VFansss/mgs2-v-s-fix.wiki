@@ -4,7 +4,7 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for **1.04** (Release date: 11th of November, '17)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.04/MGS.V.s.Fix.v1.04.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.05** (Release date: 27th of March, '18)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.05/MGS.V.s.Fix.v1.05.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 ## What is MGS2 V's Fix?
@@ -33,11 +33,12 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Controller **vibration and trigger** functionality restored (thanks to XInput Plus project by 0dd14!)
 * Graphic setup, if you have a crappy PC and can't afford to max out a 15 years old game :)
 * **SMAA Anti-Aliasing** added! (Thanks to SweetFX!)
-* Less than 14 MB.
+* Less than 13 MB.
+* Check fix updates directly from the fix itself (NB: is not done automatically)
 * You don't like it? Change it yourself! The source code is here for that!
 * Made In Italy :it: 
 
-Wiki last review: 26th of March, '18
+Wiki last review: 27th of March, '18
 
 ## Chapters of the guide
 
