@@ -29,7 +29,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Automatic fix for every model of VGA adapter (Nvidia, AMD or Intel)
 * Semi-automatic laptop fix included (it solve some conflicts with internal GPU adapter)
 * 🎮 **Xbox and DualShock4 Controllers are directly supported from the Fix!**
-* 🎮 **2 different buttons layout**: a my personal custom config + the original **PS2 layout**!
+* 🎮 **2 different buttons layouts**: a my personal custom config + the original **PS2 layout**!
 * Controller **vibration and trigger** functionality restored (thanks to XInput Plus project by 0dd14!)
 * Graphic setup, if you have a crappy PC and can't afford to max out a 15 years old game :)
 * **SMAA Anti-Aliasing** added! (Thanks to SweetFX!)
