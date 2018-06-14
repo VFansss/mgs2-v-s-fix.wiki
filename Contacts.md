@@ -36,11 +36,13 @@ In particular I would like to thank in alphabetical order (so no one is offended
 - ChillDude from Brazil - You use a DS4? Remember to thank him
 - Chris Flores
 - CyKin_24
+- DoctorDizzyspinner
 - Edoardo 'IlCornuto' & La Madina Company
+- El-Hack - You ruined my dinner :D
+- epicoolguy
 - EVERYONE from the GitHub community - Thanks, mates!
 - EVERYONE from the MGS HACKERS OF LIBERTY forum!
 - EVERYONE from r/metalgearsolid community!
-- epicoolguy
 - Fans Sine Manicis
 - Frosal6 aka 'eagle eye'
 - hankyuller
@@ -60,6 +62,7 @@ In particular I would like to thank in alphabetical order (so no one is offended
 - nemesis2000 (Thanks you 2 times :p )
 - oniZM (Che pazienza che ci vuole!)
 - otaviomad - Thanks for the bug report!
+- PleasuringYou - inspiring name, uh?
 - podblob
 - Rhyzak - He knows why
 - Santiago L. - Thanks, my friend
