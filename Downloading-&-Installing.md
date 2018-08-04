@@ -28,7 +28,7 @@ No patch, no other fix!
 
 Scroll down a little and after the **Downloads** title choose the first link.
 
-Beware to not download the source code (If you want to game isn't required :+1: )
+Beware to not download the source code (If you want only to play isn't required :+1: )
 
 [Alternatively you can found the direct link on Wiki homepage](Home)
 
