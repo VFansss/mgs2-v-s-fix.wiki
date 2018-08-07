@@ -12,17 +12,21 @@ To achieve 100% fidelity, put this song in background!
 
 # Supported controllers
 
-Originally, MGS2 PC port had a very poor support for every type of gamepad. Now, [thanks to Xinput Plus project](https://sites.google.com/site/0dd14lab/xinput-plus), MGS2 V's Fix support **perfectly any Xinput controller type**.
+Originally, MGS2 PC port had a very poor support for every type of gamepad.
+
+Now, [thanks to Xinput Plus project](https://sites.google.com/site/0dd14lab/xinput-plus), MGS2 V's Fix support **perfectly any Xinput controller type**.
 
 **What do you mean?** Without going into details, this mean that **any official Xbox controller and those who perfectly emulate that ones are perfectly supported out of the box**
 
-🎮 List of working controller:
+Also, thanks a lot of people that have helped me, other kind of gamepad are officially supported. Please check out the list below to understand better how make them 100% compatible with the game.
+
+🎮 List of known controllers:
 
 * [Xbox (360 or One) controllers](Controllers-&-Actions#official-xbox-360-or-one-controllers)
 * [PS2 Controller + Sensitive buttons](Controllers-&-Actions#ps2-controller--sensitive-buttons)
 * [Original PS3 Controller](Controllers-&-Actions#original-ps3-controller)
-* [Original PS4 Controller](Controllers-&-Actions#original-ps4-controller)
-* [Steam controller](Controllers-&-Actions#steam-controller)
+* [Original PS4 DualShock Controller](Controllers-&-Actions#original-ps4-controller)
+* [Steam controller(s)](Controllers-&-Actions#steam-controller(s))
 * [None of the above](Controllers-&-Actions#none-of-the-above)
 
 ## Official Xbox (360 or One) controllers
@@ -33,15 +37,15 @@ Easy peasy.
 
 ## PS2 Controller + Sensitive buttons
 
-This would require hard work, but can be done.
+This is not supported, and would require hard work, but can be done.
 
-Unfortunately, for now, I don't have the time to support it inside the fix :/
+Unfortunately, for now, I don't have the time to support it inside the fix, but it would be a very cool things to do :/
 
 ## Original PS3 Controller
 
 PS3 controller isn't Xinput natively, so you must emulate it.
 
-Connect to your computer, and chose one of the following software/drivers:
+Connect it to your computer through the USB Cable, and chose one of the following software/drivers:
 
 - [SCP Driver](https://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller)
 - [Better DS3](http://betterds3.ciebiera.net/)
@@ -50,13 +54,17 @@ Connect to your computer, and chose one of the following software/drivers:
 
 ## Original PS4 Controller
 
-🆕 From the 1.05 Version you can simply enable the DualShock4 support from the 'Controls' tab!
+🆕 From the 1.6 Version you can simply enable the DualShock4 support from the 'Controls' tab!
+
+**No external software, like DS4Windows, is required** to make it working. All you have to do is plug it into the PC, let recognize it by Windows10 like a directInput controller and [enable the DS4 support from Controller tab](Settings-Menu#control-tab) inside the Fix.
 
 A lot of people has helped me to test things (because I never had a PS4 controller in my hands! Technically I didn't even know how is physically built) so this is a truly success by the community!
 
-Thanks guys!
+Check the regards page to see who are the authors of this beautiful thing! Thanks guys!
 
-## Steam Controller
+❗️ NB: If you are using the DS4 through Steam is an another things, and please check the 'Steam Controller(s)' section.
+
+## Steam Controller(s)
 
 I'm in trouble to support correctly a Steam controller. For two reasons:
 
