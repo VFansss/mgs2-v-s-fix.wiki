@@ -58,7 +58,7 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 **No external software, like DS4Windows, is required** to make it working. All you have to do is plug it into the PC, let recognize it by Windows10 like a directInput controller and [enable the DS4 support from Controller tab](Settings-Menu#control-tab) inside the Fix.
 
-A lot of people has helped me to test things (because I never had a PS4 controller in my hands! Technically I didn't even know how is physically built) so this is a truly success by the community!
+A lot of people has helped me to test this thing (because I don't have a PS4 neither a DualShock4, neither a friend that have it 😬 ) so this is a truly success by the community! [HINT: Off course you can always gift it to me 😄 ](https://github.com/VFansss/mgs2-v-s-fix/wiki/Contacts#donate)
 
 Check the regards page to see who are the authors of this beautiful thing! Thanks guys!
 
@@ -66,17 +66,17 @@ Check the regards page to see who are the authors of this beautiful thing! Thank
 
 ## Steam Controller(s)
 
-Regardless if you are using a Steam Controller (the funny controller without analogues lever) or another kind of strange joystick/gamepad through Steam drivers, you are facing the same issue.
+Regardless if you are using a Steam Controller (the funny one with touchpads) or another kind of strange joystick/gamepad through Steam drivers, you are facing the same issue.
 
 The original game, when started, prompt an UAC Warning that I can't remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller(s), resulting in an unresponsive gamepad.
 
-Even though I don't have a steam controller myself (But I would very interested to try it, I have to admit!) I can't officially support it inside the V's Fix. If one day I will be able to have one in my hand, I will do my best to **(WIP)**
+Even though I don't have a Steam Controller myself ([HINT: you can make my day gifting something to me 😄 ](https://github.com/VFansss/mgs2-v-s-fix/wiki/Contacts#donate)), **w1lddog2 has reported me a fantastic tutorial to make Steam working good with the game!** [Check this issue to learn everything about it!](https://github.com/VFansss/mgs2-v-s-fix/issues/45)
 
 ## None of the above
 
-This is a recurrent question, so I'm trying to be clear: as long as it is installed correctly following the manufacturer's instruction, and as long as the system recognizes it as an original controller, it should work out of the box [enabling the 360 controller](Settings-Menu#control-tab)
+This is a recurrent question, so I'm trying to be clear: as long as it is installed correctly following the manufacturer's instruction, and as long as the system recognizes it as an original Xbox controller, it should work out of the box [enabling the 360 controller](Settings-Menu#control-tab)
 
-**If it isn't an official Xinput controller -> it can't behave like an original controller**: V's Fix can't do anything to support it perfectly, so you are out of luck.
+**If it isn't an official Xinput controller -> it can't behave like an original Xbox controller** -> V's Fix can't do anything to support it perfectly, so you are out of luck.
 
 Your last hope is to use a 'Xinput' emulator like [x360 CE](https://www.x360ce.com/). It's easy to support it, but I can't to for you, so how to configure it is out of the scope of this wiki!
 
