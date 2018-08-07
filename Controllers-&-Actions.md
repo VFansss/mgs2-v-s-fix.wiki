@@ -26,7 +26,7 @@ Also, thanks a lot of people that have helped me, other kind of gamepad are offi
 * [PS2 Controller + Sensitive buttons](Controllers-&-Actions#ps2-controller--sensitive-buttons)
 * [Original PS3 Controller](Controllers-&-Actions#original-ps3-controller)
 * [Original PS4 DualShock Controller](Controllers-&-Actions#original-ps4-controller)
-* [Steam controller(s)](Controllers-&-Actions#steam-controller(s))
+* [Steam controller(s)](Controllers-&-Actions#steam-controller)
 * [None of the above](Controllers-&-Actions#none-of-the-above)
 
 ## Official Xbox (360 or One) controllers
@@ -66,13 +66,11 @@ Check the regards page to see who are the authors of this beautiful thing! Thank
 
 ## Steam Controller(s)
 
-I'm in trouble to support correctly a Steam controller. For two reasons:
+Regardless if you are using a Steam Controller (the funny controller without analogues lever) or another kind of strange joystick/gamepad through Steam drivers, you are facing the same issue.
 
-* Original game, when started, prompt an UAC Warning that I can't easily remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller, resulting in a unresponsive gamepad.
+The original game, when started, prompt an UAC Warning that I can't remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller(s), resulting in an unresponsive gamepad.
 
-* I can't create an awesome personalized layout because I don't have a Steam Controller.
-
-[If someone could solve one of the two problems, I would be very happy about it.](Contacts#donate) 🍦 
+Even though I don't have a steam controller myself (But I would very interested to try it, I have to admit!) I can't officially support it inside the V's Fix. If one day I will be able to have one in my hand, I will do my best to **(WIP)**
 
 ## None of the above
 
