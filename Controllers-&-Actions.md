@@ -26,7 +26,7 @@ Also, thanks a lot of people that have helped me, other kind of gamepad are offi
 * [PS2 Controller + Sensitive buttons](Controllers-&-Actions#ps2-controller--sensitive-buttons)
 * [Original PS3 Controller](Controllers-&-Actions#original-ps3-controller)
 * [Original PS4 DualShock Controller](Controllers-&-Actions#original-ps4-controller)
-* [Steam controller(s)](Controllers-&-Actions#steam-controller)
+* [Steam controller(s)](Controllers-&-Actions#steam-controllers)
 * [None of the above](Controllers-&-Actions#none-of-the-above)
 
 ## Official Xbox (360 or One) controllers
