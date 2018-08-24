@@ -56,13 +56,33 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 🆕 From the 1.6 Version you can simply enable the DualShock4 support from the 'Controls' tab!
 
-**No external software, like DS4Windows, is required** to make it working. All you have to do is plug it into the PC, let recognize it by Windows10 like a directInput controller and [enable the DS4 support from Controller tab](Settings-Menu#control-tab) inside the Fix.
+**No external software is required** to make it working. All you have to do is plug it into the PC, let recognize it by **Windows10** like a DirectInput controller and [enable the DS4 support from Controller tab](Settings-Menu#control-tab) inside the Fix.
+
+❗️ **If Windows doesn't recognize the DS4 gamepad as an usable gamepad** i.e. gamepad is recharging it but is unusable from any game (this can happen if you have certain configuration of Windows10 or you are using Windows7) please check the **'Use DS4 with 'DS4Windows' instead'** chapter below.
+
+❗️ The DS4 will not vibrate because vibration isn't compatible with MGS2! (= vibration doesn't work with DirectInput games without extra software). **If you want to enjoy the vibration, please check the 'Use DS4 with 'DS4Windows' instead'** chapter below.
+
+### Use DS4 with 'DS4Windows' instead
+
+If don't like/want/can use the DS4 from the Fix (as a DirectInput controller) you can simply emulate an Xbox controller (a Xinput gamepad) using a fantastic tool called DS4Windows.
+
+You can download it from [HERE](http://ds4windows.com/)
+
+* Install '[DS4 Windows' (= Xinput gamepad emulator)
+* Open 'DS4Windows.exe'
+* Add the game .exe to it, and be sure that the gamepad is properly recognized
+* Open the V's Fix, press 'SETTINGS', go to the 'Controls' tab and select the 'Xbox' gamepad from the fix instead of 'Dualshock 4'.
+* Start the game while the software is opened.
+
+❗️ If it seems that the game is receiving "double inputs" (you press a button but the game does the action 2 times, or it lags considerably), open DS4Windows, go to 'SETTINGS' and enable 'Hide DS4 Controller'.
+
+### Other important things
+
+❗️ NB: If you are using the DS4 through Steam is an another things, and please check the 'Steam Controller(s)' section.
 
 A lot of people has helped me to test this thing (because I don't have a PS4 neither a DualShock4, neither a friend that have it 😬 ) so this is a truly success by the community! [HINT: Off course you can always gift it to me 😄 ](https://github.com/VFansss/mgs2-v-s-fix/wiki/Contacts#donate)
 
 Check the regards page to see who are the authors of this beautiful thing! Thanks guys!
-
-❗️ NB: If you are using the DS4 through Steam is an another things, and please check the 'Steam Controller(s)' section.
 
 ## Steam Controller(s)
 
