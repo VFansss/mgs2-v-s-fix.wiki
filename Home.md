@@ -38,7 +38,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Change it yourself! The source code is here for that!
 * Made In Italy :it: 
 
-Wiki last review: 27th of March, '18
+Wiki last review: 24th of August, '18
 
 ## Chapters of the guide
 
