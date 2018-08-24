@@ -39,11 +39,14 @@ Debug mode is introduced in v1.03 and help me to identify what goes wrong with t
 * Launching MGS2SSetup.exe using "-debug" (without quote) parameter
 * Creating a file inside GAME DIRECTORY/bin folder with this name (without quote): "debug.sss"
 
-What's happen after that?
+What will happen next?
 
-When fix is launched it will log all it's action inside a .txt file.
-You can find **MGS2_VFix_debug.txt** on your desktop.
+When fix is launched, press 'SETTINGS' and then 'SAVE', and the fix will log a lot of useful things inside a .txt file called **MGS2_VFix_debug.txt**, that you can find on your desktop.
 
-It's very useful if you want to understand better what's happening.
+In addition, if you want to send me what happened when you opened the game last time (very useful if the game is crashing or something like that) you can also send me the **last.log** file you can find inside the game folder.
+
+These 2 files are REALLY helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
+
+You can send me the file privately, or opening a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues)
 
 Also if you want to report me a bug/problem can be useful to send that file to me so I can look into it and understand better the situation!
