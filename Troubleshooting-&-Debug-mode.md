@@ -41,7 +41,7 @@ Debug mode is introduced in v1.03 and help me to identify what goes wrong with t
 
 What will happen next?
 
-When fix is launched, press 'SETTINGS' and then 'SAVE', and the fix will log a lot of useful things inside a .txt file called **MGS2_VFix_debug.txt**, that you can find on your desktop.
+When fix is open, press 'SETTINGS' and then 'SAVE', and the fix will log a lot of useful things inside a .txt file called **MGS2_VFix_debug.txt**, that you can find on your desktop.
 
 In addition, if you want to send me what happened when you opened the game last time (very useful if the game is crashing or something like that) you can also send me the **last.log** file you can find inside the game folder.
 
