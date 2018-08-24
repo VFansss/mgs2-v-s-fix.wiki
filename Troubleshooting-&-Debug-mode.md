@@ -47,6 +47,4 @@ In addition, if you want to send me what happened when you opened the game last 
 
 These 2 files are REALLY helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
 
-You can send me the file privately, or opening a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues)
-
-Also if you want to report me a bug/problem can be useful to send that file to me so I can look into it and understand better the situation!
+You can send me the file(s) privately, or opening a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and then uploading them!
