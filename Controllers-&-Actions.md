@@ -68,7 +68,7 @@ If don't like/want/can use the DS4 from the Fix (as a DirectInput controller) yo
 
 You can download it from [HERE](http://ds4windows.com/)
 
-* Install '[DS4 Windows' (= Xinput gamepad emulator)
+* Install DS4Windows (= Xinput gamepad emulator)
 * Open 'DS4Windows.exe'
 * Add the game .exe to it, and be sure that the gamepad is properly recognized
 * Open the V's Fix, press 'SETTINGS', go to the 'Controls' tab and select the 'Xbox' gamepad from the fix instead of 'Dualshock 4'.
