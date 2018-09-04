@@ -7,6 +7,8 @@
 | Latest Version | [Download link for **1.6** (Release date: 4th of August, '18)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.6/MGS.V.s.Fix.v1.6.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
+[![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
+
 ## What is MGS2 V's Fix?
 
 V's Fix is my shy attempt to fix one of my favorite game of all time.
@@ -38,7 +40,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Change it yourself! The source code is here for that!
 * Made In Italy :it: 
 
-Wiki last review: 24th of August, '18
+Wiki last review: 4th of September, '18
 
 ## Chapters of the guide
 
