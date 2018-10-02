@@ -161,7 +161,7 @@ Press **SAVE** and let V's do it's magic!
 
 The **PLAY** and have fun!
 
-🎮 [Question about gamepads or ingame actions? Look here!](Troubleshooting-&-Debug-mode)
+🎮 [Question about gamepads or ingame actions? Look here!](Controllers-&-Actions)
 
 ☠️ [There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug-mode)
 
