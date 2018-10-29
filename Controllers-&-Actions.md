@@ -66,7 +66,7 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 If don't like/want/can use the DS4 from the Fix (as a DirectInput controller) you can simply emulate an Xbox controller (a Xinput gamepad) using a fantastic tool called DS4Windows.
 
-You can download it from [HERE](http://ds4windows.com/)
+You can download [official outdated version by Jays2Kings from the official website](http://ds4windows.com/), but now **the software is maintained and further developed by Ryochan7 and you can download it [HERE]**. I greatly suggest the latter option.
 
 * Install DS4Windows (= Xinput gamepad emulator)
 * Open 'DS4Windows.exe'
@@ -98,7 +98,9 @@ This is a recurrent question, so I'm trying to be clear: as long as it is instal
 
 **If it isn't an official Xinput controller -> it can't behave like an original Xbox controller** -> V's Fix can't do anything to support it perfectly, so you are out of luck.
 
-Your last hope is to use a 'Xinput' emulator like [x360 CE](https://www.x360ce.com/). It's easy to support it, but I can't to for you, so how to configure it is out of the scope of this wiki!
+Your last hope is to use a 'Xinput' emulator like [**x360 CE**](https://www.x360ce.com/) or the new [**XOutput**](https://github.com/csutorasa/XOutput) by csutorasa.
+
+Isn't hard to use these software but I can't do it for you, so how to configure them is out of the scope of this wiki!
 
 # Button layouts
 
