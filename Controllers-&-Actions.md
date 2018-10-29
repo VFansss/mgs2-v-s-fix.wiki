@@ -66,12 +66,13 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 If don't like/want/can use the DS4 from the Fix (as a DirectInput controller) you can simply emulate an Xbox controller (a Xinput gamepad) using a fantastic tool called DS4Windows.
 
-You can download [official outdated version by Jays2Kings from the official website](http://ds4windows.com/), but now **the software is maintained and further developed by Ryochan7 and you can download it [HERE]**. I greatly suggest the latter option.
+You can download [official outdated version by Jays2Kings from the official website](http://ds4windows.com/), but now the software is maintained and further developed by Ryochan7, so [you can download the latest version HERE](https://github.com/Ryochan7/DS4Windows). **I greatly suggest the latter option**.
 
 * Install DS4Windows (= Xinput gamepad emulator)
 * Open 'DS4Windows.exe'
-* Add the game .exe to it, and be sure that the gamepad is properly recognized
-* Open the V's Fix, press 'SETTINGS', go to the 'Controls' tab and select the 'Xbox' gamepad from the fix instead of 'Dualshock 4'.
+* Add the game executable (mgs2_sse.exe) to it, and be sure that the gamepad is properly recognized
+* Open the V's Fix, press 'SETTINGS', go to the 'Controls' tab and select the 'Xbox' gamepad from the fix instead of 'Dualshock 4'
+* Select your favourite button layout and press 'SAVE'.
 * Start the game while the software is opened.
 
 ❗️ If it seems that the game is receiving "double inputs" (you press a button but the game does the action 2 times, or it lags considerably), open DS4Windows, go to 'SETTINGS' and enable 'Hide DS4 Controller'.
