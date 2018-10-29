@@ -23,7 +23,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 
 ## Features overview
 
-* Setupper builded from scratch!
+* Setupper built from scratch!
 * **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
 * **Widescreen support for all resolution!** (thanks to nemesis2000)
