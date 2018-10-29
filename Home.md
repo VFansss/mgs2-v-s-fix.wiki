@@ -42,6 +42,8 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 
 Wiki last review: 4th of September, '18
 
+🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects)
+
 ## Chapters of the guide
 
 1. [Downloading & installing the Fix](Downloading-&-Installing)
