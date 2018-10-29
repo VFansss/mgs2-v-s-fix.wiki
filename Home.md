@@ -40,7 +40,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Change it yourself! The source code is here for that!
 * Made In Italy :it: 
 
-Wiki last review: 4th of September, '18
+📚 Wiki last review: 4th of September, '18
 
 🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects)
 
