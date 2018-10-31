@@ -4,6 +4,8 @@
 
 ## Download link :arrow_down: 
 
+🛠 [Current progress of the next version](https://github.com/VFansss/mgs2-v-s-fix/projects)
+
 | Latest Version | [Download link for **1.6** (Release date: 4th of August, '18)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.6/MGS.V.s.Fix.v1.6.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
@@ -41,8 +43,6 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Made In Italy :it: 
 
 📚 Wiki last review: 4th of September, '18
-
-🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects)
 
 ## Chapters of the guide
 
