@@ -23,7 +23,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 
 :exclamation: MGS2 15th Anniversary! (2002-2017) :birthday:
 
-❗️ 2 years of game fixing :birthday:
+:exclamation: 2 years of game fixing :birthday:
 
 ## Features overview
 
