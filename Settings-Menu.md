@@ -53,20 +53,18 @@ Display the game not fullscreen but inside a window.
 
 You will play the game inside a window, on Windows. Fantastic.
 
-**5) Laptop Mode**
+~~**5) Laptop Mode**~~
 
 🆕 From the 1.05 this option is no longer necessary. I keep it here only as a memorial 😄 
 
-:exclamation: Pay attention
-
-Game has a LOT of problem with coexisting Intel Integrated Graphics and dedicated VGA adapter.
+~~Game has a LOT of problem with coexisting Intel Integrated Graphics and dedicated VGA adapter.
 
 If you play on a LAPTOP that has an Intel VGA EVEN if you run the game using a dedicated VGA enable this.
 This should be enabled always when you play from a laptop (that why is called "Laptop Mode")
 
 :information_source: This should be auto-detected by V's Fix
 
-:exclamation: Settings this wrong can cause some graphical glitches. See 'troubleshooting' page of the guide for more info.
+:exclamation: Settings this wrong can cause some graphical glitches. See 'troubleshooting' page of the guide for more info.~~
 
 **6) Graphical Adapter**
 
