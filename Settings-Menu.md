@@ -135,7 +135,7 @@ I swear: If someone email me saying what's the difference between ON or OFF he/s
 ***
 # Extra Tab
 
-[[images/Tab_Other.PNG]]
+[[images/Tab_Extra.PNG]]
 
 ❗️ You can trigger any action pressing on the related image on the left! 
 
