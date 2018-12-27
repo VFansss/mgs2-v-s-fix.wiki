@@ -153,15 +153,15 @@ If yes, it will prompt you if you want to go to the related download page on the
 
 * **Add the game on Steam**
 
-This will automatically add the game (through 'Non-Steam Games' to your Steam installation. If you have more than one Steam profile on the machine, it will add it to every profile it can find.
+This will automatically add MGS2 to your 'Non-Steam Games' list. If you have more than one Steam profile on the machine, it will add it to every profile it can find.
 
 If the game is already added (under the name **METAL GEAR SOLID 2: SUBSTANCE**) it doesn't do nothing.
 
-❗️ It will automatically disable "Open V's Fix after playing" to let you close the game directly from Steam without any issue.
+❗️ It will automatically disable "Open V's Fix after playing" to let you close the game directly from Steam without any extra complication.
 
 * **comPLAY**
 
-comPLAY is a software of mine and my companion for a lot of different tasks. You can use it to do various actions that are for sure better explained on its [OFFICIAL WEBSITE](https://www.complay.info/) but (briefly) you can easily set it to make **automatic backups of your savedata**, create your **home-made cloud solution** or use one of your cloud provider, **synchronize MGS2 savedata/configuration** if you are playing **on multiple PCs**, an a lot of different other tasks that I will not tell here.
+comPLAY is a software of mine, and my companion app for a lot of different tasks. You can use it to do various actions that are for sure better explained on its [OFFICIAL WEBSITE](https://www.complay.info/) but (briefly) you can easily set it to make **automatic backups of your savedata**, create your **home-made cloud solution** or use one of your cloud provider, **synchronize MGS2 savedata/configuration** if you are playing **on multiple PCs**, an a lot of different other tasks that I will not tell here.
 
 ***
 
