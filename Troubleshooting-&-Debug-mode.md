@@ -18,7 +18,7 @@ Wouldn't be cool to have every problem and its solution in a single page?
 | Movies and cutscene seems to freeze, but I can ear the audio playing in the background as if nothing were wrong | 🆕 Issue solved! 3 different solution, from the easier: 🔵 [Install K-Lite Codec Pack **(Basic version is enough)**. Watch out for unwanted things during install phase!](https://www.codecguide.com/download_kl.htm) 🔵 [Uninstall LAV Filter. Check the last post here](https://github.com/VFansss/mgs2-v-s-fix/issues/1) 🔵 [Blacklist game in LAV filters.](https://pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Substance#Game_freezes_on_intro_video)
 | 🔈 I cannot ear any audio. No music, no effect, nothing. But everything else work as it should | Thanks to **[unfussybonsai](https://github.com/VFansss/mgs2-v-s-fix/issues/15)**! You must change your speaker/headphone sample rate to '24 bit, 44100 Hz'. To see how, check [THIS](https://forums.adobe.com/thread/973133) link.
 |🎮 My gamepad doesn't work as well as I would like | This is a complicate topic. Please, read [THIS](Controllers-&-Actions).
-| 💉 My antivirus has detected V's Fix as a malware! Besterd! | V's fix is clean as fresh air. Please read my explanation [HERE](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#unzipping-the-fix)
+| 💉 My antivirus has detected V's Fix as a malware! Besterd! | This could happen with some antivirus, but V's fix is clean as fresh air. Please read my explanation [HERE](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#unzipping-the-fix).
 
 ## Known Bugs
 
