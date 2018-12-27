@@ -87,11 +87,11 @@ Check the regards page to see who are the authors of this beautiful thing! Thank
 
 ## Steam Controller(s)
 
-Regardless if you are using a Steam Controller (the funny one with touchpads) or another kind of strange joystick/gamepad through Steam drivers, you are facing the same issue.
-
-The original game, when started, prompt an UAC Warning that I can't remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller(s), resulting in an unresponsive gamepad.
+~~Regardless if you are using a Steam Controller (the funny one with touchpads) or another kind of strange joystick/gamepad through Steam drivers, you are facing the same issue. The original game, when started, prompt an UAC Warning that I can't remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller(s), resulting in an unresponsive gamepad.~~ 🆕 This is solved from the 1.7 version of the fix! **Yeah!**
 
 Even though I don't have a Steam Controller myself ([HINT: you can make my day gifting something to me 😄 ](https://github.com/VFansss/mgs2-v-s-fix/wiki/Contacts#donate)), **w1lddog2 has reported me a fantastic tutorial to make Steam working good with the game!** [Check this issue to learn everything about it!](https://github.com/VFansss/mgs2-v-s-fix/issues/45)
+
+Isn't officially included in the V's Fix...yet.
 
 ## None of the above
 
