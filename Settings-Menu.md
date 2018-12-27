@@ -19,7 +19,7 @@ Settings is divided into different category.
 
 You can change monitor Width and Height resolution manually. Be aware to insert valid ones, cause fix doesn't check if entered resolution is supported by monitor (this is intended).
 
-**2) Mantain Aspect Ratio**
+**2) Maintain Aspect Ratio**
 
 :information_source: Widescreen Fix provided by nemesis2000
 
@@ -31,11 +31,11 @@ If you play on a widescreen monitor/resolution the game (that didn't know what e
 
 **3) Extra widescreen options**
 
-They can be enabled only if 'Mantain Aspect Ration' is enabled.
+They can be enabled only if 'Maintain Aspect Ration' is enabled.
 
 **Fullscreen Cutscene**
 
-This remove the black border on top and bottom of the screen when looking an ingame cutscene. Can be activated only with "Mantain Aspect Ratio" turned ON
+This remove the black border on top and bottom of the screen when looking an ingame cutscene. Can be activated only with "Maintain Aspect Ratio" turned ON
 
 **Optimized 16:9 FOV**
 
@@ -68,7 +68,7 @@ This should be enabled always when you play from a laptop (that why is called "L
 
 If more graphical adapter are installed on the machine, more than one entry will be displayed on this list.
 
-Choose the one you prefer (if more than one appear) and be sure that is coherently runned on the selected VGA. This (expecially on laptop) should require some kind of operation inside your installed VGA driver control panel. Unfortunately this can't be done automatically by the fix.
+Choose the one you prefer (if more than one appear) and be sure that is coherently working on the selected VGA. This (especially on laptop) should require some kind of operation inside your installed VGA driver control panel. Unfortunately this can't be done automatically by the fix.
 
 :information_source: This is important especially on laptops, that can choose to run the game using integrated VGA or a dedicated one.
 
@@ -79,11 +79,11 @@ Choose the one you prefer (if more than one appear) and be sure that is coherent
 
 :information_source: Gamepad inputs restored thanks to XInput Plus software done by 0dd14
 
-The only available option here is to trigger the xbox 360 gamepad support.
+The only available option here is to trigger the Xbox 360 gamepad support.
 
 Here you can disable gamepad support or enable it, choosing at the same time one of the available layouts.
 
-❗️ ❗️ ❗️  [You can understand what gamepads are currently supported, how to correctly perform all ingame actions and buttons inside THIS dedicated manual page.](Controllers-&-Actions)
+❗️ ❗️ ❗️  [You can understand what gamepads are currently supported, how to correctly perform all in-game actions and buttons inside THIS dedicated manual page.](Controllers-&-Actions)
 
 [Understand how layout works in the Controllers & Actions manual page](Controllers-&-Actions#button-layouts).
 
@@ -156,7 +156,7 @@ Press **SAVE** and let V's do it's magic!
 
 The **PLAY** and have fun!
 
-🎮 [Question about gamepads or ingame actions? Look here!](Controllers-&-Actions)
+🎮 [Question about gamepads or in-game actions? Look here!](Controllers-&-Actions)
 
 ☠️ [There's some problem? Go to the troubleshooting page](Troubleshooting-&-Debug-mode)
 
