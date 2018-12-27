@@ -6,11 +6,11 @@
 
 ## Requirements
 
-* PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Japanese support is unconfirmed)**
+* PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Other versions support is unconfirmed)**
 
 * **.net 4.5** Framework. Windows 8 and Win10 should already include it. [If you have Windows 7 and/or you want to re-download them, go here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
 
-* Opposable thumbs and a good IQ not required, but raccomanded.
+* Opposable thumbs and a good IQ not required, but recommanded.
 
 ## Installing the game
 
@@ -44,6 +44,16 @@ By default, game in installed inside:
 C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 
 Overwrite the file and start it!
+
+❗️ ☠️ Warning: [some users have reported](https://github.com/VFansss/mgs2-v-s-fix/issues/53) that **some antivirus could flag the V's Fix as a generic malware**
+
+The fix does a lot of different things, and isn't an obscure things that some antivirus could block its intended behaviour. I've explained [HERE](https://github.com/VFansss/mgs2-v-s-fix/issues/53#issuecomment-423734897) why this could happen, for example.
+
+Obviously, **the fix is totally clean**, and you can inspect every aspect of it simply reading its source code on GitHub: the source code is here for everyone even for eventualities like that! Otherwise, simply tell your doubt to me and I will gladly answer all your question!
+
+[Here's a VirusTotal scan of the 1.6 version of the fix](https://www.virustotal.com/#/file/f367a7e79823a07e649b9a5759ddc3df073a5bf367e124afff8507e9ed7468fd/detection), just in case.
+
+❗️❗️❗️ **To be totally sure of the cleanliness of the fix, please download the fix only from GitHub, and avoid packaged .exes from other sources!**
 
 ## Just after the double click... (First Startup)
 

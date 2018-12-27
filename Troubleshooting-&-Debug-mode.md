@@ -1,6 +1,6 @@
 Shit happens every day.
 
-Wouldn't be cool to have every problem and it's solution in a single page?
+Wouldn't be cool to have every problem and its solution in a single page?
 
 1. [Common problems & Common solutions](Troubleshooting-&-Debug-mode#common-problems--common-solutions)
 2. [Debug Mode](Troubleshooting-&-Debug-mode#debug-mode)
@@ -17,8 +17,8 @@ Wouldn't be cool to have every problem and it's solution in a single page?
 | I open the V's Fix but I can't see....anything! | [Look below](Troubleshooting-&-Debug-mode#debug-mode) |
 | Movies and cutscene seems to freeze, but I can ear the audio playing in the background as if nothing were wrong | 🆕 Issue solved! 3 different solution, from the easier: 🔵 [Install K-Lite Codec Pack **(Basic version is enough)**. Watch out for unwanted things during install phase!](https://www.codecguide.com/download_kl.htm) 🔵 [Uninstall LAV Filter. Check the last post here](https://github.com/VFansss/mgs2-v-s-fix/issues/1) 🔵 [Blacklist game in LAV filters.](https://pcgamingwiki.com/wiki/Metal_Gear_Solid_2:_Substance#Game_freezes_on_intro_video)
 | 🔈 I cannot ear any audio. No music, no effect, nothing. But everything else work as it should | Thanks to **[unfussybonsai](https://github.com/VFansss/mgs2-v-s-fix/issues/15)**! You must change your speaker/headphone sample rate to '24 bit, 44100 Hz'. To see how, check [THIS](https://forums.adobe.com/thread/973133) link.
-| 🎮 My gamepad doesn't work as well as I would like | This is a complicate topic. Please, read [THIS](Controllers-&-Actions).
-
+|🎮 My gamepad doesn't work as well as I would like | This is a complicate topic. Please, read [THIS](Controllers-&-Actions).
+| 💉 My antivirus has detected V's Fix as a malware! Besterd! | This could happen with some antivirus, but V's fix is clean as fresh air. Please read my explanation [HERE](https://github.com/VFansss/mgs2-v-s-fix/wiki/Downloading-&-Installing#unzipping-the-fix). If you are in hurry, here's a [VirusTotal scan](https://www.virustotal.com/#/file/f367a7e79823a07e649b9a5759ddc3df073a5bf367e124afff8507e9ed7468fd/detection) of the v1.6 version.
 
 ## Known Bugs
 
@@ -26,11 +26,11 @@ These bug exist even on the original version, and they aren't caused by my fix. 
 
 | The known bug | My solution |
 | :---: | :---: |
-|With Widescreen Fix, bitmap element will remeain stretched. (Obliviously, but better say it)| Complain Konami|
-| Intro movie (the one that play just after game launching) can freeze on some configuration. Can be skipped pressing any button. **SOLVED!**|Complain Konami, or check the solution above. Or both.|
-| In certain cutscenes, the screen turns black and the characters are barely visible. (i.e. in one of the first cutscene in the Tanker chapter)| Complain Konami|
-|On some boss battle audio...disappear completely! **I must return to the main menu, go to SETTINGS and put back SE and Music to the max**. What a silly stupid bug! I can't believe no one saw that during quality check! | Complain Konami|
-|On Tanker chapter the marine commandant speaking video isn't visible or has a green screen on it. It's caused by some Dx8 api that don't work good on recent OS. Even original game has it. The only way to fix it is to play on Windows XP without SP2 (cause SP2 I think will upgrade some Dx library and break something). I didn't have found a way to fix it. If someone know how to deal with that please let me know.| Complain Konami|
+|With Widescreen Fix, bitmap element will remeain stretched. (Obliviously, but better say it)| Complain to Konami|
+| Intro movie (the one that play just after game launching) can freeze on some configuration. Can be skipped pressing any button. **SOLVED!**| Complain to Konami, or check the solution above. Or both.|
+| In certain cutscenes, the screen turns black and the characters are barely visible. (i.e. in one of the first cutscene in the Tanker chapter)| Complain to Konami |
+|On some boss battle audio...disappear completely! **I must return to the main menu, go to SETTINGS and put back SE and Music to the max**. What a silly stupid bug! I can't believe no one saw that during quality check! | Complain to Konami |
+|On Tanker chapter the marine commandant speaking video isn't visible or has a green screen on it. It's caused by some Dx8 api that don't work good on recent OS. Even original game has it. ~~The only way to fix it is to play on Windows XP without SP2 (cause SP2 I think will upgrade some Dx library and break something). I didn't have found a way to fix it. If someone know how to deal with that please let me know.~~ **[My desires have materialized as a fix. Thanks guys 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/26)**| Complain to Konami, while using a > 1.7 Fix version |
 
 ## Debug Mode
 
@@ -43,8 +43,8 @@ What will happen next?
 
 When fix is open, press 'SETTINGS' and then 'SAVE', and the fix will log a lot of useful things inside a .txt file called **MGS2_VFix_debug.txt**, that you can find on your desktop.
 
-In addition, if you want to send me what happened when you opened the game last time (very useful if the game is crashing or something like that) you can also send me the **last.log** file you can find inside the game folder.
+❗️ 🆕 There are extra '.log' files inside the game installation folder, but the most recent version of the fix (> v1.7) automatically include them inside the main log on your desktop.
 
-These 2 files are REALLY helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
+That file is **REALLY** helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
 
-You can send me the file(s) privately, or opening a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and then uploading them!
+You can send me the file privately, or open a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and upload it inside the chat!
