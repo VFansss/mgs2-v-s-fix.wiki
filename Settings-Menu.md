@@ -112,7 +112,7 @@ Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding, b
 You can disable AA, or select one of the following AA technologies:
 
 * FXAA - Is lighter than SMAA but less effective. Recommanded for laptops.
-* SMAA - Is heavier but it does a better work. **[Is not 100% compatible with Steam due a bug with the Steam Overlay](https://steamcommunity.com/app/21090/discussions/0/828925849476590427/)**, so in that case please select FXAA.
+* SMAA - Is heavier but it does a better work. **[Is not 100% compatible with Steam due a bug with in Steam Overlay](https://steamcommunity.com/app/21090/discussions/0/828925849476590427/)**, so in that case please select FXAA.
 
 ~~Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen on game startup**~~ 🆕 Not required anymore.
 
