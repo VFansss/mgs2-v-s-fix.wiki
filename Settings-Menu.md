@@ -101,36 +101,34 @@ These option are pretty straight to understand. If you have a Desktop PC set all
 
 :warning: On some config 'Model Quality' on HIGH can result to graphical glitches. Use it at your risk.
 
-:warning: 'Model Quality' on HIGH isn't much compatible with Anti-Aliasing setting, so can't be both enabled at the same time
+:warning: 'Model Quality' on HIGH can be incompatible with Anti-Aliasing on certain config. If you are experiencing glitches, please disable AA or lower 'Model Quality'.
 
 **2) Anti-Aliasing**
 
-:exclamation: Pay attention
-
-:information_source: This use ENB dx8 to dx9 done by Boris Vorontsov
-
 :information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
 
-Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding on some laptop (It's using SMAA technology) but it will improve greatly the image quality. :fire: :fire_engine:
+Anti-Aliasing will help to reduce....aliasing on the screen. Can be demanding, but it will improve greatly the image quality. :fire: :fire_engine:
 
-:exclamation: Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen on game startup**
+You can disable AA, or select one of the following AA technologies:
+
+* FXAA - Is lighter than SMAA but less effective. Recommanded for laptops.
+* SMAA - Is heavier but it does a better work. **[Is not 100% compatible with Steam due a bug with the Steam Overlay](https://steamcommunity.com/app/21090/discussions/0/828925849476590427/)**, so in that case please select FXAA.
+
+~~Anti-Aliasing require that game exe (**mgs2_sse.exe**, not the fix executable) must work under "Windows XP (Service Pack 3) Compatibility. Fix will try to apply automatically this fix into registry but can be blocked by Windows. If it didn't succeed, do it manually through exe property menu. **Starting the game with Anti-Aliasing option without compatibility applied will result in a black screen on game startup**~~ 🆕 Not required anymore.
 
 [For more info: WIKIPEDIA](https://en.wikipedia.org/wiki/Spatial_anti-aliasing)
 
-:warning: Anti-Aliasing setting isn't much compatible with 'Model Quality' on HIGH, so can't be both enabled at the same time
+:warning: Please check the warnings above.
 
-**3) Extra-Cool Effect**
+**3) Extra Effects**
 
-They were present inside the original configurator in 4 different checkbox:
+They were present inside the original configurator in 4 different checkbox (FOCUS, STEALTH Effects, Codec Focus, VR Mission Effects). I've included them under fewer and clearer options:
 
-* FOCUS
-* STEALTH Effects
-* Codec Focus
-* VR Mission Effects
+* Extra Cool Effects - Named 'STEALTH Effects' and 'VR Mission Effects' in the original game setupper. I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog:
 
-I've included them under one single option.
+* Depth Of Field - Named 'Focus' in the original game setupper - [The good old depth of field](https://en.wikipedia.org/wiki/Depth_of_field). **CAN CAUSE GLITCHES ON SOME CONFIGS.** In that case, [please read the troubleshooting page](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode)
 
-I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog:
+* Motion Blur - [It's motion blur, baby](https://en.wikipedia.org/wiki/Motion_blur)
 
 ***
 # Extra Tab
