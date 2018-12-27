@@ -5,8 +5,7 @@ Settings is divided into different category.
 1. [Resolution Tab](Settings-Menu#Resolution-Tab)
 2. [Controls Tab](Settings-Menu#Controls-Tab)
 3. [Graphics Tab](Settings-Menu#Graphics-Tab)
-4. [Other Tab](Settings-Menu#Other-Tab)
-5. [Extra Tab](Settings-Menu#Extra-Tab)
+4. [Extra Tab](Settings-Menu#Extra-Tab)
 
 ***
 # Resolution Tab
@@ -134,21 +133,35 @@ I've included them under one single option.
 I swear: If someone email me saying what's the difference between ON or OFF he/she will forever have my gratitude :frog:
 
 ***
-# Other Tab
+# Extra Tab
 
 [[images/Tab_Other.PNG]]
 
-The only 2 interesting option here are:
+❗️ You can trigger any action pressing on the related image on the left! 
 
-* Open V's Fix after playing
+* **Open V's Fix after playing**
 
-After you finished playing with mgs2, the game (when closing) it will automatically try to re-open V's Fix. You can override this behavior putting it to OFF.
+After you finished playing with mgs2, the game (when closing) will automatically try to re-open V's Fix. You can override this behaviour putting it to OFF.
 
-:information_source:  Very useful for putting it into a media-center PC in living room an playing it from a Front-end without having to touch a keyboard or a mouse.
+:information_source:  Very useful for putting it into a media-centre PC in living room an playing it from a Front-end without having to touch a keyboard or a mouse.
 
-* Various sound options
+* **Check for V's Fix updates**
 
-I bet no one will ever change them.
+Pretty self explanatory, in my opinion! If you are connected to internet, it will check if there is a new version of the fix.
+
+If yes, it will prompt you if you want to go to the related download page on the Fix Wiki. Useful, uh?
+
+* **Add the game on Steam**
+
+This will automatically add the game (through 'Non-Steam Games' to your Steam installation. If you have more than one Steam profile on the machine, it will add it to every profile it can find.
+
+If the game is already added (under the name **METAL GEAR SOLID 2: SUBSTANCE**) it doesn't do nothing.
+
+❗️ It will automatically disable "Open V's Fix after playing" to let you close the game directly from Steam without any issue.
+
+* **comPLAY**
+
+comPLAY is a software of mine and my companion for a lot of different tasks. You can use it to do various actions that are for sure better explained on its [OFFICIAL WEBSITE](https://www.complay.info/) but (briefly) you can easily set it to make **automatic backups of your savedata**, create your **home-made cloud solution** or use one of your cloud provider, **synchronize MGS2 savedata/configuration** if you are playing **on multiple PCs**, an a lot of different other tasks that I will not tell here.
 
 ***
 
