@@ -6,6 +6,7 @@ Settings is divided into different category.
 2. [Controls Tab](Settings-Menu#Controls-Tab)
 3. [Graphics Tab](Settings-Menu#Graphics-Tab)
 4. [Other Tab](Settings-Menu#Other-Tab)
+5. [Extra Tab](Settings-Menu#Extra-Tab)
 
 ***
 # Resolution Tab
