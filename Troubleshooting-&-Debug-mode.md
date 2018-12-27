@@ -43,8 +43,8 @@ What will happen next?
 
 When fix is open, press 'SETTINGS' and then 'SAVE', and the fix will log a lot of useful things inside a .txt file called **MGS2_VFix_debug.txt**, that you can find on your desktop.
 
-In addition, if you want to send me what happened when you opened the game last time (very useful if the game is crashing or something like that) you can also send me the **last.log** file you can find inside the game folder.
+❗️ 🆕 There are extra '.log' files inside the game installation folder, but the most recent version of the fix (> v1.7) automatically include them inside the main log on your desktop.
 
-These 2 files are REALLY helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
+That file is **REALLY** helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
 
-You can send me the file(s) privately, or opening a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and then uploading them!
+You can send me the file privately, or open a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and upload it inside the chat!
