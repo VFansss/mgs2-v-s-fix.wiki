@@ -66,22 +66,26 @@ This should be enabled always when you play from a laptop (that why is called "L
 
 :exclamation: Pay attention
 
-If more graphical adapter are installed on the machine, more than one entry will be displayed on this list.
+If more graphical adapter are installed on the machine, more than one VGA will be displayed on this list.
 
-Choose the one you prefer (if more than one appear) and be sure that is coherently working on the selected VGA. This (especially on laptop) should require some kind of operation inside your installed VGA driver control panel. Unfortunately this can't be done automatically by the fix.
+**If you have more than one VGA on this list, you have to choose the one that will run the game and be sure that your VGA drivers run the game coherently on your selected VGA**. This (especially on laptop) should require some kind of operation inside your installed VGA driver control panel, because some 'power saving' settings from your VGAs driver could interfere with that decision, based on how the driver has decided to run the game.
 
-:information_source: This is important especially on laptops, that can choose to run the game using integrated VGA or a dedicated one.
+Unfortunately this can't be done automatically by the fix.
+
+Here's some example on how to set it based on your VGA manufacture:
+
+🆘 Send me more screenshots for your VGA Driver,if isn't provided here! I don't have all possible configuration in the world 😄 
+
+**Old AMD Radeon Laptop Graphics**:
+
+
 
 ***
 # Control Tab
 
 [[images/Tab_Controls.PNG]]
 
-:information_source: Gamepad inputs restored thanks to XInput Plus software done by 0dd14
-
-The only available option here is to trigger the Xbox 360 gamepad support.
-
-Here you can disable gamepad support or enable it, choosing at the same time one of the available layouts.
+Here you can enable or disable support for gamepads and, at the same time, choose your preferred button layout.
 
 ❗️ ❗️ ❗️  [You can understand what gamepads are currently supported, how to correctly perform all in-game actions and buttons inside THIS dedicated manual page.](Controllers-&-Actions)
 
