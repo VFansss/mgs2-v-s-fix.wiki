@@ -50,7 +50,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Support for comPLAY Manager (my optional solution for savegames backupping)
 * Less than 14 MB.
 * Extensive in-app guides and complete 📚 Wiki for quickly solve every extra incompatibility
-* 🔥 Something doesn't work like it should? Check the [common issue wiki page](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#common-problems--common-solutions) or check the [debug mode](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#debug-mode) to help me solving the issue!
+* 🔥 Something doesn't work like it should? Check the [common issue wiki page](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#common-problems--common-solutions) or check the [debug mode](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#debug-mode)!
 * Check fix updates directly from the fix itself (NB: is not done automatically)
 * You don't like it? Improve it yourself! The source code is here for that!
 * Made with love from Italy :it: 
