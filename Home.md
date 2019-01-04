@@ -11,7 +11,7 @@
 
 🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
-❗️ If you have installed V's in the past, please press 'SETTINGS' -> 'SAVE' on the V's, after you applied the new version!
+❗️ If you have already installed V's on your game and you want to upgrade it, please press 'SETTINGS' -> 'SAVE' on the V's after you have applied the new version!
 
 ## What is MGS2 V's Fix?
 
