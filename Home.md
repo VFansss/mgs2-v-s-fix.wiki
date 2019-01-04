@@ -9,7 +9,7 @@
 
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
 
-🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects)
+🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
 ## What is MGS2 V's Fix?
 
