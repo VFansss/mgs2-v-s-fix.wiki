@@ -4,7 +4,7 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for **1.6** (Release date: 4th of August, '18)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.6/MGS.V.s.Fix.v1.6.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.7** (Release date: 4th of January, '19)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.7/MGS.V.s.Fix.v1.7.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
@@ -31,25 +31,28 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
 * **Widescreen support for all resolution!** (thanks to nemesis2000) and for most commons aspect ratio.
+* Adjusted 16:9 Field-of-View, just like the 'HD Edition' on console (thanks UltimateNova1203!) 
 * Audio fix automatically applied (Thanks Creative labs!)
 * Automatic fix for every model of VGA adapter (Nvidia, AMD or Intel)
 * Semi-automatic laptop fix included (it solve some conflicts with internal GPU adapter)
+* ❗️ Savegame are moved inside 'My Documents\My Games'!
+* Fixed a bunch of old & new bugs
 * Removed 'admin rights' or 'WindowsXP compatibility flag' requirement for running the game!
 * 🎮 **Xbox and DualShock4 Controllers are directly supported from the Fix!**
 * 🎮 **2 different buttons layouts**: a my personal custom config + the original **PS2 layout**!
 * Controller **vibration and triggers** functionality restored (thanks to XInput Plus project by 0dd14!)
 * Graphic setup, if you have a crappy PC and can't afford to max out a 15 years old game :)
+* Run on DirectX9 instead of DirectX8 (Thanks to Crosire!)
 * **SMAA Anti-Aliasing** added! (Thanks to SweetFX!), with FXAA or SMAA anti-aliasing selector.
-* **Add the game to Steam directory from the fix**, with a single click!
-* Savegame are moved inside 'My Games' folder
-* Support for comPLAY (my optional solution for savegames backupping)
-* Less than 13 MB.
+* **Add the game to Steam directly from the fix**, with a single click!
+* Support for comPLAY Manager (my optional solution for savegames backupping)
+* Less than 14 MB.
 * Extensive in-app guides and complete 📚 Wiki for quickly solve every extra incompatibility
 * Check fix updates directly from the fix itself (NB: is not done automatically)
-* You don't like it? Change it yourself! The source code is here for that!
+* You don't like it? Improve it yourself! The source code is here for that!
 * Made with love from Italy :it: 
 
-📚 Wiki last review: 9th of December, '18
+📚 Wiki last review: 4th of January, '19
 
 ## Chapters of the guide
 
