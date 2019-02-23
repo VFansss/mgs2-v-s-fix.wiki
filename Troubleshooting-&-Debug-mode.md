@@ -31,21 +31,40 @@ These bug exist even on the original version, and they aren't caused by my fix. 
 | Intro movie (the one that play just after game launching) can freeze on some configuration. Can be skipped pressing any button. **SOLVED!**| Complain to Konami, or check the solution above. Or both.|
 | In certain cutscenes, the screen turns black and the characters are barely visible. (i.e. in one of the first cutscene in the Tanker chapter)| Complain to Konami |
 |On some boss battle audio...disappear completely! **I must return to the main menu, go to SETTINGS and put back SE and Music to the max**. What a silly stupid bug! I can't believe no one saw that during quality check! | Complain to Konami |
-|On Tanker chapter the marine commandant speaking video isn't visible or has a green screen on it. It's caused by some Dx8 api that don't work good on recent OS. Even original game has it. ~~The only way to fix it is to play on Windows XP without SP2 (cause SP2 I think will upgrade some Dx library and break something). I didn't have found a way to fix it. If someone know how to deal with that please let me know.~~ **[My desires have materialized as a fix. Thanks guys 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/26)**| Complain to Konami, while using a > 1.7 Fix version |
+|On Tanker chapter the marine commandant speaking video isn't visible or has a green screen on it. It's caused by some Dx8 api that don't work good on recent OS. Even original game has it. ~~The only way to fix it is to play on Windows XP without SP2 (cause SP2 I think will upgrade some Dx library and break something). I didn't have found a way to fix it. If someone know how to deal with that please let me know.~~ **[My desires have materialized as a fix. Thanks guys 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/26)**| Use the latest V's fix available: the fix for that is already included |
 
 ## Debug Mode
 
-Debug mode is introduced in v1.03 and help me to identify what goes wrong with the fix. It can be enabled in 2 ways:
+Debug mode is introduced in v1.03 and help me to identify what goes wrong with the fix. It's VERY important to use if you are going to contact me in order to resolve any issues your are facing.
+
+### How to enable it
+
+It can be enabled in 2 ways:
 
 * Launching MGS2SSetup.exe using "-debug" (without quote) parameter
 * Creating a file inside GAME DIRECTORY/bin folder with this name (without quote): "debug.sss"
 
-What will happen next?
+### What it does
 
-When fix is open, press 'SETTINGS' and then 'SAVE', and the fix will log a lot of useful things inside a .txt file called **MGS2_VFix_debug.txt**, that you can find on your desktop.
+What will happen when the debug mode in enabled?
 
-❗️ 🆕 There are extra '.log' files inside the game installation folder, but the most recent version of the fix (> v1.7) automatically include them inside the main log on your desktop.
+The fix will log every action you do and everything the fix perform inside a .txt file called **MGS2_VFix_debug.txt** that you can find on your desktop.
 
 That file is **REALLY** helpful for me to understand your machine, your game configurations and other info I could use to solve the issue you are facing.
 
-You can send me the file privately, or open a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and upload it inside the chat!
+### How to correctly use it
+
+Is short:
+
+* Enable the debug mode
+* Open the V's Fix as usual, **press 'SETTINGS' and then 'SAVE'**
+    * I repeat: **press 'SETTINGS' and then 'SAVE'**
+        * Pressing 'SETTINGS' and then 'SAVE' is very important, otherwise the log could not include much of the information I need
+
+If the fix is crashing or give errors before you press 'SETTINGS' or 'SAVE' is not important: come as far as you can! 😅 
+
+❗️ 🆕 There are extra '.log' files inside the game installation folder, but the most recent version of the fix (> v1.7) automatically include them inside the main log on your desktop, so I don't need them
+
+### And then?
+
+You can send me the log file *MGS2_VFix_debug.txt** (that you can find on your desktop) privately, or you can open a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and upload it inside the chat!
