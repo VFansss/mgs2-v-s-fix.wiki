@@ -61,6 +61,7 @@ Is short:
     * I repeat: **press 'SETTINGS' and then 'SAVE'**
         * Pressing 'SETTINGS' and then 'SAVE' is very important, otherwise the log could not include much of the information I need
 * Start the game, or simply close the fix (The best choice depend on what issue you are facing, but generally both should work good)
+* Have you pressed 'SETTINGS' and 'SAVE'?
 
 If the fix is crashing or give errors before you press 'SETTINGS' or 'SAVE' is not important: come as far as you can! 😅 
 
