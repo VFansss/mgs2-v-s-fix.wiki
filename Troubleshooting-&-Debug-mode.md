@@ -71,4 +71,4 @@ _Have you pressed 'SETTINGS' and then 'SAVE'?_
 
 ### And then?
 
-You can send me the log file *MGS2_VFix_debug.txt** (that you can find on your desktop) privately, or you can open a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and upload it inside the chat!
+You can send me the log file **MGS2_VFix_debug.txt** (that you can find on your desktop) privately, or you can open a new [Issue on GitHub](https://github.com/VFansss/mgs2-v-s-fix/issues) and upload it inside the chat!
