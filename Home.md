@@ -4,7 +4,7 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for ~~**1.7** (Release date: 4th of January, '19)~~ **Old 1.6 Version**](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.6/MGS.V.s.Fix.v1.6.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.7.1** (Release date: 24th of February, '19)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.7.1/MGS.V.s.Fix.v1.7.1.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
@@ -55,7 +55,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Improve it yourself! The source code is here for that!
 * Made with love from Italy :it: 
 
-📚 Wiki last review: 4th of January, '19
+📚 Wiki last review: 24th of February, '19
 
 ## Chapters of the guide
 
