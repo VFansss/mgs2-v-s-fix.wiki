@@ -9,7 +9,7 @@ Steam - http://steamcommunity.com/id/VFansss/
 
 GitHub - https://github.com/VFansss/mgs2-v-s-fix
 
-Reddit Thread - DON'T SEND ME MESSAGE ON CHAT, USE PM INSTEAD -  https://www.reddit.com/r/metalgearsolid/comments/59h2jd/metal_gear_solid_2_substance_vs_fix_pc/
+Reddit Thread - DON'T SEND ME MESSAGES ON CHAT, USE PM INSTEAD -  https://www.reddit.com/r/metalgearsolid/comments/59h2jd/metal_gear_solid_2_substance_vs_fix_pc/
 
 
 ## DONATE
