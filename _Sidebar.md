@@ -18,9 +18,9 @@
 ## 🎮 [Controllers, buttons & basic actions](Controllers-&-Actions)
 
 * 🖱 K+M
-    * [Introducing words](#introducing-words)
-    * [Do a keyboard layout](#do-a-keyboard-layout)
-    * [Pre-made Layouts](#pre-made-layouts)
+    * [Introducing words](Controllers-&-Actions#introducing-words)
+    * [Do a keyboard layout](Controllers-&-Actions#do-a-keyboard-layout)
+    * [Pre-made Layouts](Controllers-&-Actions#pre-made-layouts)
 
 * 🎮 Gamepad
     * [Supported controllers](Controllers-&-Actions#supported-controllers)
