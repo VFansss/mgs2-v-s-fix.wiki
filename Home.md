@@ -4,7 +4,7 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for **1.7.1** (Release date: 24th of February, '19)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.7.1/MGS.V.s.Fix.v1.7.1.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.7.2** (Release date: 31th of May, '19)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.7.2/MGS.V.s.Fix.v1.7.2.zip)  | [Latest changelog ](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
