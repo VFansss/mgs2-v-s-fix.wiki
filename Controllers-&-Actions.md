@@ -60,20 +60,24 @@ To install them, simply click the 'DOWNLOAD' link, and copy the 2 .ini files ins
 
 ### Default layout
 
-Thanks to: KONAMI - [DOWNLOAD](keyboardLayouts/default.zip)
+Thanks to: **KONAMI** - [DOWNLOAD](keyboardLayouts/default.zip)
 
 Is the default layout.
 
-Is not bad overall.
+Is not bad overall, if you consider the amount of buttons you have to bind to play the game.
 
-* MovingUP/DOWN/LEFT/RIGHT keys
+* Moving: UP/DOWN/LEFT/RIGHT keys
 * Actions : S-X-Z-C
 * Item/Weapons selection : A-D
 * Katana: I-J-K-L
 
+### NumKey layout
 
+Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/default.zip)
 
+[Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/71)
 
+Is a funny variation on the theme: actions are performed with the numeric keypad and you can move with WASD, allowing you to have your hands more spaced.
 
 # Playing with Gamepads
 
