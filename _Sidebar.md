@@ -20,6 +20,7 @@
 * [Supported controllers](Controllers-&-Actions#supported-controllers)
 * [Button layouts](Controllers-&-Actions#button-layouts)
 * [Basic actions](Controllers-&-Actions#basic-actions)
+    * f
 
 ## 😑 [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
