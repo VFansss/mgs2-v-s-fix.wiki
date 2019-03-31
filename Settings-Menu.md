@@ -141,7 +141,7 @@ They were present inside the original configurator in 4 different checkbox (FOCU
 
 After you finished playing with mgs2, the game (when closing) by default will automatically try to re-open V's Fix. You can override this behaviour putting it to OFF.
 
-:information_source:  Very useful for putting it into a media-centre PC in living room an playing it from a Front-end without having to touch a keyboard or a mouse. Just set this option to 'OFF' add "mgs2_sse.exe" to any frontend you have (or even let the V's Fix automatically add it to Steam using the function below!)
+:information_source:  Very useful if you want to play MGS2 from a Front-End without having to touch a keyboard/mouse in the process: just set this option to 'OFF', configure your game from the fix, add "mgs2_sse.exe" to any frontend you have (or even let the V's Fix automatically add it to Steam using the function below!) and have fun 😄 
 
 * **Check for V's Fix updates**
 
