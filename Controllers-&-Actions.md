@@ -4,7 +4,7 @@ In the end, it's all about whether you prefer pizza or chips.
 
 * 🍕 Playing with Keyboard+Mouse
     1. [Introducing words](#introducing-words)
-    2. [Do a keyboard layout](#do-a-keyboard-layout)
+    2. [Make a keyboard layout](#make-a-keyboard-layout)
     3. [Pre-made Layouts](#pre-made-layouts)
 
 * 🍟 Playing with Gamepads
@@ -28,7 +28,7 @@ Alternatively, you can use one of the pre-made layout you can find below.
 
 I've advised you, but if you insist...let's proceed ☠️ 
 
-## Do a keyboard layout
+## Make a keyboard layout
 
 Like I sayed above, you have to use the original game setupper, and then configure yourself keystrokes.
 
