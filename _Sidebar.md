@@ -17,10 +17,15 @@
 
 ## 🎮 [Controllers, buttons & basic actions](Controllers-&-Actions)
 
-* [Supported controllers](Controllers-&-Actions#supported-controllers)
-* [Button layouts](Controllers-&-Actions#button-layouts)
-* [Basic actions](Controllers-&-Actions#basic-actions)
-    * f
+* 🖱 K+M
+    * [Introducing words](#introducing-words)
+    * [Do a keyboard layout](#do-a-keyboard-layout)
+    * [Pre-made Layouts](#pre-made-layouts)
+
+* 🎮 Gamepad
+    * [Supported controllers](Controllers-&-Actions#supported-controllers)
+    * [Button layouts](Controllers-&-Actions#button-layouts)
+    * [Basic actions](Controllers-&-Actions#basic-actions)
 
 ## 😑 [Troubleshooting & Debug mode](Troubleshooting-&-Debug-mode)
 
