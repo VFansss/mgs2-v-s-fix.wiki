@@ -58,17 +58,18 @@ To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'. 
 
 To install them, simply click the 'DOWNLOAD' link, and copy the 2 .ini files inside the 'bin' folder. Overwrites.
 
-* Default layout
-    * Thanks to KONAMI - [DOWNLOAD](keyboardLayouts/default.zip)
+### Default layout
+
+Thanks to: KONAMI - [DOWNLOAD](keyboardLayouts/default.zip)
 
 Is the default layout.
 
 Is not bad overall.
 
-Moving : UP/DOWN/LEFT/RIGHT keys
-Actions : S-X-Z-C
-Item/Weapons selection : A-D
-Katana: I-J-K-L
+* MovingUP/DOWN/LEFT/RIGHT keys
+* Actions : S-X-Z-C
+* Item/Weapons selection : A-D
+* Katana: I-J-K-L
 
 
 
