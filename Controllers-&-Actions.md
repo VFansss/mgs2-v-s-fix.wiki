@@ -14,6 +14,12 @@ In the end, it's all about whether you prefer pizza or chips.
 
 # Playing with Keyboard+Mouse
 
+## Introducing words
+
+## Do a keyboard layout
+
+## Premade Layouts
+
 # Playing with Gamepads
 
 ## Supported controllers
