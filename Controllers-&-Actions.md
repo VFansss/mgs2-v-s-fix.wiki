@@ -56,6 +56,8 @@ To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'. 
 
 ## Pre-made Layouts
 
+How to install them
+
 # Playing with Gamepads
 
 ## Supported controllers
