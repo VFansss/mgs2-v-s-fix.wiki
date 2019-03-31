@@ -19,7 +19,7 @@
 
 * 🖱 K+M
     * [Introducing words](Controllers-&-Actions#introducing-words)
-    * [Do a keyboard layout](Controllers-&-Actions#do-a-keyboard-layout)
+    * [Make a keyboard layout](Controllers-&-Actions#make-a-keyboard-layout)
     * [Pre-made Layouts](Controllers-&-Actions#pre-made-layouts)
 
 * 🎮 Gamepad
