@@ -3,9 +3,9 @@
 In the end, it's all about whether you prefer pizza or chips.
 
 * 🍕 Playing with Keyboard+Mouse
-    1. [Introducing words](https://github.com/VFansss/mgs2-v-s-fix/wiki/Controllers-%26-Actions/_edit#introducing-words)
-    2. [Do a keyboard layout](https://github.com/VFansss/mgs2-v-s-fix/wiki/Controllers-%26-Actions/_edit#do-a-keyboard-layout)
-    3. [Pre-made Layouts](https://github.com/VFansss/mgs2-v-s-fix/wiki/Controllers-%26-Actions/_edit#premade-layouts)
+    1. [Introducing words](#introducing-words)
+    2. [Do a keyboard layout](#do-a-keyboard-layout)
+    3. [Pre-made Layouts](#pre-made-layouts)
 
 * 🍟 Playing with Gamepads
     1. [Supported controllers](Controllers-&-Actions#supported-controllers)
