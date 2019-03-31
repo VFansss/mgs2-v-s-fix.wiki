@@ -16,7 +16,43 @@ In the end, it's all about whether you prefer pizza or chips.
 
 ## Introducing words
 
+Unfortunately, the game isn't designed at all to be comfy played with keyboard + mouse: the button layout is a true hell to understand and configure.
+
+This doesn't mean that it can't be done (because its actually possible) but I'm pretty confident to say that a gamepad is a much more enjoyable way.
+
+Worst of all, the **V's fix doesn't have any way to configure the keyboard layouts from the fix**, so you have to rely on the official game setupper, and do everything manually.
+
+I'm sorry, but do a complete keyboard setupper on the V's would require a 💣 **LOT** 💣  of time, and I'm not 100% that is worth the hassle.
+
+Alternatively, you can use one of the pre-made layout you can find below.
+
+I've advised you, but if you insist...let's proceed ☠️ 
+
 ## Do a keyboard layout
+
+Like I sayed above, you have to use the original game setupper, and then configure yourself keystrokes.
+
+Before all, you have to restore the original game setupper:
+
+* Go inside the 'bin' game folder (where you applied the fix)
+* You will find a file called **_MGS2SConfig.oldandcrappy**
+* Rename it in **_MGS2SConfig.exe**
+
+Then you have to choice yourself your button bindings:
+
+* Start the restored setupper you just restored (ahah 😢 )
+* OPTION -> KEYCONFIG
+* You will see a lot of keypair:
+    * Ingame action <-> Keyboard keystrokes
+* Just press one of the key of the left (i.e. CRAWL) and select your preferred key on the keyboard
+* When you finished...press 'OK' on the bottom-right
+* **PRESS EXIT AND CLOSE IT**
+
+❗️ **IMPORTANT**
+
+Now the original setupper has overwritten even graphics and other things, and the game will not launch anymore.
+
+To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'. The keyboard layout you have done will be maintained, don't worry.
 
 ## Pre-made Layouts
 
