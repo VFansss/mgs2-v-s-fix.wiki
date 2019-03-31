@@ -1,16 +1,22 @@
-# Before starting...
+# Menu
 
-To achieve 100% fidelity, put this song in background!
+In the end, it's all about whether you prefer pizza or chips.
 
-(This image is a link! Open it in another tab!)
+* 🍕 Playing with Keyboard+Mouse
+    1. Introducing words
+    2. Do a keyboard layout
+    3. Premade Layouts
 
-[![Click for background music](https://img.youtube.com/vi/X1H5HPQpXV0/0.jpg)](https://www.youtube.com/watch?v=X1H5HPQpXV0)
+* 🍟 Playing with Gamepads
+    1. [Supported controllers](Controllers-&-Actions#supported-controllers)
+    2. [Button layouts](Controllers-&-Actions#button-layouts)
+    3. [Basic actions](Controllers-&-Actions#basic-actions)
 
-1. [Supported controllers](Controllers-&-Actions#supported-controllers)
-2. [Button layouts](Controllers-&-Actions#button-layouts)
-3. [Basic actions](Controllers-&-Actions#basic-actions)
+# Playing with Keyboard+Mouse
 
-# Supported controllers
+# Playing with Gamepads
+
+## Supported controllers
 
 Originally, MGS2 PC port had a very poor support for every type of gamepad.
 
@@ -29,19 +35,19 @@ Also, thanks a lot of people that have helped me, other kind of gamepad are offi
 * [Steam controller(s)](Controllers-&-Actions#steam-controllers)
 * [None of the above](Controllers-&-Actions#none-of-the-above)
 
-## Official Xbox (360 or One) controllers
+### Official Xbox (360 or One) controllers
 
 As mentioned above, if you have an Xbox 360 or a Xbox one controller (either wired or wireless) and is correctly installed and configured on your system, all you have to do is to [enable 360 controller support from Controller tab](Settings-Menu#control-tab) inside the Fix.
 
 Easy peasy.
 
-## PS2 Controller + Sensitive buttons
+### PS2 Controller + Sensitive buttons
 
 This is not supported, and would require hard work, but can be done.
 
 Unfortunately, for now, I don't have the time to support it inside the fix, but it would be a very cool things to do :/
 
-## Original PS3 Controller
+### Original PS3 Controller
 
 PS3 controller isn't Xinput natively, so you must emulate it.
 
@@ -52,7 +58,7 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 **Don't use motioninjoy**: It act like a spyware, and it can be dangerous for your PC. If you want to read why, [check THIS](http://betterds3.ciebiera.net/why/)
 
-## Original PS4 Controller
+### Original PS4 Controller
 
 🆕 From the 1.6 Version you can simply enable the DualShock4 support from the 'Controls' tab!
 
@@ -62,7 +68,7 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 ❗️ The DS4 will not vibrate because vibration isn't compatible with MGS2! (= vibration doesn't work with DirectInput games without extra software). **If you want to enjoy the vibration, please check the 'Use DS4 with 'DS4Windows' instead'** chapter below.
 
-### Use DS4 with 'DS4Windows' instead
+#### Use DS4 with 'DS4Windows' instead
 
 If don't like/want/can use the DS4 from the Fix (as a DirectInput controller) you can simply emulate an Xbox controller (a Xinput gamepad) using a fantastic tool called DS4Windows.
 
@@ -77,7 +83,7 @@ You can download [official outdated version by Jays2Kings from the official webs
 
 ❗️ If it seems that the game is receiving "double inputs" (you press a button but the game does the action 2 times, or it lags considerably), open DS4Windows, go to 'SETTINGS' and enable 'Hide DS4 Controller'.
 
-### Other important things
+#### Other important things
 
 ❗️ NB: If you are using the DS4 through Steam is an another things, and please check the 'Steam Controller(s)' section.
 
@@ -85,7 +91,7 @@ A lot of people has helped me to test this thing (because I don't have a PS4 nei
 
 Check the regards page to see who are the authors of this beautiful thing! Thanks guys!
 
-## Steam Controller(s)
+### Steam Controller(s)
 
 ~~Regardless if you are using a Steam Controller (the funny one with touchpads) or another kind of strange joystick/gamepad through Steam drivers, you are facing the same issue. The original game, when started, prompt an UAC Warning that I can't remove ([Is a classic 'Complain Konami' issues](Troubleshooting-&-Debug-mode#known-bugs)). This create trouble with Steam + Steam controller(s), resulting in an unresponsive gamepad.~~ 🆕 This is solved from the 1.7 version of the fix! **Yeah!**
 
@@ -93,7 +99,7 @@ Even though I don't have a Steam Controller myself ([HINT: you can make my day g
 
 Isn't officially included in the V's Fix...yet.
 
-## None of the above
+### None of the above
 
 This is a recurrent question, so I'm trying to be clear: as long as it is installed correctly following the manufacturer's instruction, and as long as the system recognizes it as an original Xbox controller, it should work out of the box [enabling the 360 controller](Settings-Menu#control-tab)
 
@@ -103,7 +109,7 @@ Your last hope is to use a 'Xinput' emulator like [**x360 CE**](https://www.x360
 
 Isn't hard to use these software but I can't do it for you, so how to configure them is out of the scope of this wiki!
 
-# Button layouts
+## Button layouts
 
 Originally, MGS2 was totally designed to be played on a PS2. The button layout is a directly consequence of that choice, and every port's playability has suffered for that.
 
@@ -130,7 +136,7 @@ Also, in my opinion, this layout is better for doing high scores in VR Mode!
 
 This is more similar to the PS2 layout button. Good for those that has played that version before. The main difference between this and my layout is that releasing a weapon hold up is performed holding up left stick, and first person view is done keep pressing RB (R1 in the PS2 original gamepad).
 
-# Basic actions
+## Basic actions
 
 I don't want to spoil you how to play but I take this opportunity to explain how to do some special actions based on different layouts
 
@@ -140,7 +146,7 @@ I don't want to spoil you how to play but I take this opportunity to explain how
 * [Use the katana](Controllers-&-Actions#use-the-katana)
 * [Auto Aim](Controllers-&-Actions#auto-aim)
 
-## First person
+### First person
 
 **V's**
 
@@ -150,7 +156,7 @@ To TOGGLE first person view, press R3 (-> press the right stick).
 
 KEEP PRESSED 'RB' (Or R1, depending on view point) to trigger first person view.
 
-## Hold up and release without shooting
+### Hold up and release without shooting
 
 **V's**
 
@@ -177,13 +183,13 @@ Assault rifle: KEEP PRESSED L3 (-> the left stick), than AIM. Release L3 to shoo
 Summarizing: KEEP PRESSED L3 -> KEEP PRESSED AIM BUTTON -> RELEASE L3 TO SHOOT -> RELEASE AIM BUTTON (when you are tired.)
 
 
-## Aim and move at the same time
+### Aim and move at the same time
 
 **Both V's & PS2**
 
 Aim with your weapon. Then, when you are NOT in first person, keep pressed 'LB' (Or L1, depending on view point) and move with the 'left stick'.
 
-## Use the katana
+### Use the katana
 
 **V's**
 
@@ -201,7 +207,7 @@ Use the 'right stick' to swing the katana.
 
 Press press R3 (-> press the right stick) to do a jab.
 
-## Auto Aim
+### Auto Aim
 
 **Both V's & PS2**
 
