@@ -40,7 +40,7 @@ Before all, you have to restore the original game setupper:
 
 Then you have to choice yourself your button bindings:
 
-* Start the restored setupper you just restored (ahah 😢 )
+* Start the file you just renamed, **_MGS2SConfig.exe**
 * OPTION -> KEYCONFIG
 * You will see a lot of keypair:
     * Ingame action <-> Keyboard keystrokes
