@@ -153,7 +153,7 @@ If yes, it will prompt you if you want to go to the related download page on the
 
 This will automatically add MGS2 to your 'Non-Steam Games' list. If you have more than one Steam profile on the machine, it will add it to every profile it can find.
 
-If the game is already added (under the name **METAL GEAR SOLID 2: SUBSTANCE**) it doesn't do nothing.
+If the game is already added (under the name **METAL GEAR SOLID 2: SUBSTANCE**) it does nothing.
 
 ❗️ It will automatically disable "Open V's Fix after playing" to let you close the game directly from Steam without any extra complication.
 
