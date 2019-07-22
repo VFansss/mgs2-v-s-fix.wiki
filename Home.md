@@ -13,6 +13,8 @@
 
 ❗️ If you have already installed V's on your game and you want to upgrade it, please press 'SETTINGS' -> 'SAVE' on the V's after you have applied the new version!
 
+[[[images/survey_banner.png|alt=octocat]]](https://forms.gle/iyPL78SmeibKYiMA9)
+
 ## What is MGS2 V's Fix?
 
 V's Fix is my shy attempt to fix one of my favorite game of all time.
@@ -55,7 +57,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Improve it yourself! The source code is here for that!
 * Made with love from Italy :it: 
 
-📚 Wiki last review: 24th of February, '19
+📚 Wiki last review: 22th of July, '19
 
 ## Chapters of the guide
 
