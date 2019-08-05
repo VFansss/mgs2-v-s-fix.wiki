@@ -47,5 +47,5 @@
 ## 💪 [Contacts info & Thanks to friends](Contacts)
 
 * [Contact Info](Contacts#contact-info)
-* [DONATE](Contacts#donate)
+* [❤️ DONATE](Contacts#donate)
 * [Regards](Contacts#regards)
