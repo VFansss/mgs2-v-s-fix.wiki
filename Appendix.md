@@ -40,6 +40,20 @@ To install these savegames, download the savegame you want clicking on the `DOWN
 
 # Cheats
 
+🆕 From the 1.8 version of the fix, some cheats are hidden inside the cheats. To unleash the nanomachines power, configure the game at least once, than open the `Configuration_file.ini` file you can find inside the `bin` game folder.
+
+You can find several voices under the `[Cheats]` category. To activate one, replace the `false` string to `true` aside one of the cheat and then save the file.
+
+* Drebin Mode
+    * It unlock every weapon with infinite ammo, and unlock every item with infinite uses.
+    * ❗️ **DON'T** select a weapon that isn't normally available inside the chapter/scenario, otherwise the game will **crash immediately**. In other words:
+        * TANKER SCENARIOS: You can select **only M9** Tranquilizer and USP.
+        * PLANT SCENARIOS: You can select everything aside USP.
+
+* Unlock radar
+    * Soliton radar will be always visible, even on Alert phase if you are discovered and even if you didn't downloaded the room map through terminal (Plant chapter)
+    * Radar must be on!
+
 # Play on Linux
 
 # Use a DInput controller
