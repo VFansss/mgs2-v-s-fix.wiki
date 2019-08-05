@@ -38,6 +38,12 @@
 * [Software contribution](Licensing#software-contribution)
 * [Art contribution](Licensing#art-contribution)
 
+## 🎓 [Appendix](Appendix)
+* [Savegames](Appendix#Savegame-&-Cheats)
+* [Cheats](Appendix#Cheats)
+* [Play on Linux](Appendix#play-on-linux)
+* [Use a DInput controller](Appendix#use-a-dinput-controller)
+
 ## 💪 [Contacts info & Thanks to friends](Contacts)
 
 * [Contact Info](Contacts#contact-info)
