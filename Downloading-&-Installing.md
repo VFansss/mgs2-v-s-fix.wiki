@@ -10,6 +10,8 @@
 
 * **.net 4.5** Framework. Windows 8 and Win10 should already include it. [If you have Windows 7 and/or you want to re-download them, go here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
 
+* Microsoft **DirectX Runtimes 9.0c**. The game require it to run. It can be maybe obvious, but it isn't because it seems that DX9 isn't shipped with Windows anymore, at least on Windows10. If you install MGS2 as a first game after installing/formatting, probably you might not have installed it. You can download them [HERE](https://www.microsoft.com/en-us/download/details.aspx?id=8109)
+
 * Opposable thumbs and a good IQ not required, but recommanded.
 
 ## Installing the game
