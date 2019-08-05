@@ -74,3 +74,6 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
     * [Play on Linux](Appendix#play-on-linux)
     * [Use a DInput controller](Appendix#use-a-dinput-controller)
 7. [💪 My contact info and thanks to friends](Contacts)
+    * [Contact Info](Contacts#contact-info)
+    * [❤️ DONATE](Contacts#donate)
+    * [Regards](Contacts#regards)
