@@ -35,7 +35,7 @@ You lost your savegames? You want to play with all special items unlocked? Well,
 
 To install these savegames, download the savegame you want clicking on the `DOWNLOAD` link, extract the **CONTENT** of the zip files **inside** one of the directory I've mentioned above, depending on the version of fix you have installed.
 
-* All scenario finished - [DOWNLOAD](allScenarioFinished.zip)
+* All scenario finished - [DOWNLOAD](savegames/allScenarioFinished.zip)
     * Tanker and Plant chapter finished (some special item unlocked), all VR mission finished and unlocked, all Snake Tales completed
 
 # Cheats
