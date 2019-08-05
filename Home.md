@@ -11,7 +11,7 @@
 
 🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
-❗️ Be sure to **read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ➡️ 
+❗️ Be sure to **read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ 
 
 ❗️ **If you have already installed V's on your game** and you want to upgrade it, please press 'SETTINGS' -> 'SAVE' on the V's after you have applied the new version! However, I always recommend a reinstallation!
 
