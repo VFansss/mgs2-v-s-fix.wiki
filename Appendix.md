@@ -44,7 +44,7 @@ Thanks to WhiteSnoop for these cheats! He's the real pro ❤️
 
 🆕 From the 1.8 version of the fix, some filthy things are hidden inside the configuration files. To unleash the nanomachines full power, configure the game through V's fix at least once, than open the `Configuration_file.ini` file you can find inside the `bin` game folder.
 
-You can find several voices under the `[Cheats]` category. To activate one, replace the `false` string to `true` next one of the cheats and then save the file. Then press the 'SAVE' button from 'OPTIONS' menu inside the V's Fix to apply the cheats.
+You can find several voices under the `[Cheats]` category. To activate one, replace the `false` string to `true` next one of the cheats and then save the file. Then press the 'OPTION' button from the fix, then simply 'SAVE', and the cheat(s) will be applied.
 
 * Drebin Mode
     * It unlock every weapon with infinite ammo, and unlock every item with infinite uses.
