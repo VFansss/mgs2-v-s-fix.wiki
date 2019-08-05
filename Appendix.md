@@ -40,7 +40,7 @@ To install these savegames, download the savegame you want clicking on the `DOWN
 
 # Cheats
 
-Thanks to WhiteSnoop for these cheats ❤️ 
+Thanks to WhiteSnoop for these cheats! He's the real pro ❤️
 
 🆕 From the 1.8 version of the fix, some cheats are hidden inside the cheats. To unleash the nanomachines power, configure the game at least once, than open the `Configuration_file.ini` file you can find inside the `bin` game folder.
 
