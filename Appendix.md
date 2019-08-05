@@ -47,7 +47,7 @@ You can find several voices under the `[Cheats]` category. To activate one, repl
 * Drebin Mode
     * It unlock every weapon with infinite ammo, and unlock every item with infinite uses.
     * ❗️ **DON'T** select a weapon that isn't normally available inside the chapter/scenario, otherwise the game will **crash immediately**. In other words:
-        * TANKER SCENARIOS: You can select **only M9** Tranquilizer and USP.
+        * TANKER SCENARIOS: You can select only M9 Tranquilizer and USP.
         * PLANT SCENARIOS: You can select everything aside USP.
 
 * Unlock radar
