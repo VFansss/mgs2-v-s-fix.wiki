@@ -71,7 +71,7 @@ Is not bad overall, if you consider the amount of buttons you have to bind to pl
 * Item/Weapons selection : A-D
 * Katana: I-J-K-L
 
-### NumKey layout
+### Numkey layout
 
 Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/Keyboard_Numkey.zip)
 
