@@ -60,7 +60,7 @@ To install them, simply click the 'DOWNLOAD' link, and copy the 2 .ini files ins
 
 ### Default layout
 
-Thanks to: **KONAMI** - [DOWNLOAD](keyboardLayouts/default.zip)
+Thanks to: **KONAMI** - [DOWNLOAD](keyboardLayouts/Keyboard_Default.zip)
 
 Is the default layout.
 
@@ -73,7 +73,7 @@ Is not bad overall, if you consider the amount of buttons you have to bind to pl
 
 ### NumKey layout
 
-Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/default.zip)
+Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/Keyboard_Numkey.zip)
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/71)
 
