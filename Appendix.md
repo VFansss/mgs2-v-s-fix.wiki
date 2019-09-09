@@ -5,8 +5,8 @@
 Everything that deserves a closer look
 
 * [Savegames](Appendix#Savegames)
-    * Where are my savegames?
-    * 100% savegame
+    * [Where are my savegames?](#where-are-my-savegames)
+    * [Downloadable savegames](#downloadable-savegames)
 * [Cheats](Appendix#Cheats)
 * [Play on Linux](Appendix#play-on-linux)
 * [Use a DInput controller](Appendix#use-a-dinput-controller)
@@ -15,9 +15,46 @@ Everything that deserves a closer look
 
 ## Where are my savegames?
 
-## 100% savegame
+Savegame location are:
+
+* Original game & <= 1.6 V's Fix version:
+    * Savegames are inside the game install folder, inside a folder called 'savedata'.
+    * i.e: if the game is installed inside `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance`
+        * Savegame are inside `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance\savedata`
+
+* V's Fix version from 1.7 and above:
+    * Savegames are inside 'My documents' folder, inside the subfolders 'My Games\METAL GEAR SOLID 2 SUBSTANCE'
+    * ( Why I'm writing this...)
+        * i.e: If your system user is 'Frank', savegame will be inside `C:\Users\Frank\Documents\My Games\METAL GEAR SOLID 2 SUBSTANCE`
+
+In every case, the savegame folder contain other subfolders with savedata of each scenario or saveslot you played or made.
+
+## Downloadable savegames
+
+You lost your savegames? You want to play with all special items unlocked? Well, I've got something for you.
+
+To install these savegames, download the savegame you want clicking on the `DOWNLOAD` link, extract the **CONTENT** of the zip files **inside** one of the directory I've mentioned above, depending on the version of fix you have installed.
+
+* All scenario finished - [DOWNLOAD](savegames/allScenarioFinished.zip)
+    * Tanker and Plant chapter finished (some special item unlocked), all VR mission finished and unlocked, all Snake Tales completed
 
 # Cheats
+
+Thanks to WhiteSnoop for these cheats! He's the real pro ❤️
+
+🆕 From the 1.8 version of the fix, some filthy things are hidden inside the configuration files. To unleash the nanomachines full power, configure the game through V's fix at least once, than open the `Configuration_file.ini` file you can find inside the `bin` game folder.
+
+You can find several voices under the `[Cheats]` category. To activate one, replace the `false` string to `true` next one of the cheats and then save the file. Then press the 'OPTION' button from the fix, then simply 'SAVE', and the cheat(s) will be applied.
+
+* Drebin Mode
+    * It unlock every weapon with infinite ammo, and unlock every item with infinite uses.
+    * ❗️ **DON'T** select a weapon that isn't normally available inside the chapter/scenario, otherwise the game will **crash immediately**. In other words:
+        * TANKER SCENARIOS: You can select only M9 Tranquilizer and USP.
+        * PLANT SCENARIOS: You can select everything aside USP.
+
+* Unlock radar
+    * Soliton radar will be always visible, even on Alert phase if you are discovered and even if you didn't downloaded the room map through terminal (Plant chapter)
+    * Radar must be on!
 
 # Play on Linux
 
