@@ -12,13 +12,15 @@ Settings is divided into different category.
 
 [[images/Tab_Resolution.PNG]]
 
-**1) Resolution**
+## Resolution
+**1 on the image above**
 
 :information_source: V's will try to auto-detect you monitor resolution.
 
 You can change monitor Width and Height resolution manually. Be aware to insert valid ones, cause fix doesn't check if entered resolution is supported by monitor (this is intended).
 
-**2) Maintain Aspect Ratio**
+## Maintain Aspect Ratio
+**2 on the image above**
 
 :information_source: Widescreen Fix provided by nemesis2000
 
@@ -28,7 +30,8 @@ If you play on a widescreen monitor/resolution the game (that didn't know what e
 
 :warning: It will activate automatically if V's fix recognize a known working resolution. It will work good even with untested ones, so activate it manually if you dare.
 
-**3) Extra widescreen options**
+## Extra widescreen options.
+**3 on the image above**
 
 They can be enabled only if 'Maintain Aspect Ration' is enabled.
 
@@ -46,7 +49,8 @@ Enabling this option will fix this issues, restricting FOV on these areas. Can b
 
 V's advice: Put it to 'on'.
 
-**4) Windows Mode**
+## Windows Mode
+**4 on the image above**
 
 Display the game not fullscreen but inside a window.
 
@@ -61,7 +65,9 @@ You will play the game inside a window, on Windows. Fantastic.
 ~~If you play on a LAPTOP that has an Intel VGA EVEN if you run the game using a dedicated VGA enable this.
 This should be enabled always when you play from a laptop (that why is called "Laptop Mode"). This should be auto-detected by V's Fix.~~
 
-**6) Graphical Adapter**
+## Graphical Adapter
+**6 on the image above**
+
 
 :exclamation: Pay attention
 
@@ -71,12 +77,11 @@ If more graphical adapter are installed on the machine, more than one VGA will b
 
 Unfortunately this can't be done automatically by the fix.
 
-Here's some example on how to set it based on your VGA manufacture:
+🆕 If you are on a Windows 10 at least above 18xx, **you can set your VGA preference directly from windows, regardless of what VGA Brand you have**. If you have a very old version on Win10 (UPDATE!) or you are on Win7, you have to do manually from your manufacter VGA driver.
 
-🆘 Send me more screenshots for your VGA Driver,if isn't provided here! I don't have all possible configuration in the world 😄 
+### Set VGA from Windows 10 setup panel (best way)
 
-**Old AMD Radeon Laptop Graphics**:
-
+### Set VGA from NVidia Control Panel
 
 
 ***
