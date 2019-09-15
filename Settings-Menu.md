@@ -83,6 +83,8 @@ Unfortunately this can't be done automatically by the fix.
 
 ### Set VGA from NVidia Control Panel
 
+[[images/vga_nvidia.gif]]
+
 
 ***
 # Control Tab
