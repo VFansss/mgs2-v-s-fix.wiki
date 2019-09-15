@@ -13,6 +13,8 @@
 
 ❗️ Be sure to **read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ 
 
+❗️ ( If you are on mobile, check below ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ) 
+
 ❗️ **If you have already installed V's on your game** and you want to upgrade it, please press 'SETTINGS' -> 'SAVE' on the V's after you have applied the new version! However, I always recommend a reinstallation!
 
 [[[images/survey_banner.png|alt=octocat]]](https://forms.gle/iyPL78SmeibKYiMA9)
