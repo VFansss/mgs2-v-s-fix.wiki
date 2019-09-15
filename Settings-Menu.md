@@ -77,14 +77,29 @@ If more graphical adapter are installed on the machine, more than one VGA will b
 
 Unfortunately this can't be done automatically by the fix.
 
-🆕 If you are on a Windows 10 at least above 18xx, **you can set your VGA preference directly from windows, regardless of what VGA Brand you have**. If you have a very old version on Win10 (UPDATE!) or you are on Win7, you have to do manually from your manufacter VGA driver.
+🆕 If you are on a Windows 10 at least above 18xx, **you can set your VGA preference directly from windows, regardless of what VGA Brand you have**. If you have a very old version on Win10 (UPDATE IT!) or you are on Win7, you have to do manually from your manufacter VGA driver.
 
-### Set VGA from Windows 10 setup panel (best way)
+### Set VGA from Windows 10 setup panel (BEST WAY)
+
+1. Right mouse on your desktop -> "Display Settings"
+2. Scroll down to bottom -> "Graphical settings"
+3. "Classic App", then press the botton below and select "mgs2_sse.exe" from the bin game folder
+4. Press "Option". Instead of "default settings", select an option, then press "Save"
+    * "High performance", for your dedicated VGA
+    * "Power saving", for your integrated CPU graphic adapter
+
+[[images/vga_windows.gif]]
 
 ### Set VGA from NVidia Control Panel
 
-[[images/vga_nvidia.gif]]
+1. Right mouse on your desktop -> "Nvidia panel"
+2. Go to the section where you can do a "per executable" settings
+3. Select "Add". Then select "mgs2_sse.exe" from the "\bin" game folder.
+4. Choose the graphic adapter you want, then press "Save"
+    * "NVidia High performance", for your dedicated VGA
+    * "Power saving", for your integrated CPU graphic adapter
 
+[[images/vga_nvidia.gif]]
 
 ***
 # Control Tab
