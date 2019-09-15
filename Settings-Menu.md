@@ -102,7 +102,7 @@ Unfortunately this can't be done automatically by the fix.
 [[images/vga_nvidia.gif]]
 
 ***
-# Control Tab
+# Controls Tab
 
 [[images/Tab_Controls.PNG]]
 
