@@ -42,7 +42,7 @@ To install these savegames, download the savegame you want clicking on the `DOWN
 
 Thanks to WhiteSnoop for these cheats! He's the real pro ❤️
 
-🆕 From the 1.8 version of the fix, some filthy things are hidden inside the configuration files. To unleash the nanomachines full power, configure the game through V's fix at least once, than open the `Configuration_file.ini` file you can find inside the `bin` game folder.
+🆕 From the 1.8 version of the fix, some filthy things are hidden inside the configuration files. To unleash full nanomachines powers, configure the game through V's fix at least once, than open the `Configuration_file.ini` file you can find inside the `bin` game folder.
 
 You can find several voices under the `[Cheats]` category. To activate one, replace the `false` string to `true` next one of the cheats and then save the file. Then press the 'OPTION' button from the fix, then simply 'SAVE', and the cheat(s) will be applied.
 
