@@ -23,8 +23,8 @@ Savegame location are:
         * Savegame are inside `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance\savedata`
 
 * V's Fix version from 1.7 and above:
-    * Savegames are inside 'My documents' folder, inside the subfolders 'My Games\METAL GEAR SOLID 2 SUBSTANCE'
-    * ( Why I'm writing this...)
+    * A patch will write savegames inside a different folder. If the fix find savegames inside the old location, it will prompt it to the user, and will move them inside the new location
+    * Savegames now are inside 'My documents' folder, inside the subfolders 'My Games\METAL GEAR SOLID 2 SUBSTANCE'
         * i.e: If your system user is 'Frank', savegame will be inside `C:\Users\Frank\Documents\My Games\METAL GEAR SOLID 2 SUBSTANCE`
 
 In every case, the savegame folder contain other subfolders with savedata of each scenario or saveslot you played or made.
