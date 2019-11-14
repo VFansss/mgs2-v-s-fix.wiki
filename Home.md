@@ -11,7 +11,7 @@
 
 🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
-⚠️ BUG: 4k resolution are displayed incorrectly (the game is blurred). A fix (for the fix) is currently in development, and will be released ASAP! 
+⚠️ BUG: 4k and higher resolutions are displayed incorrectly (the game is blurred). A fix (for the fix) is currently in development, and will be released ASAP! 
 
 ❗️ Be sure to **read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ 
 
