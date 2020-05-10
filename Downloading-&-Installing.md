@@ -2,7 +2,7 @@
 
     Please, even if it seems trivial, make sure you read it carefully.
 
-    Take it as a personal favor
+    Take it as a personal favor.
 
     ~ VFansss
 
@@ -11,8 +11,9 @@
 2. [Installing the game](Downloading-&-Installing#installing-the-game)
 3. [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-and-installing-the-vs-fix)
 4. [❗ Unzipping the fix](Downloading-&-Installing#-unzipping-the-fix)
-5. [How to apply the fix](Downloading-&-Installing#how-to-apply-the-fix)
-6. [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
+5. [🔒 Security concern](Downloading-&-Installing#-security-concern)
+6. [How to apply the fix](Downloading-&-Installing#how-to-apply-the-fix)
+7. [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
 
 ## Requirements
 
@@ -28,7 +29,7 @@
 
 Quite self explanatory: Install the game from your Game DVD choosing **FULL INSTALL** (This is VERY important!)
 
-:exclamation: My advice is to **NOT** install it inside its main default suggested folder (`C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance`) but to choose another folder with less security constraints.
+:exclamation: My advice is to **NOT** install it inside its main default suggested folder (`C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance`) but to choose another folder with less security constraints. With latest version of the fix shoudn't be an issues, though. Just be sure to follow `❗ Unzipping the fix` step below.
 
 :exclamation: DON'T APPLY **ANYTHING** AFTER INSTALLATION! No patch, no other fixes!
 
@@ -44,10 +45,31 @@ Beware to not download the source code (If you want only to play isn't required 
 
 ## ❗ Unzipping the fix
 
-⚠️ TODO
+❗❗❗ **IMPORTANT** Because Windows look with suspicion at non-digitally signed programs (such as V's Fix, that can't be digitally signed because 💰) it will automatically apply some restriction to V's fix. Why all of this? Explanation is in the step below.
+
+What you have to do AFTER you have downloaded the fix archive:
+
+* Go to your download folder
+* Right mouse click on the archive file -> Go to 'Properties'
+* Deleselect this checkbox (Sorry, is in italian), and press 'Apply'
+
+[[images/from_another_pc.png]]
+
+## 🔒 Security concern
+
+A little explanation of why these sketchy things are required. You can skip it if you are not interested.
+
+Windows doesn't trust a lot unsigned executables. I can't blame it. Not all unsigned software are dangerous (most of them are not) but for precaution Windows apply some restriction on these. This doesn't always results in issues, but unfortunately V's fix does automatically a lot of 'nasty' things like .exe decompression and execution (for patching the game with official and unsigned Konami patches), main game executable hex editing (to apply right VGA optimization) and .dll injecting (used to Widescreen hack and gamepad libraries) and these operation are often blocked by Windows because V's fix is not signed (and signing cost money 🤑) or [even by some antivirus](https://github.com/VFansss/mgs2-v-s-fix/issues/53)
+
+I don't blame it: its for general security reasons, and I truly understand that (and you should, too) but this **could** interfere with correct fix execution. [My GitHub Issues is full of case like this](https://github.com/VFansss/mgs2-v-s-fix/issues/97). I've done A LOT to relieve these situations with various optimizations, but this doesn't seems to be enough.
+
+Obviously, **the fix is totally clean**, and you can inspect every aspect of it simply reading its source code on GitHub: the source is here for everyone even for that!
+
+[Here's a VirusTotal scan of the 1.6 version of the fix](https://www.virustotal.com/#/file/f367a7e79823a07e649b9a5759ddc3df073a5bf367e124afff8507e9ed7468fd/detection), just in case.
+
+❗️❗️❗️ **To be totally sure of the cleanliness of the fix, please download the fix only from GitHub, and avoid packaged .exes from other sources!**
 
 ## How to apply the fix
-
 
 Inside the downloaded archive you will find the fix executable. Is a simple .exe file.
 
@@ -59,16 +81,6 @@ By default, game in installed inside:
 C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 
 Overwrite the file and start it!
-
-❗️ ☠️ Warning: [some users have reported](https://github.com/VFansss/mgs2-v-s-fix/issues/53) that **some antivirus could flag the V's Fix as a generic malware**
-
-The fix does a lot of different things, and isn't an obscure things that some antivirus could block its intended behaviour. I've explained [HERE](https://github.com/VFansss/mgs2-v-s-fix/issues/53#issuecomment-423734897) why this could happen, for example.
-
-Obviously, **the fix is totally clean**, and you can inspect every aspect of it simply reading its source code on GitHub: the source code is here for everyone even for eventualities like that! Otherwise, simply tell your doubt to me and I will gladly answer all your question!
-
-[Here's a VirusTotal scan of the 1.6 version of the fix](https://www.virustotal.com/#/file/f367a7e79823a07e649b9a5759ddc3df073a5bf367e124afff8507e9ed7468fd/detection), just in case.
-
-❗️❗️❗️ **To be totally sure of the cleanliness of the fix, please download the fix only from GitHub, and avoid packaged .exes from other sources!**
 
 ## Just after the double click... (First Startup)
 
@@ -84,7 +96,8 @@ Because that, V's Fix must have the rights to write/read files from the game fol
 
 :warning: If this happen try to start the MGS2SSetup.exe in with full privilege (Check Troubleshooting page for more info) or try to restart again the V's Fix.
 
+## The end!
+
 If you can see the main page of the fix, all preliminary action have been completed successfully.
 
 [But before pressing the PLAY button you need to go to the next page of the Guide!](Settings-Menu)
-
