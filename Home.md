@@ -11,13 +11,17 @@
 
 🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
-⚠️ BUG: 4k and higher resolutions are displayed incorrectly (the game is blurred). A fix (for the fix) is currently in development, and will be released ASAP! 
+⚠️ BUG: 4k and higher resolutions are displayed incorrectly (the game is blurred). A fix (for the fix) is currently in development, and will be released ASAP!
 
-❗️ Be sure to **read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ ➡️ 
+## IMPORTANT ❗️
 
-❗️ ( If you are on mobile, check below ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ⬇️ ) 
+❗️ **Read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ( If you are on mobile, check at the bottom ⬇️ ⬇️ ⬇️) 
+
+❗️ Be sure to at least read the [`Downloading & installing the Fix`](Downloading-&-Installing) page! Is very important.
 
 ❗️ **If you have already installed V's on your game** and you want to upgrade it, please press 'SETTINGS' -> 'SAVE' on the V's after you have applied the new version! However, I always recommend a reinstallation!
+
+## V's Fix Survey - Tell me yours
 
 [[[images/survey_banner.png|alt=octocat]]](https://forms.gle/iyPL78SmeibKYiMA9)
 
