@@ -108,9 +108,9 @@ Unfortunately this can't be done automatically by the fix.
 
 Here you can enable or disable support for gamepads and, at the same time, choose your preferred button layout.
 
-❗️ ❗️ ❗️  [You can understand what gamepads are currently supported, how to correctly perform all in-game actions and buttons inside THIS dedicated manual page.](Controllers-&-Actions)
+🆕 From 1.8, you can also choose various keyboard layouts.
 
-[Understand how layout works in the Controllers & Actions manual page](Controllers-&-Actions#button-layouts).
+💣 **[Same argument in detail: Controllers and actions](Controllers-&-Actions)** - Answer to ALL questions regarding every input related questions.
 
 ***
 # Graphics Tab
@@ -178,10 +178,6 @@ This will automatically add MGS2 to your 'Non-Steam Games' list. If you have mor
 If the game is already added (under the name **METAL GEAR SOLID 2: SUBSTANCE**) it does nothing.
 
 ❗️ It will automatically disable "Open V's Fix after playing" to let you close the game directly from Steam without any extra complication.
-
-* **comPLAY**
-
-comPLAY is a software of mine, and my companion app for a lot of different tasks. You can use it to do various actions that are for sure better explained on its [OFFICIAL WEBSITE](https://www.complay.info/) but (briefly) you can easily set it to make **automatic backups of your savedata**, create your **home-made cloud solution** or use one of your cloud provider, **synchronize MGS2 savedata/configuration** if you are playing **on multiple PCs**, an a lot of different other tasks that I will not tell here.
 
 ***
 
