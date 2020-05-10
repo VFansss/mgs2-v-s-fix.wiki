@@ -1,8 +1,16 @@
+    I tried to keep this page as short as possible.
+
+    Please, even if it seems trivial, make sure you read it carefully. It will save us a lot of time!
+
+    ~ VFansss
+
+
 1. [Requirements](Downloading-&-Installing#requirements)
 2. [Installing the game](Downloading-&-Installing#installing-the-game)
 3. [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-and-installing-the-vs-fix)
-4. [Unzipping the fix](Downloading-&-Installing#unzipping-the-fix)
-5. [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
+4. [❗ Unzipping the fix](Downloading-&-Installing#-unzipping-the-fix)
+5. [How to apply the fix](Downloading-&-Installing#how-to-apply-the-fix)
+6. [First Startup](Downloading-&-Installing#just-after-the-double-click-first-startup)
 
 ## Requirements
 
@@ -16,13 +24,11 @@
 
 ## Installing the game
 
-Quite self explanatory: Install the game from your DVD choosing **FULL INSTALL** (This is VERY important!)
+Quite self explanatory: Install the game from your Game DVD choosing **FULL INSTALL** (This is VERY important!)
 
-:exclamation: 
+:exclamation: My advice is to **NOT** install it inside its main default suggested folder (`C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance`) but to choose another folder with less security constraints.
 
-For better result: DON'T APPLY **ANYTHING** AFTER INSTALLING!
-
-No patch, no other fix!
+:exclamation: DON'T APPLY **ANYTHING** AFTER INSTALLATION! No patch, no other fixes!
 
 ## Downloading the V's Fix
 
@@ -38,11 +44,12 @@ Beware to not download the source code (If you want only to play isn't required 
 
 ⚠️ TODO
 
-## Apply the fix
+## How to apply the fix
 
-Inside the downloaded archive you will find the fix executable.
 
-Your job is to put it into the **[GAME INSTALLATION FOLDER]\bin** and overwrite the already existing MGS2SSetup.exe.
+Inside the downloaded archive you will find the fix executable. Is a simple .exe file.
+
+Your job is to extract it and put it into the **[GAME INSTALLATION FOLDER]\bin** and overwrite the already existing MGS2SSetup.exe.
 
 :exclamation: Mind the 'bin' subfolder.
 
