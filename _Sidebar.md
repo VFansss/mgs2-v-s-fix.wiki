@@ -4,7 +4,7 @@
 
 * [Requirements](Downloading-&-Installing#requirements)
 * [Installing the game](Downloading-&-Installing#installing-the-game)
-* [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-the-vs-fix)
+* [How to download V's Fix](Downloading-&-Installing#how-to-download-vs-fix)
 * [❗ Unzipping the fix](Downloading-&-Installing#-unzipping-the-fix)
 * [🔒 Security concerns](Downloading-&-Installing#-security-concerns)
 * [How to apply the fix](Downloading-&-Installing#how-to-apply-the-fix)
