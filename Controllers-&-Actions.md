@@ -137,20 +137,22 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 If don't like/want/can use the DS4 from the Fix (as a DirectInput controller) you can simply emulate an Xbox controller (a Xinput gamepad) using a fantastic tool called DS4Windows.
 
-You can download [official outdated version by Jays2Kings from the official website](http://ds4windows.com/), but now the software is maintained and further developed by Ryochan7, so [you can download the latest version HERE](https://github.com/Ryochan7/DS4Windows). **I greatly suggest the latter option**.
+This fantastic software was originally made by Jays2Kings, but now the software is maintained and further developed by Ryochan7 so [you can download the latest version HERE](https://github.com/Ryochan7/DS4Windows) (Click the link and scroll down to check the "Downloads" section).
 
-* Install DS4Windows (= Xinput gamepad emulator)
+How to use:
+
+* Download DS4Windows (= Xinput gamepad emulator) archive and extract it somewhere.
 * Open 'DS4Windows.exe'
 * Add the game executable (mgs2_sse.exe) to it, and be sure that the gamepad is properly recognized
 * Open the V's Fix, press 'SETTINGS', go to the 'Controls' tab and select the 'Xbox' gamepad from the fix instead of 'Dualshock 4'
 * Select your favourite button layout and press 'SAVE'.
-* Start the game while the software is opened.
+* Start the game while DS4Windows is open.
 
 ❗️ If it seems that the game is receiving "double inputs" (you press a button but the game does the action 2 times, or it lags considerably), open DS4Windows, go to 'SETTINGS' and enable 'Hide DS4 Controller'.
 
 #### Other important things
 
-❗️ NB: If you are using the DS4 through Steam is an another things, and please check the 'Steam Controller(s)' section.
+❗️ NB: Using the DS4 through Steam is an another things; please check the 'Steam Controller(s)' section.
 
 A lot of people has helped me to test this thing (because I don't have a PS4 neither a DualShock4, neither a friend that have it 😬 ) so this is a truly success by the community! [HINT: Off course you can always gift it to me 😄 ](https://github.com/VFansss/mgs2-v-s-fix/wiki/Contacts#donate)
 
