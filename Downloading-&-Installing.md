@@ -59,13 +59,13 @@ What you have to do AFTER you have downloaded the fix archive:
 
 A little explanation of why these sketchy things are required. You can skip it if you are not interested.
 
-    Windows doesn't trust a lot unsigned executables. I can't blame it. Not all unsigned software are dangerous (most of them are not) but for precaution Windows apply some restriction on these. This doesn't always results in issues, but unfortunately V's fix does automatically a lot of 'nasty' things like .exe decompression and execution (for patching the game with official and unsigned Konami patches), main game executable hex editing (to apply right VGA optimization) and .dll injecting (used to Widescreen hack and gamepad libraries) and these operation are often blocked by Windows because V's fix is not signed (and signing cost money 🤑) or [even by some antivirus](https://github.com/VFansss/mgs2-v-s-fix/issues/53)
+Windows doesn't trust a lot unsigned executables. I can't blame it. Not all unsigned software are dangerous (most of them are not) but for precaution Windows apply some restriction on these. This doesn't always results in issues, but unfortunately V's fix does automatically a lot of 'nasty' things like .exe decompression and execution (for patching the game with official and unsigned Konami patches), main game executable hex editing (to apply right VGA optimization) and .dll injecting (used to Widescreen hack and gamepad libraries) and these operation are often blocked by Windows because V's fix is not signed (and signing cost money 🤑) or [even by some antivirus](https://github.com/VFansss/mgs2-v-s-fix/issues/53)
 
-    I don't blame it: its for general security reasons, and I truly understand that (and you should, too) but this **could** interfere with correct fix execution. [My GitHub Issues is full of case like this](https://github.com/VFansss/mgs2-v-s-fix/issues/97). I've done A LOT to relieve these situations with various optimizations, but this doesn't seems to be enough.
+I don't blame it: its for general security reasons, and I truly understand that (and you should, too) but this **could** interfere with correct fix execution. [My GitHub Issues is full of case like this](https://github.com/VFansss/mgs2-v-s-fix/issues/97). I've done A LOT to relieve these situations with various optimizations, but this doesn't seems to be enough.
 
-    Obviously, **the fix is totally clean**, and you can inspect every aspect of it simply reading its source code on GitHub: the source is here for everyone even for that!
+Obviously, **the fix is totally clean**, and you can inspect every aspect of it simply reading its source code on GitHub: the source is here for everyone even for that!
 
-    [Here's a VirusTotal scan of the 1.6 version of the fix](https://www.virustotal.com/#/file/f367a7e79823a07e649b9a5759ddc3df073a5bf367e124afff8507e9ed7468fd/detection), just in case.
+[Here's a VirusTotal scan of the 1.6 version of the fix](https://www.virustotal.com/#/file/f367a7e79823a07e649b9a5759ddc3df073a5bf367e124afff8507e9ed7468fd/detection), just in case.
 
 ❗️❗️❗️ **To be totally sure of the cleanliness of the fix, please download the fix only from GitHub, and avoid packaged .exes from other sources!**
 
