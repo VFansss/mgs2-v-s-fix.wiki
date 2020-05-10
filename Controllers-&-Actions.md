@@ -127,6 +127,8 @@ Connect it to your computer through the USB Cable, and chose one of the followin
 
 🆕 From the 1.6 Version you can simply enable the DualShock4 support from the 'Controls' tab!
 
+❔ Someone know how to make the DS4 audio jack working on pc? [I can't make it working in any way](https://github.com/VFansss/mgs2-v-s-fix/issues/47)
+
 **No external software is required** to make it working. All you have to do is plug it into the PC, let recognize it by **Windows10** like a DirectInput controller and [enable the DS4 support from Controller tab](Settings-Menu#control-tab) inside the Fix.
 
 ❗️ **If Windows doesn't recognize the DS4 gamepad as an usable gamepad** i.e. gamepad is recharging it but is unusable from any game (this can happen if you have certain configuration of Windows10 or you are using Windows7) please check the **'Use DS4 with 'DS4Windows' instead'** chapter below.
