@@ -1,6 +1,8 @@
     I tried to keep this page as short as possible.
 
-    Please, even if it seems trivial, make sure you read it carefully. It will save us a lot of time!
+    Please, even if it seems trivial, make sure you read it carefully.
+
+    Take it as a personal favor
 
     ~ VFansss
 
