@@ -13,7 +13,7 @@
 ## ⚙️ [Understanding Settings Menu](Settings-Menu)
 
 * [Resolution Tab](Settings-Menu#resolution-tab)
-* [Controls Tab](Settings-Menu#control-tab)
+* [Controls Tab](Settings-Menu#controls-tab)
 * [Graphics Tab](Settings-Menu#graphics-tab)
 * [Other Tab](Settings-Menu#other-tab)
 
