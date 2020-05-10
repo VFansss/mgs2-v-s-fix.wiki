@@ -9,7 +9,7 @@
 
 1. [Requirements](Downloading-&-Installing#requirements)
 2. [Installing the game](Downloading-&-Installing#installing-the-game)
-3. [Downloading and installing the V's Fix](Downloading-&-Installing#downloading-the-vs-fix)
+3. [How to download V's Fix](Downloading-&-Installing#how-to-download-vs-fix)
 4. [❗ Unzipping the fix](Downloading-&-Installing#-unzipping-the-fix)
 5. [🔒 Security concerns](Downloading-&-Installing#-security-concerns)
 6. [How to apply the fix](Downloading-&-Installing#how-to-apply-the-fix)
@@ -33,7 +33,7 @@ Quite self explanatory: Install the game from your Game DVD choosing **FULL INST
 
 :exclamation: DON'T APPLY **ANYTHING** AFTER INSTALLATION! No patch, no other fixes!
 
-## Downloading the V's Fix
+## How to download V's Fix
 
 [Download the latest V's fix from the GitHub Release page here](https://github.com/VFansss/mgs2-v-s-fix/releases).
 
