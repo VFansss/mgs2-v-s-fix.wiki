@@ -29,8 +29,6 @@
 
 Quite self explanatory: Install the game from your Game DVD choosing **FULL INSTALL** (This is VERY important!)
 
-:exclamation: My advice is to **NOT** install it inside its main default suggested folder (`C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance`) but to choose another folder with less security constraints. With latest version of the fix shoudn't be an issues, though. Just be sure to follow `❗ Unzipping the fix` step below.
-
 :exclamation: DON'T APPLY **ANYTHING** AFTER INSTALLATION! No patch, no other fixes!
 
 ## How to download V's Fix
