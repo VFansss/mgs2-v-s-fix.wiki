@@ -24,7 +24,7 @@ For better result: DON'T APPLY **ANYTHING** AFTER INSTALLING!
 
 No patch, no other fix!
 
-## Downloading and installing the V's Fix
+## Downloading the V's Fix
 
 [Download the latest V's fix from the GitHub Release page here](https://github.com/VFansss/mgs2-v-s-fix/releases).
 
@@ -34,7 +34,11 @@ Beware to not download the source code (If you want only to play isn't required 
 
 [Alternatively you can found the direct link on Wiki homepage](Home)
 
-## Unzipping the fix
+## ❗ Unzipping the fix
+
+⚠️ TODO
+
+## Apply the fix
 
 Inside the downloaded archive you will find the fix executable.
 
