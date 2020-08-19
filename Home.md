@@ -4,14 +4,12 @@
 
 ## Download link :arrow_down: 
 
-| Latest Version | [Download link for **1.7.2** (Release date: 31th of March, '19)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.7.2/MGS.V.s.Fix.v1.7.2.zip)  | [Changelog](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
+| Latest Version | [Download link for **1.8** (Release date: 19th of August, '20)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.8/MGS.V.s.Fix.v1.8.zip)  | [Changelog](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
 
-🛠 [Current progress for the next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
-
-⚠️ BUG: 4k and higher resolutions are displayed incorrectly (the game is blurred). A fix (for the fix) is currently in development, and will be released ASAP!
+🛠 [Things yet to do](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
 ## IMPORTANT ❗️
 
