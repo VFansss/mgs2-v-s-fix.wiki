@@ -8,9 +8,9 @@ Everything that deserves a closer look
     * [Where are my savegames?](#where-are-my-savegames)
     * [Downloadable savegames](#downloadable-savegames)
 * [Cheats](Appendix#Cheats)
-* [Artworks for Steam library](Appendix#artworks-for-steam-library)
-* [Play on Linux](Appendix#play-on-linux)
-* [Use a DInput controller](Appendix#use-a-dinput-controller)
+* [Steam library artworks](#steam-library-artworks)
+* [Play on Linux](#play-on-linux)
+* [Use a DInput controller](#use-a-dinput-controller)
 
 # Savegames
 
