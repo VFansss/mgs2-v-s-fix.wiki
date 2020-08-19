@@ -17,9 +17,9 @@
 
 ❗️ **Read the Manual on the right for infos and help** ➡️ ➡️ ➡️ ( If you are on mobile, check at the bottom ⬇️ ⬇️ ⬇️) 
 
-❗️ Be sure to at least read the [`Downloading & installing the Fix`](Downloading-&-Installing) page! Is very important.
+❗️ Be sure to at least read the [`Downloading & installing the Fix`](Downloading-&-Installing) page! Is **very** important.
 
-❗️ **If you have already installed V's on your game** and you want to upgrade it, please press 'SETTINGS' -> 'SAVE' on the V's after you have applied the new version! However, I always recommend a reinstallation!
+❗️ **If you have already installed V's on your game** and you upgraded it to a new version, press 'SETTINGS' -> 'SAVE' on the V's after you have installed the new version! However, I always recommend a reinstallation!
 
 ## V's Fix Survey - Tell me yours
 
