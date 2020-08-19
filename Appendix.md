@@ -57,7 +57,7 @@ You can find several voices under the `[Cheats]` category. To activate one, repl
     * Soliton radar will be always visible, even on Alert phase if you are discovered and even if you didn't downloaded the room map through terminal (Plant chapter)
     * Radar must be on!
 
-# Artworks for Steam library
+# Steam library artworks
 
 ⚠️ TODO
 
