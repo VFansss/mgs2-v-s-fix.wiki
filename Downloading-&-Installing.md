@@ -80,6 +80,13 @@ C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 
 Overwrite the file and start it!
 
+(Bypass Windows defender, if it prompt)
+
+[[images/windowsDefender_1.jpg]]
+
+
+[[images/windowsDefender_2.jpg]]
+
 ## Just after the double click... (First Startup)
 
 The first time you start the fix, before you can even see the main page, the V's Fix will try to apply some preliminary patches necessary for the proper functioning of the game. They are (just for information):
