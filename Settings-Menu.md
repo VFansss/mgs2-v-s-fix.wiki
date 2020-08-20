@@ -117,7 +117,22 @@ Here you can enable or disable support for gamepads and, at the same time, choos
 
 [[images/Tab_Graphics.PNG]]
 
-**1) Various Graphics Option**
+**1) Internal resolution
+
+🆕 You can select the internal resolution used by the game. This mean that you could run the game at a certain resolution (the one you set in the "Resolution tab") but render the game with an higher (or lower) resolution to improve (or degrade) your image quality. Consequently, your hardware will be more (or less) taxed based on the rendering resolution you select.
+
+The fix your automatically set it, but you could always change them as you like.
+
+Beware that 2K and 8K options are not so taxing on the hardware like it would seem, and remember that is a 2001 game.
+
+You can select only 4 options:
+
+* 512 - The game will run slightly better as it would on an original PS2.
+* 720 - Render the game slightly better than a 720p. Useful if you are playing on an handheld machine like GPD Win, or a non gaming laptop.
+* 2K - Render the game at 2K. Select this if you have a 2K monitor or a 1080 one and you don't want to use your hardware (why did you buy it???)
+* 8K - Render the game at 8K. **Suggested options if you have a >2010 gaming PC**
+
+**2) Various Graphics Option**
 
 These option are pretty straight to understand. If you have a Desktop PC set all to the max. If you have a laptop and don't want to let it catch fire set it with parsimony. :fire: :fire_engine:
 
@@ -125,7 +140,7 @@ These option are pretty straight to understand. If you have a Desktop PC set all
 
 :warning: 'Model Quality' on HIGH can be incompatible with Anti-Aliasing on certain config. If you are experiencing glitches, please disable AA or lower 'Model Quality'.
 
-**2) Anti-Aliasing**
+**3) Anti-Aliasing**
 
 :information_source: External Anti-Aliasing provided by CeeJayDK using SweetFX project.
 
@@ -142,7 +157,7 @@ You can disable AA, or select one of the following AA technologies:
 
 :warning: Please check the warnings above.
 
-**3) Extra Effects**
+**4) Extra Effects**
 
 They were present inside the original configurator in 4 different checkbox (FOCUS, STEALTH Effects, Codec Focus, VR Mission Effects). I've included them under fewer and clearer options:
 
@@ -178,6 +193,11 @@ This will automatically add MGS2 to your 'Non-Steam Games' list. If you have mor
 If the game is already added (under the name **METAL GEAR SOLID 2: SUBSTANCE**) it does nothing.
 
 ❗️ It will automatically disable "Open V's Fix after playing" to let you close the game directly from Steam without any extra complication.
+
+
+* **Steam library artworks**
+
+This is a pointer to the ['Steam library artworks' V's wiki page](https://github.com/VFansss/mgs2-v-s-fix/wiki/Appendix#steam-library-artworks), where you could personalize your MGS2 Steam game page with custom artworks and cover.
 
 ***
 
