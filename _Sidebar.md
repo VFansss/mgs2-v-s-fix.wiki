@@ -44,7 +44,6 @@
 * [Savegames](Appendix#Savegame-&-Cheats)
 * [Cheats](Appendix#Cheats)
 * [Steam library artworks](Appendix#steam-library-artworks)
-* [Play on Linux](Appendix#play-on-linux)
 * [Use a DInput controller](Appendix#use-a-dinput-controller)
 
 ## 💪 [Contacts info & Thanks to friends](Contacts)
