@@ -110,7 +110,7 @@ Thanks to: **[Foxiravoc](https://github.com/Foxiravoc)** - [DOWNLOAD](keyboardLa
 
 ## Make a keyboard layout
 
-Like I sayed above, you have to use the original game setupper, and then configure yourself keystrokes.
+Like I sayed above, you have to use the original game setupper, and then configure yourself each keystrokes.
 
 Before all, you have to restore the original game setupper:
 
@@ -132,7 +132,9 @@ Then you have to choice yourself your button bindings:
 
 Now the original setupper has overwritten even graphics and other things, and the game will not launch anymore.
 
-To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'. The keyboard layout you have done will be maintained, don't worry.
+To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'.
+
+If you put "Use default keyboard layout" to OFF, the keyboard layout you have made will be maintained
 
 # Playing with Gamepads
 
