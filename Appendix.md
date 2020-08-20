@@ -67,7 +67,7 @@ The new steam library is much more modern, and allow to add custom banner and lo
 
 [[images/steamBanner_before.png]]
 
-[[images/steamBanner_before.png]]
+[[images/steamGrid_before.png]]
 
 **After**
 
