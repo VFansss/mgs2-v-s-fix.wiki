@@ -9,7 +9,13 @@
 
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
 
-🛠 [Things yet to do](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
+## Mini-gallery
+
+|Main Menu| Resolution options |
+| :-: | :-: |
+|<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_0.png" width="450"> | <img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_1.png" width="450">
+| Keyboard | Gamepad |
+|<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_2.png" width="450"> | <img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_3.png" width="450">
 
 ## IMPORTANT ❗️
 
