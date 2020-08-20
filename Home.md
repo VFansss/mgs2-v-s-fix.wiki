@@ -79,7 +79,6 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
     * [Savegames](Appendix#Savegame-&-Cheats)
     * [Cheats](Appendix#Cheats)
     * [Steam library artworks](Appendix#steam-library-artworks)
-    * [Play on Linux](Appendix#play-on-linux)
     * [Use a DInput controller](Appendix#use-a-dinput-controller)
 7. [💪 My contact info and thanks to friends](Contacts)
     * [Contact Info](Contacts#contact-info)
