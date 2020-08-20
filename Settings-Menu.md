@@ -108,8 +108,6 @@ Unfortunately this can't be done automatically by the fix.
 
 Here you can enable or disable support for gamepads and, at the same time, choose your preferred button layout.
 
-🆕 From 1.8, you can also choose various keyboard layouts.
-
 💣 **[Same argument in detail: Controllers and actions](Controllers-&-Actions)** - Answer to ALL questions regarding every input related questions.
 
 ***
