@@ -16,6 +16,8 @@
 |<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_0.png" width="450"> | <img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_1.png" width="450">
 | Keyboard | Gamepad |
 |<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_2.png" width="450"> | <img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/gallery_3.png" width="450">
+| Add game to Steam | Steam Grid |
+|<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/Tab_Extra.PNG" width="450"> | <img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/images/steamGrid_after.png" width="450">
 
 ## IMPORTANT ❗️
 
