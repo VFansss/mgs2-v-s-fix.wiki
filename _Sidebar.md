@@ -15,7 +15,7 @@
 * [Resolution Tab](Settings-Menu#resolution-tab)
 * [Controls Tab](Settings-Menu#controls-tab)
 * [Graphics Tab](Settings-Menu#graphics-tab)
-* [Other Tab](Settings-Menu#other-tab)
+* [ExtraTab](Settings-Menu#extra-tab)
 
 ## 🎮 [Controllers, buttons & basic actions](Controllers-&-Actions)
 
