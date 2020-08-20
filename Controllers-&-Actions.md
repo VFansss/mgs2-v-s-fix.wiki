@@ -6,7 +6,8 @@ In the end, it's all about whether you prefer pizza or chips.
     1. [Introducing words](#introducing-words)
     2. [Pre-made Layouts](#pre-made-layouts)
         * [Default layout](#default-layout)
-        * [Numkey layout](#numkey-layout)
+        * [TuxNews layout](#TuxNews-layout)
+        * [mben67 layout](#mben67-layout)
         * [Foxiravoc layout](#foxiravoc-layout)
     3. [Make a keyboard layout](#make-a-keyboard-layout)
 
@@ -41,7 +42,8 @@ To install them, simply click the 'DOWNLOAD' link, and copy the 2 .ini files ins
 
 Available layout:
 * [Default layout](#default-layout)
-* [Numkey layout](#numkey-layout)
+* [TuxNews layout](#TuxNews-layout)
+* [mben67 layout](#mben67-layout)
 * [Foxiravoc layout](#foxiravoc-layout)
 
 ### Default layout
@@ -57,13 +59,38 @@ Is not bad overall, if you consider the amount of buttons you have to bind to pl
 * Item/Weapons selection : A-D
 * Katana: I-J-K-L
 
-### Numkey layout
+### TuxNews layout
 
-Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/Keyboard_Numkey.zip)
+Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/Keyboard_TuxNews.zip)
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/71)
 
-Is a funny variation on the theme: actions are performed with the numeric keypad and arrows. You can move with WASD, allowing you to have your hands more spaced.
+**Move with WASD actions, perform actions with the arrows**
+
+### mben67 layout
+
+Thanks to: **[mben67](https://github.com/mben67)** - [DOWNLOAD](keyboardLayouts/Keyboard_mben67.zip)
+
+[Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/107)
+
+**Move with WASD, perform actions with numeric keypad**
+
+Walk= W, S, A, D
+NUMPAD8 = Y
+NUMPAD2 = A
+NUMPAD6 = B
+NUMPAD4 = X
+Walk Slow = NUMPAD0
+Katana= Arrow Keys
+Lower Weapon without fire: Left Shift for Pistols & Left Control for Machine Guns or you can use walk slow button to lower both weapons
+Start: Tab
+Select: Enter
+L1 = Q
+L2 = V
+R1 = E
+R2 = Space
+First Person View (Toggle) = NUMPAD5
+First Person View (Normal) = Space
 
 ### Foxiravoc layout
 
@@ -71,7 +98,9 @@ Thanks to: **[Foxiravoc](https://github.com/Foxiravoc)** - [DOWNLOAD](keyboardLa
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/111)
 
-You can move with WASD and perform actions with keyboards. You can also have a functional mouse setup, but it require some external software.
+**You can move with WASD and perform actions with keyboards**
+
+**You can also have a functional mouse setup, but it require some external software**
 
 **[There's a video on how to correctly install the external software](https://youtu.be/wCewMVlFFBQ)**
 
