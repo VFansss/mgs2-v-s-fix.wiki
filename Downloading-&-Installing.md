@@ -29,15 +29,18 @@
 
 Quite self explanatory: Install the game from your Game DVD choosing **FULL INSTALL** (This is VERY important!)
 
+The default install directory is:
+C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
+
+I suggest to avoid installing the game in "Program Files" (that is a kinda "special" directory and could gave some issues) and install the game somewhere else, but is not mandatory and definitively is up to you.
+
 :exclamation: DON'T APPLY **ANYTHING** AFTER INSTALLATION! No patch, no other fixes!
 
 ## How to download V's Fix
 
-[Download the latest V's fix from the GitHub Release page here](https://github.com/VFansss/mgs2-v-s-fix/releases).
+[Download the latest V's fix from the GitHub Release page here](https://github.com/VFansss/mgs2-v-s-fix/releases/latest).
 
-Scroll down a little and after the **Downloads** title choose the first link.
-
-Beware to not download the source code (If you want only to play isn't required :+1: )
+From the bottom of the page, check the '**Assets**' paragraph and download the .zip file.
 
 [Alternatively you can found the direct link on Wiki homepage](Home)
 
@@ -75,7 +78,7 @@ Your job is to extract it and put it into the **[GAME INSTALLATION FOLDER]\bin**
 
 :exclamation: Mind the 'bin' subfolder.
 
-By default, game in installed inside:
+If you installed the game in the default directory:
 C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 
 Overwrite the file and start it!
