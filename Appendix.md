@@ -61,10 +61,6 @@ You can find several voices under the `[Cheats]` category. To activate one, repl
 
 ⚠️ TODO
 
-# Play on Linux
-
-⚠️ TODO
-
 # Use a DInput controller
 
 ⚠️ TODO
