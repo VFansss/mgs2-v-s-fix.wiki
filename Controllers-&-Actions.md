@@ -134,7 +134,7 @@ Now the original setupper has overwritten even graphics and other things, and th
 
 To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'.
 
-If you put "Use default keyboard layout" to OFF, the keyboard layout you have made will be maintained
+If you set "Use default keyboard layout" to OFF, the keyboard layout you have made will be maintained
 
 # Playing with Gamepads
 
