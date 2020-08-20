@@ -89,14 +89,29 @@ Then simply select the just download picture on your disk.
 
 ### Banners
 
-**Made by A_Sexy_Squid_**
-<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/banner_sexySquidBlue.png" width="512">
+Made by A_Sexy_Squid_:
+____
+
+<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/banner_sexySquidBlue.png" width="720">
+
+____
 
 ### Grids
-<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/grid_sexySquidBlue.png" width="450">
+
+Made by [A_Sexy_Squid_](https://www.reddit.com/user/A_Sexy_Squid_):
+____
+
+<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/grid_sexySquidBlue.png" width="400">
+
+____
 
 ### Logos
+
+____
+
 <img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/logo_mgs2Blue.png" width="256">
+
+____
 
 # Use a DInput controller
 
