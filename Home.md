@@ -43,6 +43,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
 * **Widescreen support for all resolution!** (thanks to nemesis2000) and for most commons aspect ratio.
+* **Downscale to your resolution from 8K** for maximum image cleanliness!
 * Adjusted 16:9 Field-of-View, just like the 'HD Edition' on console (thanks UltimateNova1203!) 
 * Audio fix automatically applied (Thanks Creative labs!)
 * Automatic fix for every model of VGA adapter (Nvidia, AMD or Intel)
@@ -52,12 +53,12 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * Removed 'admin rights' or 'WindowsXP compatibility flag' requirement for running the game!
 * 🎮 **Xbox and DualShock4 Controllers are directly supported from the Fix!**
 * 🎮 **2 different buttons layouts**: a my personal custom config + the original **PS2 layout**!
+* Cheats 😛 
 * Controller **vibration and triggers** functionality restored (thanks to XInput Plus project by 0dd14!)
 * Graphic setup, if you have a crappy PC and can't afford to max out a 15 years old game :)
 * Run on DirectX9 instead of DirectX8 (Thanks to Crosire!)
 * **SMAA Anti-Aliasing** added! (Thanks to SweetFX!), with FXAA or SMAA anti-aliasing selector.
 * **Add the game to Steam directly from the fix**, with a single click!
-* Support for comPLAY Manager (my optional solution for savegames backupping)
 * Less than 14 MB.
 * Extensive in-app guides and complete 📚 Wiki for quickly solve every extra incompatibility
 * 🔥 Something doesn't work like it should? Check the [common issue wiki page](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#common-problems--common-solutions) or check the [debug mode](https://github.com/VFansss/mgs2-v-s-fix/wiki/Troubleshooting-&-Debug-mode#debug-mode)!
@@ -65,7 +66,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Improve it yourself! The source code is here for that!
 * Made with love from Italy :it: 
 
-📚 Wiki last review: 22th of July, '19
+📚 Wiki last review: 20th of August, '20
 
 ## Chapters of the guide
 
