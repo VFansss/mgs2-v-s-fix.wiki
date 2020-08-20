@@ -59,7 +59,27 @@ You can find several voices under the `[Cheats]` category. To activate one, repl
 
 # Steam library artworks
 
-⚠️ TODO
+## Why
+
+The new steam library is much more modern, and allow to add custom banner and logos to almost every game. If you used the [Add the game on Steam](https://github.com/VFansss/mgs2-v-s-fix/wiki/Settings-Menu#extra-tab) function (or you added the game manually), you can personalize your game to look as the other in your steam library!
+
+**Before**
+
+[[images/steamBanner_before.png]]
+
+[[images/steamGrid_before.png]]
+
+**After**
+
+[[images/steamBanner_after.png]]
+
+[[images/steamGrid_after.png]]
+
+## Downloadable artworks
+
+❗ Below you can find a preview of each downloadable artwork. **To download them, right click with your mouse and select 'Save to disk' to download the full size image.
+
+<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/keyboardLayouts/Keyboard_Foxiravoc_image.png" width="512">
 
 # Use a DInput controller
 
