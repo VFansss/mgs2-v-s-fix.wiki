@@ -75,22 +75,22 @@ Thanks to: **[mben67](https://github.com/mben67)** - [DOWNLOAD](keyboardLayouts/
 
 ❗ Move with WASD, perform actions with numeric keypad
 
-Walk= W, S, A, D
-NUMPAD8 = Y
-NUMPAD2 = A
-NUMPAD6 = B
-NUMPAD4 = X
-Walk Slow = NUMPAD0
-Katana= Arrow Keys
-Lower Weapon without fire: Left Shift for Pistols & Left Control for Machine Guns or you can use walk slow button to lower both weapons
-Start: Tab
-Select: Enter
-L1 = Q
-L2 = V
-R1 = E
-R2 = Space
-First Person View (Toggle) = NUMPAD5
-First Person View (Normal) = Space
+* Walk= W, S, A, D
+* NUMPAD8 = Y
+* NUMPAD2 = A
+* NUMPAD6 = B
+* NUMPAD4 = X
+* Walk Slow = NUMPAD0
+* Katana= Arrow Keys
+* Lower Weapon without fire: Left Shift for Pistols & Left Control for Machine Guns or you can use walk slow button to lower both weapons
+* Start: Tab
+* Select: Enter
+* L1 = Q
+* L2 = V
+* R1 = E
+* R2 = Space
+* First Person View (Toggle) = NUMPAD5
+* First Person View (Normal) = Space
 
 ### Foxiravoc layout
 
@@ -98,7 +98,7 @@ Thanks to: **[Foxiravoc](https://github.com/Foxiravoc)** - [DOWNLOAD](keyboardLa
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/111)
 
-❗ You can move with WASD and perform actions with central keyboard buttons ❗ 
+❗ You can move with WASD and perform actions with central keyboard buttons
 
 ❗ You can also have a functional mouse setup, but it require some external software
 
