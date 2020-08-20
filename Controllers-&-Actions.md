@@ -65,7 +65,7 @@ Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayout
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/71)
 
-**Move with WASD actions, perform actions with the arrows**
+❗ Move with WASD actions, perform actions with the arrows
 
 ### mben67 layout
 
@@ -73,7 +73,7 @@ Thanks to: **[mben67](https://github.com/mben67)** - [DOWNLOAD](keyboardLayouts/
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/107)
 
-**Move with WASD, perform actions with numeric keypad**
+❗ Move with WASD, perform actions with numeric keypad
 
 Walk= W, S, A, D
 NUMPAD8 = Y
@@ -98,9 +98,9 @@ Thanks to: **[Foxiravoc](https://github.com/Foxiravoc)** - [DOWNLOAD](keyboardLa
 
 [Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/111)
 
-**You can move with WASD and perform actions with keyboards**
+❗ You can move with WASD and perform actions with central keyboard buttons ❗ 
 
-**You can also have a functional mouse setup, but it require some external software**
+❗ You can also have a functional mouse setup, but it require some external software
 
 **[There's a video on how to correctly install the external software](https://youtu.be/wCewMVlFFBQ)**
 
