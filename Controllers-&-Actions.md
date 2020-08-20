@@ -13,6 +13,12 @@ In the end, it's all about whether you prefer pizza or chips.
 
 * 🍟 Playing with Gamepads
     1. [Supported controllers](Controllers-&-Actions#supported-controllers)
+        * [Xbox (360 or One) controllers](Controllers-&-Actions#official-xbox-360-or-one-controllers)
+        * [PS2 Controller + Sensitive buttons](Controllers-&-Actions#ps2-controller--sensitive-buttons)
+        * [Original PS3 Controller](Controllers-&-Actions#original-ps3-controller)
+        * [Original PS4 DualShock Controller](Controllers-&-Actions#original-ps4-controller)
+        * [Steam controller(s)](Controllers-&-Actions#steam-controllers)
+        * [None of the above](Controllers-&-Actions#none-of-the-above)
     2. [Button layouts](Controllers-&-Actions#button-layouts)
     3. [Basic actions](Controllers-&-Actions#basic-actions)
 
