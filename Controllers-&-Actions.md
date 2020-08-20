@@ -38,7 +38,7 @@ Alternatively, you can use one of the pre-made layout you can find below.
 
 I've advised you, but if you insist...let's proceed ☠️ 
 
-🆕 ❗ To either use a custom layout or create your own, you MUST disable the "Use default keyboard layout" option inside "Controls tab" **BEFORE** performing any of the below actions.
+🆕 ❗ To either use a custom layout or create your own, you **MUST SET "Use default keyboard layout" to OFF** option inside "Controls tab" **BEFORE** performing any of the below actions.
 
 [[images/DisableDefaultKeyboardLayout.PNG]]
 
