@@ -21,8 +21,8 @@
 
 * 🖱 K+M
     * [Introducing words](Controllers-&-Actions#introducing-words)
-    * [Make a keyboard layout](Controllers-&-Actions#make-a-keyboard-layout)
     * [Pre-made Layouts](Controllers-&-Actions#pre-made-layouts)
+    * [Make a keyboard layout](Controllers-&-Actions#make-a-keyboard-layout)
 
 * 🎮 Gamepad
     * [Supported controllers](Controllers-&-Actions#supported-controllers)
