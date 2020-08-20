@@ -115,7 +115,7 @@ Here you can enable or disable support for gamepads and, at the same time, choos
 
 [[images/Tab_Graphics.PNG]]
 
-**1) Internal resolution
+**1) Internal resolution**
 
 🆕 You can select the internal resolution used by the game. This mean that you could run the game at a certain resolution (the one you set in the "Resolution tab") but render the game with an higher (or lower) resolution to improve (or degrade) your image quality. Consequently, your hardware will be more (or less) taxed based on the rendering resolution you select.
 
