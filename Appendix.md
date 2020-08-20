@@ -10,6 +10,7 @@ Everything that deserves a closer look
 * [Cheats](Appendix#Cheats)
 * [Steam library artworks](#steam-library-artworks)
   * [Why and How](#why-and-how)
+  * [Contribute](#contribute)
   * [Download artworks](#download-artworks)
     * [Banners](#banners)
     * [Grids](#grids)
@@ -83,7 +84,9 @@ The new steam library is much more modern, and allow to add custom banner and lo
 Download some artworks from below, then open your Steam, right click on the banners/logo/grid space and select "Set personalized banner/logo/grid".
 Then simply select the just download picture on your disk.
 
-❗ **Do you want to add to contribute to the list? Open a [new issue](https://github.com/VFansss/mgs2-v-s-fix/issues) and I will gladly add it to the collection!
+## Contribute
+
+❗ Do you want to add to contribute to the list? Open a [new issue](https://github.com/VFansss/mgs2-v-s-fix/issues) and I will gladly add it to the collection!
 
 ## Download artworks
 
