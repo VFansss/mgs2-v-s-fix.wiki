@@ -4,8 +4,11 @@ In the end, it's all about whether you prefer pizza or chips.
 
 * 🍕 Playing with Keyboard+Mouse
     1. [Introducing words](#introducing-words)
-    2. [Make a keyboard layout](#make-a-keyboard-layout)
-    3. [Pre-made Layouts](#pre-made-layouts)
+    2. [Pre-made Layouts](#pre-made-layouts)
+        * [Default layout](#default-layout)
+        * [Numkey layout](#numkey-layout)
+        * [Foxiravoc layout](#foxiravoc-layout)
+    3. [Make a keyboard layout](#make-a-keyboard-layout)
 
 * 🍟 Playing with Gamepads
     1. [Supported controllers](Controllers-&-Actions#supported-controllers)
@@ -18,7 +21,7 @@ In the end, it's all about whether you prefer pizza or chips.
 
 Unfortunately, the game isn't designed at all to be comfy played with keyboard + mouse: the button layout is a true hell to understand and configure.
 
-This doesn't mean that it can't be done (because its actually possible) but I'm pretty confident to say that a gamepad is a much more enjoyable way.
+This doesn't mean that it can't be done (because its actually possible) but I'm pretty confident to say that **a gamepad is a much more enjoyable way**.
 
 Worst of all, the **V's fix doesn't have any way to configure the keyboard layouts from the fix**, so you have to rely on the official game setupper, and do everything manually.
 
@@ -27,6 +30,54 @@ I'm sorry, but do a complete keyboard setupper on the V's would require a 💣 *
 Alternatively, you can use one of the pre-made layout you can find below.
 
 I've advised you, but if you insist...let's proceed ☠️ 
+
+🆕 ❗ To either use a custom layout or create your own, you MUST disable the "Use default keyboard layout" option inside "Controls tab" **BEFORE** performing any of the below actions.
+
+[[images/DisableDefaultKeyboardLayout.PNG]]
+
+## Pre-made Layouts
+
+To install them, simply click the 'DOWNLOAD' link, and copy the 2 .ini files inside the 'bin' game folder (where you installed the fix). Overwrites.
+
+Available layout:
+* [Default layout](#default-layout)
+* [Numkey layout](#numkey-layout)
+* [Foxiravoc layout](#foxiravoc-layout)
+
+### Default layout
+
+Thanks to: **KONAMI** - [DOWNLOAD](keyboardLayouts/Keyboard_Default.zip)
+
+Is the default layout. I've put it here only to give you the chance to change it, eventually. You can use it simply leaving the "Use default keyboard layout" option enabled.
+
+Is not bad overall, if you consider the amount of buttons you have to bind to play the game.
+
+* Moving: UP/DOWN/LEFT/RIGHT keys
+* Actions : S-X-Z-C
+* Item/Weapons selection : A-D
+* Katana: I-J-K-L
+
+### Numkey layout
+
+Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/Keyboard_Numkey.zip)
+
+[Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/71)
+
+Is a funny variation on the theme: actions are performed with the numeric keypad and arrows. You can move with WASD, allowing you to have your hands more spaced.
+
+### Foxiravoc layout
+
+Thanks to: **[Foxiravoc](https://github.com/Foxiravoc)** - [DOWNLOAD](keyboardLayouts/Keyboard_Foxiravoc.zip)
+
+[Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/111)
+
+You can move with WASD and perform actions with keyboards. You can also have a functional mouse setup, but it require some external software.
+
+**[There's a video on how to correctly install the external software](https://youtu.be/wCewMVlFFBQ)**
+
+❗ [Click here to see the image in fullscreen](keyboardLayouts/Keyboard_Foxiravoc_image.png)
+
+[[keyboardLayouts/Keyboard_Foxiravoc_image.png]]
 
 ## Make a keyboard layout
 
@@ -53,31 +104,6 @@ Then you have to choice yourself your button bindings:
 Now the original setupper has overwritten even graphics and other things, and the game will not launch anymore.
 
 To correct that, you have to open the V's fix, press 'OPTIONS' and then 'SAVE'. The keyboard layout you have done will be maintained, don't worry.
-
-## Pre-made Layouts
-
-To install them, simply click the 'DOWNLOAD' link, and copy the 2 .ini files inside the 'bin' folder. Overwrites.
-
-### Default layout
-
-Thanks to: **KONAMI** - [DOWNLOAD](keyboardLayouts/Keyboard_Default.zip)
-
-Is the default layout.
-
-Is not bad overall, if you consider the amount of buttons you have to bind to play the game.
-
-* Moving: UP/DOWN/LEFT/RIGHT keys
-* Actions : S-X-Z-C
-* Item/Weapons selection : A-D
-* Katana: I-J-K-L
-
-### Numkey layout
-
-Thanks to: **[TuxNews](https://github.com/TuxNews)** - [DOWNLOAD](keyboardLayouts/Keyboard_Numkey.zip)
-
-[Thanks to the patience you had while making it 😄 ](https://github.com/VFansss/mgs2-v-s-fix/issues/71)
-
-Is a funny variation on the theme: actions are performed with the numeric keypad and you can move with WASD, allowing you to have your hands more spaced.
 
 # Playing with Gamepads
 
