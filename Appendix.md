@@ -9,6 +9,11 @@ Everything that deserves a closer look
     * [Downloadable savegames](#downloadable-savegames)
 * [Cheats](Appendix#Cheats)
 * [Steam library artworks](#steam-library-artworks)
+  * [Why and How](#why-and-how)
+  * [Download artworks](#download-artworks)
+    * [Banners](#banners)
+    * [Grids](#grids)
+    * [Logos](#logos)
 * [Play on Linux](#play-on-linux)
 * [Use a DInput controller](#use-a-dinput-controller)
 
@@ -59,7 +64,7 @@ You can find several voices under the `[Cheats]` category. To activate one, repl
 
 # Steam library artworks
 
-## Why
+## Why and How
 
 The new steam library is much more modern, and allow to add custom banner and logos to almost every game. If you used the [Add the game on Steam](https://github.com/VFansss/mgs2-v-s-fix/wiki/Settings-Menu#extra-tab) function (or you added the game manually), you can personalize your game to look as the other in your steam library!
 
@@ -75,11 +80,23 @@ The new steam library is much more modern, and allow to add custom banner and lo
 
 [[images/steamGrid_after.png]]
 
-## Downloadable artworks
+Download some artworks from below, then open your Steam, right click on the banners/logo/grid space and select "Set personalized banner/logo/grid".
+Then simply select the just download picture on your disk.
+
+## Download artworks
 
 ❗ Below you can find a preview of each downloadable artwork. **To download them, right click with your mouse and select 'Save to disk' to download the full size image.
 
-<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/keyboardLayouts/Keyboard_Foxiravoc_image.png" width="512">
+### Banners
+
+**Made by A_Sexy_Squid_**
+<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/banner_sexySquidBlue.png" width="512">
+
+### Grids
+<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/grid_sexySquidBlue.png" width="450">
+
+### Logos
+<img src="https://github.com/VFansss/mgs2-v-s-fix/wiki/libraryArtworks/logo_mgs2Blue.png" width="256">
 
 # Use a DInput controller
 
