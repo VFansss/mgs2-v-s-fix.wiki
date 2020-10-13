@@ -9,6 +9,8 @@
 
 🛠️ [Current progress for the 1.85 next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
 
+**UPDATE**: I'm (slowly) working on the next version, more compatible with the GOG release. Please be patient, I'm busy with work 😢 
+
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
 
 ## Mini-gallery
