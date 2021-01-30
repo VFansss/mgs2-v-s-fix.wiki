@@ -54,6 +54,7 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 ## Features overview
 
 * Setupper built from scratch!
+* Compatible with the [GOG Version of the game you can buy HERE](https://www.gog.com/game/metal_gear_solid_2_substance)
 * **Official 2.0 patch included** and automatically installed!
 * Set up your custom resolution in a matter of seconds
 * **Widescreen support for all resolution!** (thanks to nemesis2000) and for most commons aspect ratio.
