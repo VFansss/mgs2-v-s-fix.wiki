@@ -48,11 +48,20 @@ Perform these actions:
   * Answer 'Retain savedata and game config' when you uninstall!
 * Be sure that you latest savedata are inside the 'Documents\My Games\METAL GEAR SOLID 2 SUBSTANCE' folder!
   * You can find various inner folder called 'Game Data 00','Game Data 01' ecc
-* DELETE EVERY MGS2 RELATED FILE INSIDE THE GOG GAME FOLDER YOU JUST UNINSTALLED
+* DELETE EVERY MGS2 RELATED FILE INSIDE THE GOG GAME FOLDER YOU JUST UNINSTALLED    
+  * i.e: if the GOG game version is installed in `G:\GOG Games\Metal Gear Solid 2 Substance`
+    * Delete the whole `G:\GOG Games\Metal Gear Solid 2 Substance` folder, if exist
   * This will avoid issues with obsolete files
 * Install the GOG Game version
 * (Optional) If using GOG Galaxy, enable the 'GOG Galaxy Cloud'
-* Go to the game install folder
+* Go to the game install folder and create a 'savedata' folder aside the 'bin' folder, if doesn't exist
+  * i.e: if the GOG game version is installed in `G:\GOG Games\Metal Gear Solid 2 Substance`
+    * Create the folder `savedata` like `G:\GOG Games\Metal Gear Solid 2 Substance\savedata`
+* Copy inside the `savedata` folder everything you had inside the `My Games\METAL GEAR SOLID 2 SUBSTANCE`
+  * i.e: copy `My Games\METAL GEAR SOLID 2 SUBSTANCE\Game Data 00` inside `G:\GOG Games\Metal Gear Solid 2 Substance\savedata\Game Data 00`
+* Install the V's fix
+* Start it, and configure the game as you like
+* Start the game from GOG Galaxy at least once
 
 ## Downloadable savegames
 
