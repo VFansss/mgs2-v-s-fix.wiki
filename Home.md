@@ -7,6 +7,8 @@
 | Latest Version | [Download link for **1.8.1** (Release date: 30th of January, '21)](https://github.com/VFansss/mgs2-v-s-fix/releases/download/v1.8.1/MGS.V.s.Fix.v1.8.1.zip)  | [Changelog](https://github.com/VFansss/mgs2-v-s-fix/releases)  |
 |:---:|:---:|:---:|
 
+⚠️⚠️⚠️ I'm still updating the Wiki! Please be patient!
+
 ⚠️⚠️⚠️**BREAKING CHANGES in new V's version ** - If you already have the game and V's fix installed, PLEASE PLEASE PLEASE read the changelog.
 
 🛠️ [Current progress for the 1.9 next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
