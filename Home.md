@@ -81,8 +81,6 @@ Isn't very hard to install and use, but a mini tutorial is surely appreciated wh
 * You don't like it? Improve it yourself! The source code is here for that!
 * Made with love from Italy :it: 
 
-📚 Wiki last review: 20th of August, '20
-
 ## Chapters of the guide
 
 1. [⬇️ Downloading & installing the Fix](Downloading-&-Installing)
