@@ -58,7 +58,7 @@ Perform these actions:
   * i.e: if the GOG game version is installed in `G:\GOG Games\Metal Gear Solid 2 Substance`
     * Create the folder `savedata` like `G:\GOG Games\Metal Gear Solid 2 Substance\savedata`
 * Copy inside the `savedata` folder everything you had inside the `My Games\METAL GEAR SOLID 2 SUBSTANCE`
-  * i.e: copy `My Games\METAL GEAR SOLID 2 SUBSTANCE\Game Data 00` inside `G:\GOG Games\Metal Gear Solid 2 Substance\savedata\Game Data 00`
+  * i.e: copy `My Games\METAL GEAR SOLID 2 SUBSTANCE\Game Data 00` folder so you can have `G:\GOG Games\Metal Gear Solid 2 Substance\savedata\Game Data 00`
 * Install the V's fix
 * Start it, and configure the game as you like
 * Start the game from GOG Galaxy at least once
