@@ -46,6 +46,7 @@ It can be enabled in 2 ways:
 
 * Launching MGS2SSetup.exe using "-debug" (without quote) parameter
 * Creating a file inside GAME DIRECTORY/bin folder with this name (without quote): "debug.sss"
+* 🆕 From 1.8.1, you can simply create an empty file called "debug" (without quote) inside the "bin" directory.
 
 ### What it does
 
@@ -68,7 +69,6 @@ Is short:
 If the fix is crashing or give errors before you press 'SETTINGS' or 'SAVE' is not important: come as far as you can! 😅 
 
 ❗️ 🆕 There are extra '.log' files inside the game installation folder, but the most recent version of the fix (> v1.7) automatically include them inside the main log on your desktop, so I don't need them
-
 
 _Have you pressed 'SETTINGS' and then 'SAVE'?_
 
