@@ -22,19 +22,37 @@ Everything that deserves a closer look
 
 ## Where are my savegames?
 
+🆕 From v.1.8.1, you can make V's tell you where the game is reading the savegames directly clicking the related button from the "Extra tab" from within the V's fix.
+
 Savegame location are:
 
-* Original game & <= 1.6 V's Fix version:
+* Retail unpatched game **OR** Retail game with <= 1.6 V's Fix version **OR** GOG Game version:
     * Savegames are inside the game install folder, inside a folder called 'savedata'.
-    * i.e: if the game is installed inside `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance`
-        * Savegame are inside `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance\savedata`
+    * i.e: if the Retail game version is installed in `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance`
+      * Savegame are inside `C:\Program Files (x86)\KONAMI\Metal Gear Solid 2 Substance\savedata`
+    * i.e: if the GOG game version is installed in `G:\GOG Games\Metal Gear Solid 2 Substance`
+      * Savegame are inside `G:\GOG Games\Metal Gear Solid 2 Substance\savedata`
 
-* V's Fix version from 1.7 and above:
-    * A patch will write savegames inside a different folder. If the fix find savegames inside the old location, it will prompt it to the user, and will move them inside the new location
+* Retail game with V's fix version from 1.7 and above:
+    * A patch will write savegames inside a different folder from the standard one. If the fix find savegames inside the old location, it will prompt it to the user, and will move them inside the new location
     * Savegames now are inside 'My documents' folder, inside the subfolders 'My Games\METAL GEAR SOLID 2 SUBSTANCE'
         * i.e: If your system user is 'Frank', savegame will be inside `C:\Users\Frank\Documents\My Games\METAL GEAR SOLID 2 SUBSTANCE`
 
-In every case, the savegame folder contain other subfolders with savedata of each scenario or saveslot you played or made.
+In every case, the savegame folder contain other subfolders with savedata of each scenario or saveslot you made.
+
+⚠️ **BREAKING CHANGE** - If you played the GOG Version using a V's fix below 1.8.1 (=so the fix used the savegame location in 'My Documents') you must **MANUALLY** copy back the data inside the default savedata location (=the 'savedata' folder inside the game install folder
+
+Perform these actions:
+
+* Uninstall the game (either from GOG or from Control Panel).
+  * Answer 'Retain savedata and game config' when you uninstall!
+* Be sure that you latest savedata are inside the 'Documents\My Games\METAL GEAR SOLID 2 SUBSTANCE' folder!
+  * You can find various inner folder called 'Game Data 00','Game Data 01' ecc
+* DELETE EVERY MGS2 RELATED FILE INSIDE THE GOG GAME FOLDER YOU JUST UNINSTALLED
+  * This will avoid issues with obsolete files
+* Install the GOG Game version
+* (Optional) If using GOG Galaxy, enable the 'GOG Galaxy Cloud'
+* Go to the game install folder
 
 ## Downloadable savegames
 
@@ -52,23 +70,23 @@ To install these savegames, download the savegame you want clicking on the `DOWN
 You can find several voices under the `[Cheats]` category. To activate one, replace the `false` (or empty) string to `true` aside whatever cheat you want to apply, then save the file. Then press the 'OPTION' button from the fix, then simply 'SAVE', and the cheat(s) will be applied.
 
 * Drebin Mode
-    * Cheat provided by **WhiteSnoop**
-    * It unlock every weapon with infinite ammo, and unlock every item with infinite uses.
-    * ❗️ **DON'T** select a weapon that isn't normally available inside the chapter/scenario, otherwise the game will **crash immediately**. In other words:
-        * TANKER SCENARIOS: You can select only M9 Tranquilizer and USP.
-        * PLANT SCENARIOS: You can select everything aside USP.
+  * Cheat provided by **WhiteSnoop**
+  * It unlock every weapon with infinite ammo, and unlock every item with infinite uses.
+  * ❗️ **DON'T** select a weapon that isn't normally available inside the chapter/scenario, otherwise the game will **crash immediately**. In other words:
+    * TANKER SCENARIOS: You can select only M9 Tranquilizer and USP.
+    * PLANT SCENARIOS: You can select everything aside USP.
 
 * Unlock radar
-    * Cheat provided by **WhiteSnoop**
-    * Soliton radar will be always visible, even on Alert phase and even if you didn't downloaded the room map through terminal (Plant chapter)
-    * Radar must be on in the ingame game settings!
+  * Cheat provided by **WhiteSnoop**
+  * Soliton radar will be always visible, even on Alert phase and even if you didn't downloaded the room map through terminal (Plant chapter)
+  * Radar must be on in the ingame game settings!
 
 * Torture autopass
-    * 🆕 Can be enabled from v1.8.1
-    * Cheat provided by **eol**
-    * There's no need to button smash your way through "certain scene" near the end of the game. A panacea for your thumbs.
-      * The torture duration is always the same
-      * Works on every difficult
+  * 🆕 Can be enabled from v1.8.1
+  * Cheat provided by **eol**
+  * There's no need to button smash your way through "certain scene" near the end of the game. A panacea for your thumbs.
+    * The torture duration is always the same
+    * Works on every difficult
 
 # Steam library artworks
 
