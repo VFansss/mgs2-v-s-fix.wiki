@@ -17,7 +17,9 @@
 
 ## Requirements
 
-* PC version of Metal Gear Solid 2 Substance **(Fix is tested ONLY on European and American Version. Other versions support is unconfirmed)**
+* A PC Version of MGS2 Substance. You can choose between one of these:
+  * A Retail DVD Copy **(Fix is tested ONLY on European and American Version. Other versions support is unconfirmed)**
+  * GOG Game Version. [You can buy it from HERE](https://www.gog.com/game/metal_gear_solid_2_substance)
 
 * **.net 4.5** Framework. Windows 8 and Win10 should already include it. [If you have Windows 7 and/or you want to re-download them, go here](https://www.microsoft.com/en-US/download/details.aspx?id=30653)
 
@@ -27,6 +29,8 @@
 
 ## Installing the game
 
+### Retail Game version
+
 Quite self explanatory: Install the game from your Game DVD choosing **FULL INSTALL** (This is VERY important!)
 
 The default install directory is:
@@ -35,6 +39,12 @@ C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
 I suggest to avoid installing the game in "Program Files" (that is a kinda "special" directory and could gave some issues) and install the game somewhere else, but is not mandatory and definitively is up to you.
 
 :exclamation: DON'T APPLY **ANYTHING** AFTER INSTALLATION! No patch, no other fixes!
+
+### GOG Game version
+
+[Simply register to GOG.com and buy it](https://www.gog.com/game/metal_gear_solid_2_substance)
+
+Then you can install it using GOG Galaxy Launcher or downloading the offline installer version and manually launching the installer.
 
 ## How to download V's Fix
 
@@ -78,19 +88,25 @@ Your job is to extract it and put it into the **[GAME INSTALLATION FOLDER]\bin**
 
 :exclamation: Mind the 'bin' subfolder.
 
-If you installed the game in the default directory:
-C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance
+* i.e: If you installed the Retail game in this directory: `C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance`
+  * Download the .zip fix, extract its `MGS2SSetup.exe` content inside `C:\Program Files (x86)\KONAMI\MetalGearSolid2 Substance\bin`
+* i.e: If you installed the GOG game version in this directory: `G:\GOG Games\Metal Gear Solid 2 Substance`
+  * Download the .zip fix, extract its `MGS2SSetup.exe` content inside `G:\GOG Games\Metal Gear Solid 2 Substance\bin`
 
 Overwrite the file and start it!
+
+❗ If you are using the GOG Game version and using GOG Galaxy with 'cloud savedata sync', start the game at least once from GOG Galaxy **BEFORE** running the V's Fix.
+  * This way, you are sure that your savedata are downloaded from GOG Galaxy cloud!
 
 (Bypass Windows defender, if it prompt)
 
 [[images/windowsDefender_1.jpg]]
 
-
 [[images/windowsDefender_2.jpg]]
 
 ## Just after the double click... (First Startup)
+
+❗ Below apply only on Retail game copy version
 
 The first time you start the fix, before you can even see the main page, the V's Fix will try to apply some preliminary patches necessary for the proper functioning of the game. They are (just for information):
 
