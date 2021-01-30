@@ -213,7 +213,9 @@ How to use:
 * Select your favourite button layout and press 'SAVE'.
 * Start the game while DS4Windows is open.
 
-❗️ If it seems that the game is receiving "double inputs" (you press a button but the game does the action 2 times, or it lags considerably), open DS4Windows, go to 'SETTINGS' and enable 'Hide DS4 Controller'.
+❗️❗️❗️❗️ **If it seems that the game is receiving "double inputs" (you press a button but the game does the action 2 times, or it lags considerably), open DS4Windows, go to 'SETTINGS' and enable 'Hide DS4 Controller'**
+
+[[https://user-images.githubusercontent.com/15073502/93026144-25a39100-f604-11ea-88ef-4dd555310dd6.png]]
 
 #### Other important things
 
