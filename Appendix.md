@@ -93,7 +93,7 @@ You can find several voices under the `[Cheats]` category. To activate one, repl
 * Torture autopass
   * 🆕 Can be enabled from v1.8.1
   * Cheat provided by **eol**
-  * There's no need to button smash your way through "certain scene" near the end of the game. A panacea for your thumbs.
+  * There's no need to button smash your way through "certain scenes" near the end of the game. A panacea for your thumbs.
     * The torture duration is always the same
     * Works on every difficult
 
