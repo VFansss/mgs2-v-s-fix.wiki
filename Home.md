@@ -9,9 +9,9 @@
 
 ⚠️⚠️⚠️**BREAKING CHANGES in new V's version ** - If you already have the game and V's fix installed, PLEASE PLEASE PLEASE read the changelog.
 
-🛠️ [Current progress for the 1.9 next version](https://github.com/VFansss/mgs2-v-s-fix/projects?query=)
-
 [![Github download counter](https://img.shields.io/github/downloads/VFansss/mgs2-v-s-fix/total.svg)](https://github.com/VFansss/mgs2-v-s-fix/releases)
+
+Are we waiting for HD Collection on PC? Sure I am!
 
 ***
 
